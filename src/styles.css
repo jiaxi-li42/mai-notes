@@ -354,8 +354,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   position: fixed;
   inset: 0 auto auto 0;
   overflow: hidden;
-  font-size: 12px;
-  line-height: 1.5;
+  /* Re-declare font so Google Maps .gm-style inside InfoWindow cannot override it. */
+  font: 400 12px/1.5 "IBM Plex Mono", "ChiangMaiRounded", monospace;
   z-index: 8;
 }
 .detail-panel[open] { animation: fade-in .5s linear; }
@@ -395,7 +395,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
   border: 1px solid black;
   border-radius: 100px;
   background: white;
-  font: 500 14px/20px "IBM Plex Mono", "ChiangMaiRounded", monospace;
+  font: 400 14px/20px "IBM Plex Mono", "ChiangMaiRounded", monospace;
 }
 .map-style-pills button[aria-pressed=true] { background: black; color: white; }
 .map-style-dropdown { display: none; }
@@ -574,7 +574,7 @@ gmp-advanced-marker:focus-visible .user-location-marker > span { outline: 2px so
   }
   .detail-content { padding-top: 14px; }
   .map-style-controls { left: 26px; top: 12px; bottom: auto; }
-  .map-style-dropdown { display: block; font-size: 14px; line-height: 20px; font-weight: 500; }
+  .map-style-dropdown { display: block; font-size: 14px; line-height: 20px; }
   .map-style-dropdown > button {
     display: flex;
     gap: 12px;
@@ -642,7 +642,9 @@ gmp-advanced-marker:focus-visible .user-location-marker > span { outline: 2px so
 }
 
 @media (max-width: 767px) {
-  .mobile-header { padding-bottom: 41px; }
+  .mobile-header { grid-template-columns: minmax(0, 1fr) auto; padding-bottom: 41px; }
+  .mobile-header .categories { grid-column: 1; justify-self: start; justify-content: flex-start; }
+  .mobile-header .intl-switcher { grid-column: 2; }
   .mobile-header .map-toggle { top: auto; bottom: 0; transform: translateY(50%); }
   .mobile-brand { padding-top: 8px; }
   .mobile-brand .mobile-wordmark { min-height: 83px; padding-top: 8px; }
