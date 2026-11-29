@@ -20,10 +20,11 @@ export function validatePlaces(places) {
     seen.add(place.slug);
     assert(statuses.includes(place.status), `${place.slug}: invalid status`);
     if (place.status !== 'Published') continue;
-    for (const field of ['id', 'name', 'area', 'address', 'description']) text(place[field], `${place.slug}.${field}`);
-    for (const field of ['hours', 'priceNote', 'goodToKnow']) {
+    for (const field of ['id', 'name', 'area', 'address', 'description', 'descriptionZh']) text(place[field], `${place.slug}.${field}`);
+    for (const field of ['hours', 'goodToKnow', 'goodToKnowZh']) {
       assert(place[field] == null || typeof place[field] === 'string', `${place.slug}.${field} must be text`);
     }
+    if (place.goodToKnow) text(place.goodToKnowZh, `${place.slug}.goodToKnowZh`);
     if (place.googlePlaceId != null) assert(typeof place.googlePlaceId === 'string' && /^[A-Za-z0-9_-]+$/.test(place.googlePlaceId), `${place.slug}: invalid Google Place ID`);
     assert(place.hoursSource == null || place.hoursSource === 'Google Maps', `${place.slug}: invalid hours source`);
     assert(place.googleBusinessStatus == null || ['OPERATIONAL','CLOSED_TEMPORARILY','CLOSED_PERMANENTLY'].includes(place.googleBusinessStatus), `${place.slug}: invalid Google business status`);
@@ -42,9 +43,7 @@ export function validatePlaces(places) {
       for (const field of ['credit', 'license', 'changes']) {
         assert(photo[field] == null || typeof photo[field] === 'string', `${place.slug}: photo ${field} must be text`);
       }
-      if (photo.src.startsWith('/images/')) {
-        assert(!decodeURIComponent(photo.src).split('/').includes('..') && !photo.src.includes('\\'), 'invalid local photo path');
-      } else webUrl(photo.src, 'photo src');
+      webUrl(photo.src, 'photo src');
       if (photo.sourceUrl) webUrl(photo.sourceUrl, 'photo source URL');
       if (photo.licenseUrl) webUrl(photo.licenseUrl, 'photo license URL');
     }
@@ -54,13 +53,14 @@ export function validatePlaces(places) {
 export function publicPlaces(places) {
   validatePlaces(places);
   return places.filter(p => p.status === 'Published').map(p => ({
-    id: p.id, slug: p.slug, name: p.name, category: p.category, area: p.area,
-    address: p.address, lat: p.lat, lng: p.lng, description: p.description,
-    googleMapsUrl: p.googleMapsUrl, websiteUrl: p.websiteUrl || '',
-    photos: p.photos.map(({src, alt, credit, sourceUrl, license, licenseUrl, changes}) => ({src, alt, credit, sourceUrl, license, licenseUrl, changes})),
-    ...(p.hours ? {hours: p.hours} : {}), ...(p.priceNote ? {priceNote: p.priceNote} : {}),
+    slug: p.slug, name: p.name, category: p.category, area: p.area,
+    address: p.address, lat: p.lat, lng: p.lng, description: p.description, descriptionZh: p.descriptionZh,
+    googleMapsUrl: p.googleMapsUrl,
+    ...(p.websiteUrl ? {websiteUrl: p.websiteUrl} : {}),
+    ...(p.photos.length ? {photos: p.photos.map(({src, alt}) => ({src, alt}))} : {}),
+    ...(p.hours ? {hours: p.hours} : {}),
     ...(p.googlePlaceId ? {googlePlaceId: p.googlePlaceId} : {}),
     ...(p.googleBusinessStatus ? {googleBusinessStatus: p.googleBusinessStatus} : {}),
-    ...(p.goodToKnow ? {goodToKnow: p.goodToKnow} : {}),
+    ...(p.goodToKnow ? {goodToKnow: p.goodToKnow, goodToKnowZh: p.goodToKnowZh} : {}),
   }));
 }

@@ -28,7 +28,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城内 Ratchapakhinai 路、靠近清曼寺的老牌小馆，以镬气十足的炒宽河粉见长，是护城河内颇具年头的地道餐馆之一。"
   },
   {
     "id": "mitmai",
@@ -59,7 +60,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 9:00 PM\nTuesday:\n10:00 AM – 9:00 PM\nWednesday:\n10:00 AM – 9:00 PM\nThursday:\n10:00 AM – 9:00 PM\nFriday:\n10:00 AM – 9:00 PM\nSaturday:\n10:00 AM – 9:00 PM\nSunday:\n10:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于古城 Ratchamanka 路的云南菜馆，菜单包含云南火腿菜式以及猪颈肉拌黄瓜等风味小菜。"
   },
   {
     "id": "jok-somphet",
@@ -94,7 +96,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于北侧护城河畔 Si Phum 路的粥铺，把各式米粥、广式点心与盖饭汇集于同一家古城老店。"
   },
   {
     "id": "reform-kafe",
@@ -133,7 +136,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 10:00 PM\nTuesday:\n9:00 AM – 10:00 PM\nWednesday:\n9:00 AM – 10:00 PM\nThursday:\n9:00 AM – 10:00 PM\nFriday:\n9:00 AM – 10:00 PM\nSaturday:\n9:00 AM – 10:00 PM\nSunday:\n9:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城北缘 Green Tiger House 内的纯素餐厅，菜单横跨泰式咖喱、面食、沙拉以及汉堡、意面等西式餐点，同时供应鲜榨果汁、奶昔与咖啡，并与酒店共享庭院和一层空间。"
   },
   {
     "id": "the-larder",
@@ -164,7 +168,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 3:30 PM\nTuesday:\n8:00 AM – 3:30 PM\nWednesday:\n8:00 AM – 3:30 PM\nThursday:\n8:00 AM – 3:30 PM\nFriday:\n8:00 AM – 3:30 PM\nSaturday:\n8:00 AM – 3:30 PM\nSunday:\n8:00 AM – 3:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼区北端 Suk Kasem 路的一家小巧咖啡餐吧，主打早餐、早午餐、三明治等轻食与咖啡。空间紧凑自在，适合逛宁曼小巷间隙落脚用餐。"
   },
   {
     "id": "tong-tem-toh",
@@ -211,7 +216,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 11:00 PM\nTuesday:\n8:00 AM – 11:00 PM\nWednesday:\n8:00 AM – 11:00 PM\nThursday:\n8:00 AM – 11:00 PM\nFriday:\n8:00 AM – 11:00 PM\nSaturday:\n8:00 AM – 11:00 PM\nSunday:\n8:00 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路 13 巷的泰北菜馆，主打适合分享的地方菜色。菜单通过各式辣椒蘸酱、咖喱、时蔬与肉类菜肴呈现兰纳风味；周边咖啡馆与小店林立，逛宁曼时顺路用餐非常方便。"
   },
   {
     "id": "khao-soi-nimman",
@@ -258,7 +264,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 9:00 PM\nTuesday:\n10:00 AM – 9:00 PM\nWednesday:\n10:00 AM – 9:00 PM\nThursday:\n10:00 AM – 9:00 PM\nFriday:\n10:00 AM – 9:00 PM\nSaturday:\n10:00 AM – 9:00 PM\nSunday:\n10:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路 7 巷的泰北咖喱面（Khao Soi）专卖店，将软滑蛋面与酥脆炸面丝搭配浓郁咖喱汤底。地处小店与咖啡馆之间，很适合逛街途中顺路打卡。本条目对应 7 巷 22 号门店。"
   },
   {
     "id": "blackitch-artisan-kitchen",
@@ -293,7 +300,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nTuesday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nWednesday:\nClosed\nThursday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nFriday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nSaturday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nSunday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路 7 巷的主厨餐桌（Chef's Table）餐厅，围绕泰国本土食材设计菜单，擅长采集、腌渍与发酵工艺，并注重物尽其用的烹饪理念。官网要求午餐与晚餐均须提前预约。"
   },
   {
     "id": "maadae-slow-fish-kitchen",
@@ -332,7 +340,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\nClosed\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于塔佩路的海鲜厨房，将泰南小型渔村的新鲜渔获带到清迈，结合家传食谱与清迈周边食材烹制。餐厅遵循慢食理念，每日供应的鱼种与菜式会随渔获变化。"
   },
   {
     "id": "rasik-local-kitchen",
@@ -371,7 +380,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 – 9:00 PM\nTuesday:\nClosed\nWednesday:\n5:00 – 9:00 PM\nThursday:\n5:00 – 9:00 PM\nFriday:\n5:00 – 9:00 PM\nSaturday:\n5:00 – 9:00 PM\nSunday:\n5:00 – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Sridonchai 路的小型餐厅，以当代手法重新诠释泰式料理，围绕应季食材展开，擅长炭火炙烤与海鲜烹调。因餐位有限，泰国国家旅游局建议前往前提前订位。"
   },
   {
     "id": "l-opera",
@@ -402,7 +412,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 7:00 PM\nTuesday:\n7:00 AM – 7:00 PM\nWednesday:\n7:00 AM – 7:00 PM\nThursday:\n7:00 AM – 7:00 PM\nFriday:\n7:00 AM – 7:00 PM\nSaturday:\n7:00 AM – 7:00 PM\nSunday:\n7:00 AM – 7:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Sridonchai 路、靠近安纳塔拉酒店的法式烘焙坊，供应闪电泡芙、歌剧院蛋糕等法式甜点及咖啡。本条目为河畔片区门店。"
   },
   {
     "id": "laap-dii-khom-khon-yong",
@@ -437,7 +448,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 7:00 PM\nTuesday:\n7:00 AM – 7:00 PM\nWednesday:\n7:00 AM – 7:00 PM\nThursday:\n7:00 AM – 7:00 PM\nFriday:\n7:00 AM – 7:00 PM\nSaturday:\n7:00 AM – 7:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城北侧昌普（Chang Phueak）区的泰北菜馆，专攻凉拌肉末（Laap）及地方风味，其中熟猪肉 Laap 尤为受推崇。本条目特指昌普门店，而非其他片区的同名餐馆。"
   },
   {
     "id": "pathom",
@@ -472,7 +484,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:30 AM – 1:30 PM\nTuesday:\n6:30 AM – 1:30 PM\nWednesday:\nClosed\nThursday:\n6:30 AM – 1:30 PM\nFriday:\n6:30 AM – 1:30 PM\nSaturday:\n6:30 AM – 1:30 PM\nSunday:\n6:30 AM – 1:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于北护城河外昌普路的泰式潮汕粥店，一碗清粥可搭配多道小炒共享，是单碗粉面之外的舒心选择。地图上也标注为 Khao Tom Phatom。"
   },
   {
     "id": "naam-ngiao-phayao",
@@ -503,7 +516,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 8:00 PM\nTuesday:\n8:00 AM – 8:00 PM\nWednesday:\n8:00 AM – 8:00 PM\nThursday:\n8:00 AM – 8:00 PM\nFriday:\n8:00 AM – 8:00 PM\nSaturday:\n8:00 AM – 8:00 PM\nSunday:\n8:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城南侧 Hai Ya 片区的小餐馆，以帕尧风味番茄肉酱米线（Nam Ngiao）命名，米粉配以鲜香微酸的泰北汤底。本条目特指地图标注的南护城河外门店。"
   },
   {
     "id": "khao-soi-prince",
@@ -542,7 +556,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 5:00 PM\nTuesday:\n11:00 AM – 5:00 PM\nWednesday:\n11:00 AM – 5:00 PM\nThursday:\n11:00 AM – 5:00 PM\nFriday:\n11:00 AM – 5:00 PM\nSaturday:\n11:00 AM – 5:00 PM\nSunday:\n11:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈市中心以北 Mae Jo 片区的家族面馆，以手工蛋面和清真风味泰北咖喱面闻名。店家已从旧城区原址搬迁，规划行程时请按 Mae Jo 新址导航。"
   },
   {
     "id": "kong-kham",
@@ -577,7 +592,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 9:00 PM\nTuesday:\n9:00 AM – 9:00 PM\nWednesday:\n9:00 AM – 9:00 PM\nThursday:\n9:00 AM – 9:00 PM\nFriday:\n9:00 AM – 9:00 PM\nSaturday:\n9:00 AM – 9:00 PM\nSunday:\n9:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林（Mae Rim）的泰北菜馆，也常拼作 Gongkham，招牌包括鱼肉 Laap、特色时蔬以及泰北炖猪肉咖喱（Hang Leh）。位置远离市中心，建议安排为北上行程的一站，而非古城顺路餐。"
   },
   {
     "id": "kafe-1985",
@@ -608,7 +624,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 12:00 AM\nTuesday:\n9:00 AM – 12:00 AM\nWednesday:\n9:00 AM – 12:00 AM\nThursday:\nClosed\nFriday:\n9:00 AM – 12:00 AM\nSaturday:\n9:00 AM – 12:00 AM\nSunday:\n9:00 AM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "东护城河畔 Moon Muang 路的随性酒馆，供应啤酒与泰式下酒小食，多年来一直是本地居民与旅人的相聚老地方。"
   },
   {
     "id": "the-white-rabbit",
@@ -651,7 +668,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隐身于古城 Phrapokklao 路二楼的鸡尾酒吧，酒单融合经典款与自创特调。小巧安静的空间与热闹的现场音乐酒吧形成鲜明对比，到访时需留意二楼入口。"
   },
   {
     "id": "graph-cafe",
@@ -694,7 +712,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "GRAPH 最初的古城小巷始祖店，在融合艺术与设计气息的紧凑空间内，提供经典冲煮与创意特调咖啡。本条目特指 Rajvithi 1 巷老店，品牌在清迈另有多家分店。"
   },
   {
     "id": "brine",
@@ -725,7 +744,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:30 PM – 12:00 AM\nTuesday:\n6:30 PM – 12:00 AM\nWednesday:\n6:30 PM – 12:00 AM\nThursday:\n6:30 PM – 12:00 AM\nFriday:\n6:30 PM – 12:00 AM\nSaturday:\n6:30 PM – 12:00 AM\nSunday:\n6:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路 5 巷的鸡尾酒吧，入选近期清迈美食指南的推荐饮酒去处，为白日咖啡云集的宁曼区增添夜间小酌选择。请认准 5 巷地址，以免与其他同名商户混淆。"
   },
   {
     "id": "ristr8to",
@@ -776,7 +796,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 5:30 PM\nTuesday:\n7:00 AM – 5:30 PM\nWednesday:\n7:00 AM – 5:30 PM\nThursday:\n7:00 AM – 5:30 PM\nFriday:\n7:00 AM – 5:30 PM\nSaturday:\n7:00 AM – 5:30 PM\nSunday:\n7:00 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路主干道的精品咖啡馆，主打自家烘焙咖啡豆与意式浓缩，主理人曾在澳大利亚深耕咖啡师生涯后回到清迈开店。本条目特指主路门店，区别于同属 Roast8ry 旗下的其他分店。"
   },
   {
     "id": "seven-pounds",
@@ -807,7 +828,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n5:30 PM – 12:00 AM\nWednesday:\n5:30 PM – 12:00 AM\nThursday:\n5:30 PM – 12:00 AM\nFriday:\n5:30 PM – 12:00 AM\nSaturday:\n5:30 PM – 12:00 AM\nSunday:\n5:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼区北侧的花园酒吧，拥有露天座位并偶有音乐演出，户外环境轻松惬意，适合夜晚小酌。"
   },
   {
     "id": "living-machine",
@@ -838,7 +860,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路 7 巷的社区型小酒吧，氛围轻松自在，适合喝杯啤酒聊聊天，巷弄本身也是其社交氛围的一部分。"
   },
   {
     "id": "bar-san",
@@ -869,7 +892,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于萍河畔 Charoen Prathet 路的鸡尾酒吧，专注于调酒本身，氛围更贴近老商埠小酒馆而非大型夜店，适合搭配河畔夜游顺道一访。"
   },
   {
     "id": "bubbles",
@@ -909,7 +933,9 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 – 10:00 PM\nTuesday:\n5:00 – 10:00 PM\nWednesday:\n5:00 – 10:00 PM\nThursday:\n5:00 – 10:00 PM\nFriday:\n5:00 – 10:00 PM\nSaturday:\n5:00 – 10:00 PM\nSunday:\n5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈安纳塔拉度假酒店（Anantara Chiang Mai Resort）的屋顶鸡尾酒吧，可俯瞰萍河景致，供应调酒与轻食。本条目以酒店为抵达点，前往前建议先确认酒店最新的屋顶准入与预约规定。",
+    "goodToKnowZh": "地图定位在清迈安纳塔拉度假酒店（Anantara Chiang Mai Resort），抵达后请向前台询问前往 Bubbles 屋顶酒吧。"
   },
   {
     "id": "flo-coffee-brewers",
@@ -944,7 +970,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于萍河东岸老商埠骑楼内的咖啡馆，专注手冲与精选咖啡豆。主理人曾在访谈中分享从设计与社区工作转向咖啡烘焙与冲煮的历程。"
   },
   {
     "id": "akha-ama",
@@ -979,7 +1006,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 6:00 PM\nTuesday:\n8:00 AM – 6:00 PM\nWednesday:\n8:00 AM – 6:00 PM\nThursday:\n8:00 AM – 6:00 PM\nFriday:\n8:00 AM – 6:00 PM\nSaturday:\n8:00 AM – 6:00 PM\nSunday:\n8:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "阿卡阿玛咖啡在古城 Ratchadamnoen 路的帕辛分店。品牌与泰北原住民咖啡种植社区合作，专注泰国本土豆。本条目特指帕辛店，区别于北护城河外的老店及城外的 Living Factory。"
   },
   {
     "id": "wua-lai-saturday-walking-street",
@@ -1038,7 +1066,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\nClosed\nFriday:\nClosed\nSaturday:\n5:00 – 11:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "每周六傍晚在清迈门南侧展开的夜市，沿以银器工艺闻名的瓦莱路（Wua Lai Road）延绵铺开，汇集手工艺品、服饰、纪念品与街头小吃。地图定位在夜市北端起点，摊位沿整条街延伸。"
   },
   {
     "id": "jing-jai-market",
@@ -1093,7 +1122,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 9:00 PM\nTuesday:\n9:00 AM – 9:00 PM\nWednesday:\n9:00 AM – 9:00 PM\nThursday:\n9:00 AM – 9:00 PM\nFriday:\n9:00 AM – 9:00 PM\nSaturday:\n9:00 AM – 9:00 PM\nSunday:\n9:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隶属 Jing Jai Central 综合体，汇聚本地农产农户、手作人与文创摊位。周末市集只是整片园区的一部分，园区内还设有常驻商店、餐饮与艺廊。地图标注园区位置，各摊位与活动开放时间可能不同。"
   },
   {
     "id": "riverside-bar-restaurant",
@@ -1144,7 +1174,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 1:00 AM\nTuesday:\n11:00 AM – 1:00 AM\nWednesday:\n11:00 AM – 1:00 AM\nThursday:\n11:00 AM – 1:00 AM\nFriday:\n11:00 AM – 1:00 AM\nSaturday:\n11:00 AM – 1:00 AM\nSunday:\n11:00 AM – 1:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "萍河东岸经营多年的老牌河畔餐吧，集餐饮、美酒与现场音乐于一体，设有主舞台区、临河露台及较安静的二楼空间，另提供需单独预约及按班次发船的游河晚餐。"
   },
   {
     "id": "warorot-market",
@@ -1211,7 +1242,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "又称“大市场（Kad Luang）”，是古城以东历史悠久的传统市场。多层室内市场售卖食品、衣物与日用百货，周边巷弄更聚集了众多小店和摊贩。地图标点为主市场大楼，而非整片周边商圈。"
   },
   {
     "id": "sunday-walking-street",
@@ -1270,7 +1302,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\nClosed\nFriday:\nClosed\nSaturday:\nClosed\nSunday:\n5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "每周日傍晚从塔佩门沿 Ratchadamnoen 路向古城中心延伸的大型步行夜市，涵盖手工艺品、伴手礼与美食，热闹气息一直蔓延到沿街寺庙庭院与支巷。地图标记夜市中心段而非单一入口。"
   },
   {
     "id": "chiang-mai-night-bazaar",
@@ -1317,7 +1350,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "沿 Chang Khlan 路延续多年的夜间商圈，摊位售卖服饰、工艺品与纪念品，周边遍布餐厅、酒吧及其他夜市。地图标点为主市场位置，广义夜市片区范围更广且包含多个独立命名市场。"
   },
   {
     "id": "kad-na-mor-market",
@@ -1352,7 +1386,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 – 10:30 PM\nTuesday:\n5:00 – 10:30 PM\nWednesday:\n5:00 – 10:30 PM\nThursday:\n5:00 – 10:30 PM\nFriday:\n5:00 – 10:30 PM\nSaturday:\n5:00 – 10:30 PM\nSunday:\n5:00 – 10:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈大学附近 Huay Kaew 路的大学城夜市，《孤独星球》指南重点提及这里的服饰、包袋与家居小物，逛街氛围与护城河周边夜市截然不同。"
   },
   {
     "id": "chang-phuak-gate-night-market",
@@ -1395,7 +1430,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "聚集在北护城河昌普门外的夜间美食摊群，一处即可尝遍各家厨师的拿手菜，摊位旁配有简易桌椅。各摊贩的出摊时间不尽相同。"
   },
   {
     "id": "wat-phra-that-doi-suthep",
@@ -1465,7 +1501,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 9:00 PM\nTuesday:\n5:00 AM – 9:00 PM\nWednesday:\n5:00 AM – 9:00 PM\nThursday:\n5:00 AM – 9:00 PM\nFriday:\n5:00 AM – 9:00 PM\nSaturday:\n5:00 AM – 9:00 PM\nSunday:\n5:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "俯瞰清迈全城的山顶古寺（双龙寺），以吸引全泰佛教信众朝拜的金色佛塔为核心。纳迦（双龙）长阶通往主殿，观景露台可远眺全城。寺庙位于城西素贴山上，需与古城寺庙分开安排行程。"
   },
   {
     "id": "kruba-srivichai-monument",
@@ -1496,7 +1533,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于素贴山脚下，纪念带领修建上山公路的泰北高僧古巴洗威猜（Kruba Srivichai）。这里至今香火不断，前往双龙寺前顺道驻足，能为山寺之行增添历史脉络。"
   },
   {
     "id": "huay-kaew-waterfall",
@@ -1539,7 +1577,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM\nTuesday:\n8:30 AM – 4:30 PM\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于素贴山脚、素贴-培山国家公园内的一处小型瀑布。泰国官方旅游目录介绍其高约十米、林木环绕，紧邻城市西缘，适合作为轻量自然小憩，而非远途进山行程。"
   },
   {
     "id": "bhubing-palace",
@@ -1608,7 +1647,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 5:30 PM\nTuesday:\n6:00 AM – 5:30 PM\nWednesday:\n6:00 AM – 5:30 PM\nThursday:\n6:00 AM – 5:30 PM\nFriday:\n6:00 AM – 5:30 PM\nSaturday:\n6:00 AM – 5:30 PM\nSunday:\n6:00 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隐匿在素贴山林间的清幽古寺，殿宇散落于林木之中，一道小瀑布穿寺而过。其佛塔兼具缅甸与孟族建筑元素，为清迈寺庙风貌增添了另一条脉络，氛围与山顶宏大的双龙寺截然不同。"
   },
   {
     "id": "wat-chedi-luang",
@@ -1667,7 +1707,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 10:30 PM\nTuesday:\n5:00 AM – 10:30 PM\nWednesday:\n5:00 AM – 10:30 PM\nThursday:\n5:00 AM – 10:30 PM\nFriday:\n5:00 AM – 10:30 PM\nSaturday:\n5:00 AM – 10:30 PM\nSunday:\n5:00 AM – 10:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈古城正中的核心古寺（契迪龙寺），围绕一座宏伟的砖砌大佛塔遗迹而建。除了著名古塔外，主殿立佛与周边殿堂也值得细看，地处中心，步行串联周边寺庙十分便利。"
   },
   {
     "id": "wat-phra-singh",
@@ -1734,7 +1775,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:30 AM – 7:30 PM\nTuesday:\n5:30 AM – 7:30 PM\nWednesday:\n5:30 AM – 7:30 PM\nThursday:\n5:30 AM – 7:30 PM\nFriday:\n5:30 AM – 7:30 PM\nSaturday:\n5:30 AM – 7:30 PM\nSunday:\n5:30 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城著名古寺（帕辛寺），赖坎殿（Wihan Lai Kham）内供奉着备受尊崇的帕辛佛像。殿内兰纳壁画、金色佛塔与其余殿堂均值得细赏，是步行了解泰北佛教艺术的精华一站。"
   },
   {
     "id": "wat-phan-tao",
@@ -1803,7 +1845,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 7:00 PM\nTuesday:\n7:00 AM – 7:00 PM\nWednesday:\n7:00 AM – 7:00 PM\nThursday:\n7:00 AM – 7:00 PM\nFriday:\n7:00 AM – 7:00 PM\nSaturday:\n7:00 AM – 7:00 PM\nSunday:\n7:00 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "紧邻契迪龙寺的精巧古寺（盼道寺），以全木构大殿闻名。入口上方的孔雀木雕徽记与殿内佛像格外动人，清雅的木构尺度为古城以砖塔、金塔为主的寺庙漫步增添了别样层次。"
   },
   {
     "id": "wat-lok-moli",
@@ -1852,7 +1895,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城北护城河外缘，将兰纳风格木构大殿与气势沉稳的裸砖佛塔融为一体。漫步寺内可留意砖砌山门与层叠飞檐，紧邻护城河，很适合作为古城北部寺庙步行的延伸一站。"
   },
   {
     "id": "wat-chiang-man",
@@ -1891,7 +1935,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 7:00 PM\nTuesday:\n5:00 AM – 7:00 PM\nWednesday:\n5:00 AM – 7:00 PM\nThursday:\n5:00 AM – 7:00 PM\nFriday:\n5:00 AM – 7:00 PM\nSaturday:\n5:00 AM – 7:00 PM\nSunday:\n5:00 AM – 7:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "与清迈建城历史紧密相连的古城重要古寺（清曼寺），最引人注目的是基座四周雕满石象托举塔身的象塔，寺内亦供奉珍贵佛像，是追溯清迈宗教史的重要去处。"
   },
   {
     "id": "bua-tong-sticky-waterfall",
@@ -1946,7 +1991,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "俗称“黏黏瀑布”，是位于清迈北侧湄登（Mae Taeng）的石灰岩瀑布。浅色钙华岩面使其有别于泰北常见的深色岩瀑，溪流掩映在树林间。规划戏水或攀瀑前请先确认景区最新开放规定与安全条件。"
   },
   {
     "id": "sri-lanna-national-park",
@@ -2001,7 +2047,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJPbK41TIQ2jARBAogm3Ibo-I",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隶属诗丽兰纳国家公园的群山环抱水库，位于清迈以北。官方旅游目录列出游湖与水上木屋体验。乘船或入住浮屋需联系具体营运商预约，本条目代表水库大坝本体而非某一家水上商户。"
   },
   {
     "id": "queen-sirikit-botanic-gardens",
@@ -2044,7 +2091,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM\nTuesday:\n8:30 AM – 4:30 PM\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于湄林群山中的诗丽吉王后植物园，集植物保育、山林步道与树冠栈道于一体，园内涵盖温室展馆、兰花苗圃、树木园步道与自然科学博物馆。占地广阔、分区众多，适合单独安排半日或一日游。"
   },
   {
     "id": "mae-sa-waterfall",
@@ -2095,7 +2143,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM\nTuesday:\n8:30 AM – 4:30 PM\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林的多级层叠瀑布，沿林间溪畔步道即可逐级探访。瀑布属于素贴-培山国家公园地貌，沿途设有多处观景歇脚点，出行建议结合当地天气与步道湿滑状况规划。"
   },
   {
     "id": "three-kings-monument",
@@ -2130,7 +2179,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城核心广场上的城市纪念碑，塑有兰纳建城者孟莱王与兰甘亨王、南蒙王三位君主像。广场是古城历史中枢，常举办公共文化活动，也适合作为参观周边市立博物馆或古城步行的集合点。"
   },
   {
     "id": "lanna-folklife-museum",
@@ -2173,7 +2223,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "由清迈市政府运营的兰纳民俗博物馆，系统呈现泰北习俗、手工艺与佛教艺术，常设展涵盖祭祀器物、壁画、织物、陶瓷与漆器。馆舍设于古城旧法院建筑内，能帮你更好读懂清迈各地的寺庙与手造器物。"
   },
   {
     "id": "chiang-mai-historical-centre",
@@ -2238,7 +2289,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "市立清迈艺术文化中心，通过模型、影像与图文梳理清迈建城、历代君主、多元社群与日常生活的演变，将古城与整个兰纳文化脉络相连，很适合作为徒步游览古城古迹前的背景导览。"
   },
   {
     "id": "northern-people-s-history-hall",
@@ -2317,7 +2369,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 8:00 PM\nTuesday:\n8:00 AM – 8:00 PM\nWednesday:\n8:00 AM – 8:00 PM\nThursday:\n8:00 AM – 8:00 PM\nFriday:\n8:00 AM – 8:00 PM\nSaturday:\n8:00 AM – 8:00 PM\nSunday:\n8:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Doi Saket 乡村田野与山丘环抱中的天然温泉。泰国机场局介绍其分设公共浴区与游客泡汤区，提供私汤与矿泉池。建议将其视为成熟温泉园区前往，出发前先确认当日开放的泡汤项目。"
   },
   {
     "id": "teen-tok-royal-project-development-center",
@@ -2348,7 +2401,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "专注高山农业发展的皇家项目示范与学习中心，设有示范田，推广阿拉比卡咖啡、菌菇、蔬果种植及水土保育技术，有助于了解 Mae On 山林间农耕社群的生计图景。"
   },
   {
     "id": "doi-chaang",
@@ -2449,7 +2503,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 6:00 PM\nTuesday:\n8:00 AM – 6:00 PM\nWednesday:\n8:00 AM – 6:00 PM\nThursday:\n8:00 AM – 6:00 PM\nFriday:\n8:00 AM – 6:00 PM\nSaturday:\n8:00 AM – 6:00 PM\nSunday:\n8:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 One Nimman 对面、宁曼路北端的独立咖啡馆，供应咖啡、特调饮品与烘焙甜点，很适合逛 Rin Kham 路口一带小店与咖啡馆时顺道坐坐。"
   },
   {
     "id": "ministry-of-roasters",
@@ -2488,7 +2543,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于昌莫（Chang Moi）路的烘焙咖啡品牌清迈分店，弧形建筑立面灵感源自咖啡烘焙曲线，曾被精品咖啡协会（SCA）记录收录。店内专注咖啡与冲煮，本条目为清迈店而非曼谷门店。"
   },
   {
     "id": "roast8ry-lab",
@@ -2523,7 +2579,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "宁曼区的精品咖啡据点，由擅长拉花的 Roast8ry 团队打造，专注于意式浓缩与咖啡萃取体验。本馆位于宁曼路 3 巷，与主路上的 Ristr8to 属不同门店，导航时请认准 3 巷地址。"
   },
   {
     "id": "chiang-mai-originalive",
@@ -2556,7 +2613,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJSyufXZo72jARa-4ackhQrfE",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_TEMPORARILY"
+    "googleBusinessStatus": "CLOSED_TEMPORARILY",
+    "descriptionZh": "支持清迈本土原创与独立音乐的小型现场演出空间，演出聚焦本地乐队与客座音乐人而非千篇一律的翻唱。每场阵容、入场方式与开演时间均不同，前往前建议先查看最新演出预告。"
   },
   {
     "id": "thapae-east",
@@ -2641,7 +2699,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:00 AM\nTuesday:\n7:00 PM – 12:00 AM\nWednesday:\n7:00 PM – 12:00 AM\nThursday:\n7:00 PM – 12:00 AM\nFriday:\n7:00 PM – 12:00 AM\nSaturday:\n7:00 PM – 12:00 AM\nSunday:\n7:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于北护城河畔昌普门附近的知名爵士乐酒吧，常年呈现本地与海外乐手演出，也被荷兰文化数据库收录为重点音乐舞台。出发前可查看其社交账号了解当晚阵容。"
   },
   {
     "id": "the-a-ter",
@@ -2680,7 +2739,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:30 PM – 12:00 AM\nTuesday:\n5:30 PM – 12:00 AM\nWednesday:\n5:30 PM – 12:00 AM\nThursday:\n5:30 PM – 12:00 AM\nFriday:\n5:30 PM – 12:00 AM\nSaturday:\n5:30 PM – 12:00 AM\nSunday:\n5:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Charoen Prathet 路、融合现场音乐与餐酒的空间，独立于附近的 Bar.San. 等河畔酒吧。不同夜晚的演出形式与订座规则各异，建议提前查看官方排期挑选心仪场次。"
   },
   {
     "id": "sudsanan",
@@ -2719,7 +2779,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "与清迈民谣音乐圈渊源深厚的音乐餐吧，提供餐酒并伴随不定期变动的现场演出。目前门店已迁至 Huay Kaew 2 巷，请按现址导航，勿参考旧攻略里的桑迪坦地址。"
   },
   {
     "id": "warm-up-cafe",
@@ -2754,7 +2815,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 3:00 AM\nTuesday:\n7:00 PM – 3:00 AM\nWednesday:\n7:00 PM – 3:00 AM\nThursday:\n7:00 PM – 3:00 AM\nFriday:\n7:00 PM – 3:00 AM\nSaturday:\n7:00 PM – 3:00 AM\nSunday:\n7:00 PM – 3:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "宁曼区历史悠久的夜生活地标，集合酒水、现场乐队与舞池空间，见于《孤独星球》推荐。前往前建议先查看近期演出排期与入场要求。"
   },
   {
     "id": "tawandang-mahason",
@@ -2785,7 +2847,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:00 AM\nTuesday:\n7:00 PM – 12:00 AM\nWednesday:\n7:00 PM – 12:00 AM\nThursday:\n7:00 PM – 12:00 AM\nFriday:\n7:00 PM – 12:00 AM\nSaturday:\n7:00 PM – 12:00 AM\nSunday:\n7:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼外缘运河路（Canal Road）的大型现场音乐与夜生活场所，宏大的舞台表演氛围与古城小酒馆截然不同。出发前可向清迈门店确认当晚节目与入场安排。"
   },
   {
     "id": "myst",
@@ -2864,7 +2927,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 5:15 PM\nTuesday:\n8:30 AM – 5:15 PM\nWednesday:\n8:30 AM – 5:15 PM\nThursday:\n8:30 AM – 5:15 PM\nFriday:\n8:30 AM – 5:15 PM\nSaturday:\n8:30 AM – 5:15 PM\nSunday:\n8:30 AM – 5:15 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林的户外手作博物园区，生动展示大象粪便纤维如何一步步制成手工纸。导览会演示完整造纸流程，工坊则可亲手体验纸艺制作；园内另有游乐区、咖啡馆和礼品店，属于零骑乘的手工艺生态园区。"
   },
   {
     "id": "siam-insect-zoo",
@@ -2911,7 +2975,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林的昆虫博物馆与活体展园，融合标本收藏与微型自然世界科普，园区饲养多种昆虫并设有标本采集制作等研学活动。具体开放的体验项目建议行前确认，勿轻信过往旧通知。"
   },
   {
     "id": "pongyang-jungle-coaster-zipline",
@@ -2972,7 +3037,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 10:00 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\n8:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "将泰菜烹饪课程与沙拉披（Saraphi）田园农场相结合的厨艺学校，开设全天及半天课程，包含逛菜场与采摘食材的泰北专题课。学员享有独立灶台，预约时请确认课表与接送安排。"
   },
   {
     "id": "thai-akha-cooking-school",
@@ -3003,7 +3069,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 10:00 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\n8:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "在开放式厨房教授泰式与阿卡族料理的厨艺学校，由阿卡族创始人分享本族饮食文化。每人配有独立操作台，分设早晚班次，预订时可根据行程挑选时段并提前告知饮食忌口。"
   },
   {
     "id": "may-kaidee",
@@ -3038,7 +3105,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "主打纯素泰菜的 May Kaidee 清迈厨艺学校，提供短课与进阶课程，教授多种素食版经典泰菜技艺。厨艺学校位于萍河东岸 Charoen Muang 2 巷，与该品牌的餐厅地址不同。"
   },
   {
     "id": "jungle-flight-chiang-mai",
@@ -3099,7 +3167,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 5:30 PM\nTuesday:\n8:30 AM – 5:30 PM\nWednesday:\n8:30 AM – 5:30 PM\nThursday:\n8:30 AM – 5:30 PM\nFriday:\n8:30 AM – 5:30 PM\nSaturday:\n8:30 AM – 5:30 PM\nSunday:\n8:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Doi Saket 县 Mae Ton Luang 山区的丛林飞跃场地，涵盖高空滑索、吊桥与速降项目。不同套餐包含的线路各异，且地处清迈市区之外，预订前请直接与营运方核实行程套餐、接送及参与条件。"
   },
   {
     "id": "mae-sa-valley",
@@ -3228,7 +3297,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 10:00 PM\nTuesday:\n10:00 AM – 10:00 PM\nWednesday:\n10:00 AM – 10:00 PM\nThursday:\n10:00 AM – 10:00 PM\nFriday:\n10:00 AM – 10:00 PM\nSaturday:\n10:00 AM – 10:00 PM\nSunday:\n10:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "矗立在 Huay Kaew 路与宁曼交汇的 Rin Kham 路口的多层购物中心，汇集时尚美妆品牌、餐饮、影院与生活服务，是逛完宁曼独立小店后吹空调休整的室内之选。"
   },
   {
     "id": "han-thueng-chiang-mai",
@@ -3263,7 +3333,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nTuesday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nWednesday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nThursday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nFriday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nSaturday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nSunday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈大学后方素贴片区、靠近悟孟寺一侧的泰北菜馆，地方菜选择十分丰富，适合三五好友点上一桌分享。本条目为总店位置，区别于其他名称相近的泰北餐馆。"
   },
   {
     "id": "huan-soontaree",
@@ -3298,7 +3369,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:30 – 11:00 PM\nTuesday:\n4:30 – 11:00 PM\nWednesday:\n4:30 – 11:00 PM\nThursday:\n4:30 – 11:00 PM\nFriday:\n4:30 – 11:00 PM\nSaturday:\n4:30 – 11:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈市区北侧萍河畔的兰纳风情餐厅，与泰北民谣歌手 Soontaree Vechanont 渊源颇深，将地道泰北菜与现场民谣融于临河大宅之中，用餐氛围比古城小店更加开阔舒展。"
   },
   {
     "id": "sai-oua-mae-nim",
@@ -3333,7 +3405,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄康蓬村（Mae Kampong）的地方小店，以香草风味浓郁的泰北烤肠（Sai Oua）闻名，同时供应其他泰北小吃。地图标注村内这家招牌香肠店本身，而非市区市场摊位。"
   },
   {
     "id": "wat-suan-dok",
@@ -3376,7 +3449,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城以西的松德寺，以大片洁白的清迈王室骨灰佛塔群与宏大寺殿著称，殿内供奉着青铜浇铸的帕昭考图佛像。开阔疏朗的寺地气象与古城内紧凑密集的庙宇截然不同。"
   },
   {
     "id": "wat-chet-yot",
@@ -3415,7 +3489,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "因主殿顶部矗立七座尖塔而得名的七旋塔寺（Wat Chet Yot），建筑形制源自印度菩提伽耶摩诃菩提寺，外墙留存精美的兰纳灰泥浮雕。地处古城西北，展现了不同于古城中心寺庙的建筑脉络。"
   },
   {
     "id": "chiang-mai-national-museum",
@@ -3450,7 +3525,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\n9:00 AM – 4:00 PM\nThursday:\n9:00 AM – 4:00 PM\nFriday:\n9:00 AM – 4:00 PM\nSaturday:\n9:00 AM – 4:00 PM\nSunday:\n9:00 AM – 4:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "由泰国艺术厅管理的清迈国家博物馆，系统呈现泰北文化遗产，馆藏涵盖极富区域铸造特色的兰纳青铜佛像。博物馆位于古城北侧高速公路旁，毗邻古寺七旋塔寺。"
   },
   {
     "id": "sbunnga-textile-museum",
@@ -3515,7 +3591,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 4:00 PM\nTuesday:\n9:00 AM – 4:00 PM\nWednesday:\n9:00 AM – 4:00 PM\nThursday:\n9:00 AM – 4:00 PM\nFriday:\n9:00 AM – 4:00 PM\nSaturday:\n9:00 AM – 4:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于拉玛九世兰纳公园内，聚焦泰北山地民族的文化与日常生活。室内展陈梳理了多个族群与山地发展历程，室外草坪还建有各族民居模型，与清迈艺术历史类博物馆互为补充。"
   },
   {
     "id": "tat-mok-waterfall",
@@ -3598,7 +3675,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:30 AM\nTuesday:\n5:00 PM – 12:30 AM\nWednesday:\n5:00 PM – 12:30 AM\nThursday:\n5:00 PM – 12:30 AM\nFriday:\n5:00 PM – 12:30 AM\nSaturday:\n5:00 PM – 12:30 AM\nSunday:\n5:00 PM – 12:30 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城 Ratvithi 路夜生活聚落里的核心派对酒吧，以音乐、酒水与热闹人群闻名。地图标记主酒吧位置，周边环绕着多家小酒吧与共享露天空间。"
   },
   {
     "id": "thuub-bar",
@@ -3629,7 +3707,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城东侧 Chaiyapoom 路的小型音乐酒吧，入选参考指南推荐，适合作为探索本地夜生活的小巧据点。建议行前留意酒吧动态以查看当晚演出。"
   },
   {
     "id": "ram-bar",
@@ -3668,7 +3747,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 1:00 AM\nTuesday:\n7:00 PM – 1:00 AM\nWednesday:\n7:00 PM – 1:00 AM\nThursday:\n7:00 PM – 1:00 AM\nFriday:\n7:00 PM – 1:00 AM\nSaturday:\n7:00 PM – 1:00 AM\nSunday:\n7:00 PM – 1:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于夜市与萍河之间的 Charoen Prathet 6 巷，主打歌舞变装秀与酒水。演出是这里的核心看点，计划前往前请确认当晚场次与座位安排。"
   },
   {
     "id": "6ixcret",
@@ -3707,7 +3787,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:30 AM\nTuesday:\n7:00 PM – 12:30 AM\nWednesday:\n7:00 PM – 12:30 AM\nThursday:\n7:00 PM – 12:30 AM\nFriday:\n7:00 PM – 12:30 AM\nSaturday:\n7:00 PM – 12:30 AM\nSunday:\n7:00 PM – 12:30 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于夜市大楼高层的变装歌舞酒吧，在 LGBTQ 友好氛围中结合精彩舞台表演与鸡尾酒。具体演出时间及最低消费可能随场次调整，建议行前直接确认。"
   },
   {
     "id": "yawk-bar",
@@ -3738,7 +3819,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:30 PM – 12:00 AM\nTuesday:\n5:30 PM – 12:00 AM\nWednesday:\n5:30 PM – 12:00 AM\nThursday:\n5:30 PM – 12:00 AM\nFriday:\n5:30 PM – 12:00 AM\nSaturday:\n5:30 PM – 12:00 AM\nSunday:\n5:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城西北桑迪坦（Santitham）区 Santiluk 路的社区餐吧，远离宁曼主街的喧嚣，提供接地气的夜间酒食。前往前可查看其动态了解近期音乐、放映或其他活动。"
   },
   {
     "id": "red-bar-cnx",
@@ -3773,7 +3855,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\n8:00 – 11:00 PM\nFriday:\n10:00 PM – 3:00 AM\nSaturday:\n10:00 PM – 3:00 AM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Huay Kaew Complex 顶层的音乐空间，活动涵盖 DJ 电子乐、现场演出与社群派对。因每晚曲风、票务与活动形式皆不相同，建议先查阅官方日历再挑选夜晚前往。"
   },
   {
     "id": "barglory",
@@ -3806,7 +3889,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJVeesqn072jARfrx2cauiGE0",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_PERMANENTLY"
+    "googleBusinessStatus": "CLOSED_PERMANENTLY",
+    "descriptionZh": "位于古城北侧 Glory Boutique Suites 酒店六楼的屋顶酒吧，高空视野与护城河畔街边小酒馆截然不同，适合专程小酌。到访时请按酒店六楼指引上楼，不要在街面寻找独立门面。"
   },
   {
     "id": "street-coffee-crew",
@@ -3837,7 +3921,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "藏身于宁曼西北、清迈大学附近 Chang Khian 居民街巷中的社区咖啡馆，被《孤独星球》列为值得探访的本地独立咖啡据点。"
   },
   {
     "id": "good-view",
@@ -3876,7 +3961,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 1:00 AM\nTuesday:\n5:00 PM – 1:00 AM\nWednesday:\n5:00 PM – 1:00 AM\nThursday:\n5:00 PM – 1:00 AM\nFriday:\n5:00 PM – 1:00 AM\nSaturday:\n5:00 PM – 1:00 AM\nSunday:\n5:00 PM – 1:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "萍河东岸 Charoen Rat 路的知名河畔餐吧，融合餐饮、酒水与临河夜景，是河畔片区极具人气的夜生活去处。本条目为河畔原址老店，区别于别处的同名分店。"
   },
   {
     "id": "mai-heun-60",
@@ -3907,7 +3993,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈以北湄林 San Pong 片区的餐饮小酌据点，适合与湄林一日游顺路安排。地图标注该商户确切位置，而非整个 San Pong 片区。"
   },
   {
     "id": "river-rock-cafe-hill",
@@ -3938,7 +4025,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 8:00 PM\nTuesday:\n9:00 AM – 8:00 PM\nWednesday:\n9:00 AM – 8:00 PM\nThursday:\n9:00 AM – 8:00 PM\nFriday:\n9:00 AM – 8:00 PM\nSaturday:\n9:00 AM – 8:00 PM\nSunday:\n9:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隐于清迈西北湄林山间的咖啡馆，属于远离市区咖啡街区的乡野风景据点。前往需预留出城车程，出发前建议先确认营业状态。"
   },
   {
     "id": "ginger-farm-kitchen",
@@ -3989,7 +4077,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 11:00 PM\nTuesday:\n11:00 AM – 11:00 PM\nWednesday:\n11:00 AM – 11:00 PM\nThursday:\n11:00 AM – 11:00 PM\nFriday:\n11:00 AM – 11:00 PM\nSaturday:\n11:00 AM – 11:00 PM\nSunday:\n11:00 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "主打“从农场到餐桌”理念的泰北餐厅 One Nimman 分店，大量采用自有农场与本地农户栽种的时蔬香草入菜。本条目为 One Nimman 商场内餐厅，区别于郊外的 Ginger Farm 农场乐园。"
   },
   {
     "id": "free-bird-cafe",
@@ -4028,7 +4117,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 8:00 PM\nThursday:\n9:00 AM – 8:00 PM\nFriday:\n9:00 AM – 8:00 PM\nSaturday:\n9:00 AM – 8:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼区的纯素咖啡馆兼社区空间，供应掸邦与缅甸风味菜肴、早餐与饮品，并设有义卖商店，收益用于支持 Thai Freedom House 面向缅甸难民的教育项目。本条目为 Sirimangkalajarn 9 巷现址，非护城河畔旧址。"
   },
   {
     "id": "inclay-studio",
@@ -4067,7 +4157,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 5:00 PM\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\n10:00 AM – 5:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "陶艺家 Jirawong Wongtrangan 的创作工坊，集作品展厅与陶艺体验课于一体。初学者可参加手捏制陶课程，含材料、上釉与烧制；因成品需配合窑期而非当场可取，短途旅行报名前建议先沟通取件或邮寄方式。"
   },
   {
     "id": "heart-n-soul",
@@ -4098,7 +4189,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n10:00 AM – 8:00 PM\nWednesday:\n10:00 AM – 8:00 PM\nThursday:\n10:00 AM – 8:00 PM\nFriday:\n10:00 AM – 8:00 PM\nSaturday:\n10:00 AM – 8:00 PM\nSunday:\n10:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于松德寺附近的一家居家式水疗馆，提供按摩、草药蒸气浴及面部护理。官网主打私密预约制，适合安排在松德片区行程之间，到访前需直接联系水疗馆选定项目并确认时段。"
   },
   {
     "id": "sense-onsen",
@@ -4133,7 +4225,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 10:00 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于松德寺附近的日式私汤水疗馆，提供私密汤池、草药蒸气、泰式按摩、芳疗及多款疗愈套餐。请按官方最新预约方式提前订位；本条目特指松德温泉馆，区别于该品牌在清迈的其他按摩门店。"
   },
   {
     "id": "santitham-plaza",
@@ -4738,7 +4831,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:30 AM – 5:30 PM\nTuesday:\n6:30 AM – 5:30 PM\nWednesday:\n6:30 AM – 5:30 PM\nThursday:\n6:30 AM – 5:30 PM\nFriday:\n6:30 AM – 5:30 PM\nSaturday:\n6:30 AM – 5:30 PM\nSunday:\n6:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林的山水湖泊景区，集湖景餐厅、田园风光与宽阔户外休闲区于一体，适合放慢节奏进行城郊短途游。园区内各项娱乐体验分别运营，出发前可留意开放情况与收费。"
   },
   {
     "id": "maiiam-contemporary-art-museum",
@@ -4781,7 +4875,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 6:00 PM\nTuesday:\nClosed\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\n10:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈以东山甘烹路的私立当代美术馆，由工业厂房改造而成，镜面马赛克外立面极富辨识度。馆内呈现泰国与东南亚当代艺术常设展、特展、影像及公教活动，并附设咖啡馆与艺术商店，与古城传统寺庙形成鲜明对照。"
   },
   {
     "id": "san-kamphaeng-hot-springs",
@@ -4812,7 +4907,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 6:00 PM\nTuesday:\n7:00 AM – 6:00 PM\nWednesday:\n7:00 AM – 6:00 PM\nThursday:\n7:00 AM – 6:00 PM\nFriday:\n7:00 AM – 6:00 PM\nSaturday:\n7:00 AM – 6:00 PM\nSunday:\n7:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈东郊的天然温泉休闲园区，拥有冒着热气的泉眼、园林景观以及泡脚池、温泉泳池与私汤浴室，还能体验经典的温泉煮鸡蛋。虽以山甘烹命名，实际位于 Mae On 县，出行需预留城外车程。"
   },
   {
     "id": "doi-inthanon-national-park",
@@ -4863,7 +4959,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 6:00 PM\nTuesday:\n5:00 AM – 6:00 PM\nWednesday:\n5:00 AM – 6:00 PM\nThursday:\n5:00 AM – 6:00 PM\nFriday:\n5:00 AM – 6:00 PM\nSaturday:\n5:00 AM – 6:00 PM\nSunday:\n5:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈西南的大型山地国家公园，坐拥泰国最高峰、云雾森林步道与多处壮观瀑布，凉爽的高山生态适合观鸟与徒步。园内景点分散，建议先选定目标点位并确认交通，不宜当作单一短途步行游览。"
   },
   {
     "id": "twin-royal-pagodas-at-doi-inthanon",
@@ -4898,7 +4995,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 5:00 PM\nTuesday:\n7:00 AM – 5:00 PM\nWednesday:\n7:00 AM – 5:00 PM\nThursday:\n7:00 AM – 5:00 PM\nFriday:\n7:00 AM – 5:00 PM\nSaturday:\n7:00 AM – 5:00 PM\nSunday:\n7:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "耸立于通往因他农山顶公路旁的国王与王后双塔，为纪念普密蓬国王与诗丽吉王后六十寿辰而建，四周花园繁花簇拥，可远眺层峦叠嶂，是因他农国家公园行程中极具代表性的人文停靠点。"
   },
   {
     "id": "kew-mae-pan-nature-trail",
@@ -5034,7 +5132,9 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 4:00 PM\nTuesday:\n9:00 AM – 4:30 PM\nWednesday:\n9:00 AM – 4:00 PM\nThursday:\n9:00 AM – 4:00 PM\nFriday:\n9:00 AM – 4:00 PM\nSaturday:\n9:00 AM – 4:00 PM\nSunday:\n9:00 AM – 4:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "以手工纸伞闻名的博桑伞村（Bo Sang），村内遍布制伞作坊与商铺。伞艺制作中心集中展示了从削竹骨架到彩绘伞面的完整工序。本指南以制作中心为探访起点，而非将整个村落视作单一商店。",
+    "goodToKnowZh": "地图定位在村内的制伞工艺中心（Umbrella Making Centre），前往前建议确认最新开放时间与工坊安排。"
   },
   {
     "id": "san-khampaeng-craft-village",
@@ -5104,7 +5204,9 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈南郊杭东的手工艺村（班塔外木雕村），作坊与展厅云集，主营木雕、家具、家饰以及漆器、织物和陶器。本指南以手工艺中心作为探村起点，各独立作坊营业时间不尽相同。",
+    "goodToKnowZh": "地图定位在村内的手工艺中心，不同作坊开放时间不一，建议按需确认。"
   },
   {
     "id": "huen-phen",
@@ -5139,7 +5241,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nTuesday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nWednesday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nThursday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nFriday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nSaturday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM\nSunday:\n8:30 AM – 4:30 PM, 5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城 Ratchamanka 路、靠近契迪龙寺的老牌泰北菜馆，供应泰北咖喱面、香草烤肠、泰北猪肉咖喱及康托克风味菜肴，餐厅内摆满古董与本土工艺品，氛围本身便是体验的一部分。"
   },
   {
     "id": "cowboy-hat-lady",
@@ -5174,7 +5277,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "昌普门夜市里因摊主常戴牛仔帽而声名远播的凤飞飞猪脚饭，慢炖入味的卤猪脚搭配米饭与配菜。本指南精准标记北门夜市中的该猪脚饭摊位，而非笼统标注整个夜市。"
   },
   {
     "id": "chiang-mai-gate-market",
@@ -5213,7 +5317,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于南护城河清迈门旁的美食市场，傍晚周边小吃摊云集，从粉面、咖喱到烧烤应有尽有。地图标点为市场建筑本体，摊位向四周延伸。"
   },
   {
     "id": "lang-mor-night-market",
@@ -5244,7 +5349,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 – 9:00 PM\nTuesday:\n5:00 – 9:00 PM\nWednesday:\n5:00 – 9:00 PM\nThursday:\n5:00 – 9:00 PM\nFriday:\n5:00 – 9:00 PM\nSaturday:\n5:00 – 9:00 PM\nSunday:\n5:00 – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈大学后门素贴片区的美食夜市，汇聚众多平价风味摊位而非单一餐厅。地图定位在 Ban Mai Lang Mor 7 巷附近的市场区域，各摊位可能随日变动或执行不同营业时间。"
   },
   {
     "id": "kalare-night-bazaar",
@@ -5283,7 +5389,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 – 11:30 PM\nTuesday:\n4:00 – 11:30 PM\nWednesday:\n4:00 – 11:30 PM\nThursday:\n4:00 – 11:30 PM\nFriday:\n4:00 – 11:30 PM\nSaturday:\n4:00 – 11:30 PM\nSunday:\n4:00 – 11:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "Chang Khlan 夜市商圈内独立命名的卡拉雷夜市（Kalare），集合美食广场与购物摊位，适合夜逛间隙坐下用餐。地图标记卡拉雷园区本体，区别于整个长康路夜市片区。"
   },
   {
     "id": "muang-mai-market",
@@ -5318,7 +5425,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城东北、靠近萍河的生鲜蔬果批发市场，摊位与周边商街共同构成清迈的食材供应枢纽。地图定位清晰指向 Muang Mai 市场本身，区别于相邻的 Mueang Samut 市场。"
   },
   {
     "id": "wat-samphao",
@@ -5353,7 +5461,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城内的一座清雅寺庙，拥有兰纳风格大殿、精美灰泥饰面以及殿后的金色钟形佛塔，入口木雕门框与台阶纳迦像值得细看。地处核心区，步行往返古城东部与各大名寺时很适合顺道造访。"
   },
   {
     "id": "suan-buak-hat-park",
@@ -5392,7 +5501,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 9:00 PM\nTuesday:\n5:00 AM – 9:00 PM\nWednesday:\n5:00 AM – 9:00 PM\nThursday:\n5:00 AM – 9:00 PM\nFriday:\n5:00 AM – 9:00 PM\nSaturday:\n5:00 AM – 9:00 PM\nSunday:\n5:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城西南角的公共公园（农布哈公园），设有散步小径、草坪、健身设施与儿童游乐区，是在穿梭古城街巷与寺庙之间放松片刻的轻松绿地。"
   },
   {
     "id": "paapu-house",
@@ -5427,7 +5537,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 11:30 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于东北护城河畔的旅舍兼现场音乐酒吧，本指南收录其对外开放的音乐酒水空间。《孤独星球》特别推荐这里的民谣与现场演出，出发前可查看当晚节目单。"
   },
   {
     "id": "wat-sri-suphan",
@@ -5466,7 +5577,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 7:00 PM\nTuesday:\n8:30 AM – 7:00 PM\nWednesday:\n8:30 AM – 7:00 PM\nThursday:\n8:30 AM – 7:00 PM\nFriday:\n8:30 AM – 7:00 PM\nSaturday:\n8:30 AM – 11:00 PM\nSunday:\n8:30 AM – 7:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "俗称“银庙”，位于古城南侧瓦莱社区，承载了当地悠久的银器锻造传统。戒堂（Ubosot）通体覆以精细银与铝浮雕，刻画佛教典故与本土技艺。寺方规定女性禁止进入戒堂内部，参观前请留意入内须知。"
   },
   {
     "id": "wat-buppharam",
@@ -5501,7 +5613,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 8:30 PM\nTuesday:\n6:00 AM – 8:30 PM\nWednesday:\n6:00 AM – 8:30 PM\nThursday:\n6:00 AM – 8:30 PM\nFriday:\n6:00 AM – 8:30 PM\nSaturday:\n6:00 AM – 8:30 PM\nSunday:\n6:00 AM – 8:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城以东的布帕兰寺，钟形佛塔带有鲜明的缅甸与孟族艺术风格，层叠基座、小佛塔与繁复装饰迥异于古城内的砖砌大塔。本寺位于长康片区，区别于历史上同样称作布帕兰的松德寺。"
   },
   {
     "id": "wat-umong-maha-therachan",
@@ -5532,7 +5645,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:30 AM – 8:00 PM\nTuesday:\n5:30 AM – 8:00 PM\nWednesday:\n5:30 AM – 8:00 PM\nThursday:\n5:30 AM – 8:00 PM\nFriday:\n5:30 AM – 8:00 PM\nSaturday:\n5:30 AM – 8:00 PM\nSunday:\n5:30 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城墙内的古寺，与高僧 Mahathera Chan 及清迈早期兰纳王室历史渊源甚深。请注意它与素贴山脚下以隧道闻名的森林古寺悟孟寺（Wat Umong Suan Phutthatham）并非同一座寺庙。"
   },
   {
     "id": "wiang-kum-kam",
@@ -5589,7 +5703,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈西南 Mae Hia 的山丘古寺（素贴山南侧金山寺），以备受当地人虔诚祈愿的佛像闻名，献上茉莉花串是当地特色的朝拜习俗。地处城外，需与古城寺庙分开规划。"
   },
   {
     "id": "wat-umong-suan-phutthatham",
@@ -5624,7 +5739,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 AM – 8:00 PM\nTuesday:\n4:00 AM – 8:00 PM\nWednesday:\n4:00 AM – 8:00 PM\nThursday:\n4:00 AM – 8:00 PM\nFriday:\n4:00 AM – 8:00 PM\nSaturday:\n4:00 AM – 8:00 PM\nSunday:\n4:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城以西素贴山林间的悟孟寺，以幽深砖砌隧道和禅修传统著称。隧道内供奉佛像，葱郁林地中散落着富含佛理的箴言木牌。本条目为山脚森林寺庙群，区别于古城内的同名古寺。"
   },
   {
     "id": "wat-phra-that-doi-suthep-vipassana-meditation-center",
@@ -5655,7 +5771,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 4:00 PM\nTuesday:\n8:00 AM – 4:00 PM\nWednesday:\n8:00 AM – 4:00 PM\nThursday:\n8:00 AM – 4:00 PM\nFriday:\n8:00 AM – 4:00 PM\nSaturday:\n8:00 AM – 4:00 PM\nSunday:\n8:00 AM – 4:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "设于双龙寺国际佛教中心的住宿制内观（Vipassana）禅修课程。申请者需按官网流程提前选择入营日期与天数并等待确认，属于规范的闭关课程，并非随到随听的体验活动。"
   },
   {
     "id": "ton-lam-yai-flower-market",
@@ -5686,7 +5803,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:30 AM – 5:30 PM\nTuesday:\n7:30 AM – 5:30 PM\nWednesday:\n7:30 AM – 5:30 PM\nThursday:\n7:30 AM – 5:30 PM\nFriday:\n7:30 AM – 5:30 PM\nSaturday:\n7:30 AM – 5:30 PM\nSunday:\n7:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "毗邻瓦洛洛市场与萍河的鲜花交易区，鲜切花与花环装点出迥异于周边百货商圈的缤纷景致。地图标点指向花市区域本身，区别于一旁的 Ton Lam Yai 室内市场大楼。"
   },
   {
     "id": "chiang-mai-vegetarian-society",
@@ -5715,7 +5833,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJDYkvcnkw2jARaQV4SGuAkcI",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_TEMPORARILY"
+    "googleBusinessStatus": "CLOSED_TEMPORARILY",
+    "descriptionZh": "位于 Mahidol 路、由义工打理的佛教素食食堂，《孤独星球》推荐其纯素泰菜与朴实温暖的社区氛围。本指南仅标记食堂位置，具体菜式与开放时段请以现场为准。"
   },
   {
     "id": "elephant-nature-park",
@@ -5750,7 +5869,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于湄登山谷的大象救助与康复保护园区，预约行程聚焦近距离观察象群自然行为、了解救助故事与照护理念。园区提供多种时长方案并安排清迈市区接送，行前需选定具体项目并确认集合信息。"
   },
   {
     "id": "just-love",
@@ -5807,7 +5927,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n11:00 AM – 8:30 PM\nWednesday:\n11:00 AM – 8:30 PM\nThursday:\n11:00 AM – 8:30 PM\nFriday:\n11:00 AM – 8:30 PM\nSaturday:\n11:00 AM – 8:30 PM\nSunday:\n11:00 AM – 8:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城南侧 Kampaengdin 3 巷的小众品鉴菜单餐厅，获《孤独星球》推荐，远离长康路夜市主街喧嚣。由于餐位极少，店家特别提示前往前需提前致电预约。"
   },
   {
     "id": "khaosoi-maesai",
@@ -5842,7 +5963,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 4:00 PM\nTuesday:\n8:00 AM – 4:00 PM\nWednesday:\n8:00 AM – 4:00 PM\nThursday:\n8:00 AM – 4:00 PM\nFriday:\n8:00 AM – 4:00 PM\nSaturday:\n8:00 AM – 4:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城西北桑迪坦 Ratchaphruek 路的泰北咖喱面小馆，浓郁咖喱汤面搭配多种肉类浇头，入选米其林指南推荐。建议前往前直接核实店家当日营业时间。"
   },
   {
     "id": "annie-s-restaurant",
@@ -5877,7 +5999,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n11:30 AM – 11:00 PM\nWednesday:\n11:30 AM – 11:00 PM\nThursday:\n11:30 AM – 11:00 PM\nFriday:\n11:30 AM – 11:00 PM\nSaturday:\n11:30 AM – 11:00 PM\nSunday:\n11:30 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城 Ratchapakhinai 路的餐酒吧，菜单涵盖泰餐与西餐，佐以啤酒及各式酒饮，并不定期安排现场音乐演出。若想边用餐边听歌，建议提前查看近期演出公告。"
   },
   {
     "id": "kat-s-kitchen",
@@ -5912,7 +6035,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 9:20 PM\nTuesday:\n9:00 AM – 9:20 PM\nWednesday:\n9:00 AM – 9:20 PM\nThursday:\n9:00 AM – 9:20 PM\nFriday:\n9:00 AM – 9:20 PM\nSaturday:\n9:00 AM – 9:20 PM\nSunday:\n9:00 AM – 9:20 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城东南 Ratchamanka 路的泰式餐馆，以现点现做家常泰菜见长并入选《孤独星球》推荐，步行前往东护城河与古城南部都十分方便。"
   },
   {
     "id": "dash-teak-house",
@@ -5947,7 +6071,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 10:00 PM\nTuesday:\n10:00 AM – 10:00 PM\nWednesday:\n10:00 AM – 10:00 PM\nThursday:\n10:00 AM – 10:00 PM\nFriday:\n10:00 AM – 10:00 PM\nSaturday:\n10:00 AM – 10:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于古城东南静巷的兰纳柚木老宅餐厅，菜单融合现代泰菜与汉堡、意面等西式料理。温润舒缓的木构空间非常适合放慢脚步享用正餐或小酌。"
   },
   {
     "id": "wat-jet-lin",
@@ -5986,7 +6111,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 6:00 PM\nTuesday:\n5:00 AM – 6:00 PM\nWednesday:\n5:00 AM – 6:00 PM\nThursday:\n5:00 AM – 6:00 PM\nFriday:\n5:00 AM – 6:00 PM\nSaturday:\n5:00 AM – 6:00 PM\nSunday:\n5:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "又称 Wat Chet Lin，坐落于古城南部帕辛片区，将兰纳殿堂与荷池木桥相映成趣，池畔凉亭历来用于研读讲授佛经，是古城漫步途中一处清幽小巧的寺庙据点。"
   },
   {
     "id": "hong-s-sky-bar",
@@ -6021,7 +6147,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈美平洲际酒店（InterContinental Chiang Mai The Mae Ping）的高空酒吧，可俯瞰全城天际线，氛围与护城河畔街边小酒馆大相径庭。规划日落或夜间小酌前请先查看酒店屋顶活动与订位信息。"
   },
   {
     "id": "crossroad-rock-bar",
@@ -6052,7 +6179,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城东部近护城河的摇滚酒吧，以强劲现场乐队与酒水为主打，适合想在清迈度过热闹摇滚之夜的乐迷。出发前可留意当晚乐队排期与开场时间。"
   },
   {
     "id": "roots-rock-reggae",
@@ -6087,7 +6215,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城 Ratvithi 路夜生活区、靠近 Zoe in Yellow 的雷鬼现场音乐酒吧，入选《孤独星球》音乐场所推荐，前往前可查看当晚演出阵容。"
   },
   {
     "id": "high-score",
@@ -6120,7 +6249,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJa5PaSRk72jARd-kFqJByUX0",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_PERMANENTLY"
+    "googleBusinessStatus": "CLOSED_PERMANENTLY",
+    "descriptionZh": "位于古城北侧的多层空间，集游戏、酒水与多风格电音 DJ 派对之夜于一体。各楼层与不同主题夜体验各异，前往前建议查看最新活动预告挑选心仪场次。"
   },
   {
     "id": "look-inside",
@@ -6153,7 +6283,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJIccat2Q72jAR8mf99JJKTyA",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_PERMANENTLY"
+    "googleBusinessStatus": "CLOSED_PERMANENTLY",
+    "descriptionZh": "位于古城东北 Moon Muang 9 巷的社区小酒馆，除了酒水外还不定期举办音乐、社交乃至日间聚会。建议出行前关注其动态了解当日活动。"
   },
   {
     "id": "deaf-shop",
@@ -6188,7 +6319,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\n7:30 PM – 12:00 AM\nFriday:\n7:30 PM – 12:00 AM\nSaturday:\n7:30 PM – 12:00 AM\nSunday:\n2:30 – 6:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城内的一家黑胶唱片店兼聆听酒吧，以精选黑胶与 DJ 放歌为核心体验，并供应各式饮品。不同夜晚氛围在静听与舞动之间切换，行前可查看预告挑选合拍的场次。"
   },
   {
     "id": "hardcocktail-bar",
@@ -6219,7 +6351,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城南部 Phrapokklao 路的小型鸡尾酒吧，见于指南夜间推荐，逛完清迈门与周边小巷后顺路小酌十分惬意。"
   },
   {
     "id": "changchill",
@@ -6254,7 +6387,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Mae Wang 山林的纯观察式大象保护项目，跟随向导静观大象在森林中的自然行为并学习照护知识。全日行程含素食午餐、当地社区交流及制作大象营养补给，预约后由营运方提供清迈往返接送。"
   },
   {
     "id": "burm-and-emily-s-elephant-sanctuary",
@@ -6287,7 +6421,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJIa5BL_772jAR7S3_6X1vDSs",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄占（Mae Chaem）乡野的小型庇护所（BEES），照护退休大象与其他获救动物。预约项目坚持无接触观察原则，让你在山林田野与溪畔静观象群生活，提供不同天数行程并融入周边乡村社区体验。"
   },
   {
     "id": "lila-thai-massage",
@@ -6454,7 +6589,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈市中心以南 Pa Daet 片区的萍河畔泰菜餐厅。店家现址已不同于旧攻略中残留的老地址，打车或网约车前往时请务必使用餐厅最新地图定位。"
   },
   {
     "id": "studio-naenna",
@@ -6489,7 +6625,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 6:00 PM\nTuesday:\n10:00 AM – 6:00 PM\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\n10:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "Studio Naenna 专注以传统织造工艺打造织物、服饰与配饰。Adorn 为品牌设在宁曼路 1 巷的市区门市，选购便利，区别于位于 Chang Khian 的主画廊与 Patricia Cheesman 珍藏馆。"
   },
   {
     "id": "sop-moei-arts",
@@ -6528,7 +6665,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 5:00 PM\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\nClosed\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "与克伦族织布社群合作的工艺机构清迈展厅，将当代设计与传统编织结合，呈现手工织物、藤编篮与家居器物。本条目为萍河东岸 Charoen Rat 路门店，品牌在曼谷另设分店。"
   },
   {
     "id": "the-normal-shop",
@@ -6585,7 +6723,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 10:00 PM\nThursday:\n9:00 AM – 10:00 PM\nFriday:\n9:00 AM – 10:00 PM\nSaturday:\n9:00 AM – 10:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "设于 Free Bird Cafe 内的零废弃环保商店，售卖可重复使用的低塑日用品。虽然与咖啡馆共用地址，但各自独立服务，本条目专指环保商店。"
   },
   {
     "id": "doi-tung",
@@ -6664,7 +6803,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城南部帕辛片区的一座古寺，佛塔呈罕见八角形且塔顶饰有佛面雕像，亦被纳入官方文化步行路线。不妨放慢脚步细看这些精巧细节，体会不同于大型名寺的韵味。"
   },
   {
     "id": "wat-inthakhin-saduemuang",
@@ -6699,7 +6839,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "古城正中的因塔钦寺，相传为清迈早期城市柱（国柱）原址及城市象征中心。城市柱后来迁至契迪龙寺，此处至今仍供奉着受人敬仰的佛像，很适合与周边市立博物馆及三王纪念碑串联步行。"
   },
   {
     "id": "wat-u-mong",
@@ -6760,7 +6901,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n10:00 AM – 6:00 PM\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\n10:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城西南素贴片区的清迈艺术村，由一栋栋独立手作小店、工作室与共享庭院围合而成。本地匠人在此售卖器物并开设手作体验课，其间点缀咖啡馆与餐食小铺，适合悠闲消磨半日。"
   },
   {
     "id": "weave-artisan-society",
@@ -6795,7 +6937,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:30 PM\nTuesday:\n9:00 AM – 5:30 PM\nWednesday:\n9:00 AM – 5:30 PM\nThursday:\n9:00 AM – 5:30 PM\nFriday:\n9:00 AM – 5:30 PM\nSaturday:\n9:00 AM – 5:30 PM\nSunday:\n9:00 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于瓦莱片区、由旧制冰厂改建而成的创意空间，携手本地手艺人策划工作坊、展览、市集与演出。空间以流动活动为主而非固定常设景点，前往前请先查看最新活动公告。"
   },
   {
     "id": "wild-rose-yoga",
@@ -6834,7 +6977,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:45 – 11:30 AM, 2:00 – 3:30 PM, 4:30 – 6:30 PM\nTuesday:\n9:45 – 11:30 AM, 2:00 – 3:30 PM\nWednesday:\n9:45 – 11:30 AM, 1:45 – 3:30 PM, 4:30 – 6:30 PM\nThursday:\n9:45 – 11:30 AM, 2:00 – 3:30 PM, 4:30 – 6:30 PM\nFriday:\n7:45 – 9:30 AM, 9:45 – 11:30 AM, 2:00 – 4:00 PM\nSaturday:\n9:45 – 11:30 AM, 1:30 – 3:30 PM\nSunday:\n9:45 – 11:30 AM, 12:15 – 2:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隐身于古城清迈门附近小巷老木屋里的瑜伽馆，以英语授课，课表涵盖不同流派与难度。即便是常规单次课程也须提前预约，前往前请先查看课表并订位。"
   },
   {
     "id": "hidden-house-yoga",
@@ -6891,7 +7035,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 6:00 PM\nTuesday:\n10:00 AM – 6:00 PM\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城 Singharat 路（Pongphat Clinic 内）的阿育吠陀疗愈中心，提供草药油按（Abhyanga）、滴油疗法（Shirodhara）及多日调理套餐。前往前请先联系中心咨询当日可约疗程并预约。"
   },
   {
     "id": "chiang-mai-holistic",
@@ -6930,7 +7075,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 7:30 PM\nTuesday:\n10:00 AM – 8:00 PM\nWednesday:\n9:00 AM – 7:30 PM\nThursday:\n10:00 AM – 8:00 PM\nFriday:\n9:00 AM – 3:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n12:00 – 8:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼西侧的身心疗愈空间，开设瑜伽、肢体律动、音疗与专题工作坊，课表区分团体课、私教与进阶培训。建议查阅最新日程挑选心仪课程并确认预约要求。"
   },
   {
     "id": "chiang-mai-cabaret",
@@ -7013,7 +7159,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 10:00 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路北端的商业餐饮综合体，汇集文创商店、餐厅、咖啡馆与开放广场，是漫步宁曼片区的理想据点。本指南将园区整体列为一条，园内单独收录的特色商户仍保留各自条目。"
   },
   {
     "id": "parallel-universe-of-the-lunar-2-on-the-hidden-moon",
@@ -7118,7 +7265,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 8:00 PM\nTuesday:\n8:00 AM – 8:00 PM\nWednesday:\n8:00 AM – 8:00 PM\nThursday:\n8:00 AM – 8:00 PM\nFriday:\n8:00 AM – 8:00 PM\nSaturday:\n8:00 AM – 8:00 PM\nSunday:\n8:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城 Singharat 路的绿意花园咖啡馆，主打饮品、水果甜点与早午餐，户外餐桌环绕在繁茂蕨类与庭院绿植之中。相比街边迷你咖啡吧，这里更适合舒展落座、慢享餐点与甜品。"
   },
   {
     "id": "the-baristro-at-the-barisotel",
@@ -7153,7 +7301,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 6:00 PM\nTuesday:\n8:00 AM – 6:00 PM\nWednesday:\n8:00 AM – 6:00 PM\nThursday:\n8:00 AM – 6:00 PM\nFriday:\n8:00 AM – 6:00 PM\nSaturday:\n8:00 AM – 6:00 PM\nSunday:\n8:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈人气咖啡品牌 Baristro 设在宁曼路 9 巷 Barisotel 内的门店，主打咖啡、特调饮品与轻食，空间风格自成一派。品牌在清迈分店众多，导航时请认准 Barisotel 分店全称与地址。"
   },
   {
     "id": "ss1254372-cafe",
@@ -7244,7 +7393,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 – 11:00 PM\nTuesday:\n5:00 – 11:00 PM\nWednesday:\n5:00 – 11:00 PM\nThursday:\n5:00 – 11:00 PM\nFriday:\n5:00 – 11:00 PM\nSaturday:\n5:00 – 11:00 PM\nSunday:\n5:00 – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "长康夜市商圈内独立命名的阿努善夜市（Anusarn），集结美食摊位与购物空间，毗邻主夜市。本条目明确标识其自身园区，区别于外围长康路夜市主街。"
   },
   {
     "id": "rustic-market-at-jing-jai",
@@ -7415,7 +7565,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 6:00 PM\nTuesday:\n5:00 AM – 6:00 PM\nWednesday:\n5:00 AM – 6:00 PM\nThursday:\n5:00 AM – 6:00 PM\nFriday:\n5:00 AM – 6:00 PM\nSaturday:\n5:00 AM – 6:00 PM\nSunday:\n5:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于 Charoen Prathet 路萍河畔的孟族渊源古寺，拥有孟式佛塔、雕刻精美的柚木器物以及与萍河渡口紧密相连的历史，临水氛围与古城内寺庙截然不同。"
   },
   {
     "id": "chiang-mai-mountain-biking-kayaks",
@@ -7520,7 +7671,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈古城东城门（塔佩门），护城河畔极具辨识度的城市地标与集合点。今日所见砖墙城门是依据历史资料复建而成，无论是步入古城中心还是沿塔佩路走向萍河，这里都是清晰便捷的起点。"
   },
   {
     "id": "nawarat-bridge",
@@ -7553,7 +7705,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJj6WjDuEl2jARIW3ZBkOCVfs",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "横跨清迈市区萍河的纳瓦拉大桥，泰国皇家灌溉厅将此桥设为 P.1 河流水文监测站标志点，见证着城市与母亲河的日常连结。本条目标注大桥本身，而非周边河畔商户。"
   },
   {
     "id": "the-service-1921",
@@ -7592,7 +7745,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n12:00 – 10:30 PM\nTuesday:\n12:00 – 10:30 PM\nWednesday:\n12:00 – 10:30 PM\nThursday:\n12:00 – 10:30 PM\nFriday:\n12:00 – 10:30 PM\nSaturday:\n12:00 – 10:30 PM\nSunday:\n12:00 – 10:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "设于萍河畔安纳塔拉酒店历史建筑 1921 House 二层的牛排餐厅，主打自家干式熟成牛排以及海鲜佳肴，柚木露台俯瞰萍河。餐厅实行商务休闲（Smart Casual）着装要求，请避免穿短裤与凉鞋。"
   },
   {
     "id": "river-market",
@@ -7671,7 +7825,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 5:30 PM\nTuesday:\n8:30 AM – 5:30 PM\nWednesday:\n8:30 AM – 5:30 PM\nThursday:\n8:30 AM – 5:30 PM\nFriday:\n8:30 AM – 5:30 PM\nSaturday:\n8:30 AM – 5:30 PM\nSunday:\n8:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 San Phi Suea 的大象巡游艺术博物馆兼创作工坊，展示手绘彩象雕塑的制作过程，游客可参观展馆、漫步彩象雕塑花园并体验亲手彩绘迷你象。本条目为园区本体，区别于市区的零售门市。"
   },
   {
     "id": "x-centre",
@@ -7702,7 +7857,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄林的户外探险运动基地，各项体验独立购票，涵盖室内卡丁车、越野全地形车、彩弹射击与蹦极，并有面向儿童的项目。出发前请向营运方确认项目参与条件与当日安排。"
   },
   {
     "id": "zabb-e-lee-thai-cooking-school",
@@ -7739,7 +7895,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJacVClkEx2jARu8lSkm1lWr0",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于沙拉披（Saraphi）有机农场内的泰菜厨艺学校，在花园环绕的开放式厨房上课，行程结合逛本地市场与亲手制作泰菜、咖喱酱和芒果糯米饭。本条目标记实际授课农场，非市区集合点。"
   },
   {
     "id": "baan-thai-cookery-school",
@@ -7770,7 +7927,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 8:30 PM\nTuesday:\n9:00 AM – 8:30 PM\nWednesday:\n9:00 AM – 8:30 PM\nThursday:\n9:00 AM – 8:30 PM\nFriday:\n9:00 AM – 8:30 PM\nSaturday:\n9:00 AM – 8:30 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈市中心的泰菜烹饪学校，分设早班与晚班课程，无论厨房新手还是烹饪爱好者皆适合参加。现址在 Phra Pok Klao 路 9 巷，出行前请与学校确认所选班次及集合方式。"
   },
   {
     "id": "four-seasons-children-s-cooking-class",
@@ -7801,7 +7959,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 9:00 PM\nTuesday:\n9:00 AM – 9:00 PM\nWednesday:\n9:00 AM – 9:00 PM\nThursday:\n9:00 AM – 9:00 PM\nFriday:\n9:00 AM – 9:00 PM\nSaturday:\n9:00 AM – 9:00 PM\nSunday:\n9:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈四季酒店 Rim Tai Kitchen 专为 6 至 11 岁小朋友设计的泰菜启蒙课，带领小厨师亲手完成三道泰式料理。课程属于酒店厨艺教室预约项目，须提前预订并告知饮食忌口，不支持现场直接加入。"
   },
   {
     "id": "grand-canyon-water-park",
@@ -7840,7 +7999,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于杭东、依托蓄水采石场峡谷打造的水上乐园，项目包括充气水上闯关、滑道、尾波滑水与儿童戏水区，园内配有餐饮。出发前建议核对最新安全规定与门票包含项，同行者水性各异时尤需留意。"
   },
   {
     "id": "tube-trek-water-park",
@@ -7919,7 +8079,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 7:00 PM\nTuesday:\n11:00 AM – 7:00 PM\nWednesday:\n11:00 AM – 7:00 PM\nThursday:\n11:00 AM – 7:00 PM\nFriday:\n11:00 AM – 7:00 PM\nSaturday:\n10:00 AM – 7:00 PM\nSunday:\n10:00 AM – 7:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于清迈市中心以南 Pa Daet 的咖啡馆，为远离喧嚣古城与宁曼片区的旅人提供安静的咖啡与轻食去处。本条目精准指向 124/7 Moo 13 门店，区别于其他同名咖啡馆或课后机构。"
   },
   {
     "id": "princess-sirindhorn-astropark",
@@ -7954,7 +8115,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n9:00 AM – 4:00 PM\nWednesday:\n9:00 AM – 4:00 PM\nThursday:\n9:00 AM – 4:00 PM\nFriday:\n9:00 AM – 4:00 PM\nSaturday:\n10:00 AM – 5:00 PM\nSunday:\n10:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "泰国国家天文研究所设于湄林的总部兼公众科普园区（诗琳通公主天文公园），内设天文展览、球幕天象厅、户外太阳系模型区，并不定期举办夜间观星活动。行前请查看官方排期与场次语言。"
   },
   {
     "id": "wat-fa-ham",
@@ -7989,7 +8151,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于市中心河畔以北 Fa Ham 片区 Charoen Rat 路的佛教寺庙，是走出古城墙外的另一处清净庙宇。参观时请尊重宗教场所礼仪，遵循寺内张贴的指引。"
   },
   {
     "id": "alt-chiang-mai",
@@ -8094,7 +8257,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:00 AM\nTuesday:\n7:00 PM – 12:00 AM\nWednesday:\n7:00 PM – 12:00 AM\nThursday:\n7:00 PM – 12:00 AM\nFriday:\n7:00 PM – 12:00 AM\nSaturday:\n7:00 PM – 12:00 AM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于卡拉雷夜市（Kalare Night Bazaar）楼上的露天现场音乐酒吧，以蓝调演出与客座乐手见长。居高临下俯瞰下方美食与市集空间，前往前可查看近期演出排期。"
   },
   {
     "id": "piccolo-wine-and-tapas",
@@ -8149,7 +8313,8 @@
     "status": "Published",
     "googlePlaceId": "ChIJt75ruYk62jARwV5WVVVKoWU",
     "googleFetchedAt": "2026-11-07",
-    "googleBusinessStatus": "CLOSED_TEMPORARILY"
+    "googleBusinessStatus": "CLOSED_TEMPORARILY",
+    "descriptionZh": "藏身于宁曼路 9 巷 37 号的私密鸡尾酒廊，在餐厅与咖啡馆林立的宁曼街区提供惬意的夜间小酌空间。本条目精准对应 37 号门店，前往前建议留意最新营业与活动信息。"
   },
   {
     "id": "italics",
@@ -8192,7 +8357,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 AM – 11:00 PM\nTuesday:\n7:00 AM – 11:00 PM\nWednesday:\n7:00 AM – 11:00 PM\nThursday:\n7:00 AM – 11:00 PM\nFriday:\n7:00 AM – 11:00 PM\nSaturday:\n7:00 AM – 11:00 PM\nSunday:\n7:00 AM – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈 AMANOR 酒店现营餐厅 Lumi（原 Akyra Manor 内的 Italics），主打融合泰式元素的现代意大利料理。餐厅仍在宁曼路 9 巷原址，查看菜单或订位时请使用现用名 Lumi。"
   },
   {
     "id": "gallery-seescape",
@@ -8243,7 +8409,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\n10:00 AM – 5:00 PM\nSunday:\n10:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "由艺术家 Torlarp Larpjaroensook 在宁曼创立的独立当代艺术空间，通过流动展览与实验艺术项目支持新锐及成熟创作者，让艺术融入日常与社区。展陈与活动随时更新，前往前建议先查最新展讯。"
   },
   {
     "id": "anchan-noodle",
@@ -8282,7 +8449,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 7:30 PM\nTuesday:\n8:00 AM – 7:30 PM\nWednesday:\n8:00 AM – 7:30 PM\nThursday:\n8:00 AM – 7:30 PM\nFriday:\n8:00 AM – 7:30 PM\nSaturday:\n8:00 AM – 7:30 PM\nSunday:\n8:00 AM – 7:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼周边 Sirimangkalajarn 9 巷的特色面馆，以蝶豆花天然染蓝的蓝色米粉闻名，供应多款猪肉粉面及泰式简餐。与 Anchan Vegetarian 素食馆并非同一家，导航时请认准全称与地址。"
   },
   {
     "id": "kinlum-kindee",
@@ -8325,7 +8493,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n10:00 AM – 7:00 PM\nTuesday:\n10:00 AM – 7:00 PM\nWednesday:\n10:00 AM – 7:00 PM\nThursday:\n10:00 AM – 7:00 PM\nFriday:\n10:00 AM – 9:00 PM\nSaturday:\n10:00 AM – 9:00 PM\nSunday:\n10:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于山赛（San Sai）花园庭院中的泰北菜馆，以附近出产的新鲜蔬果与香草烹制地道地方佳肴。现址位于市中心之外，切勿按历史报道里的宁曼旧址前往。"
   },
   {
     "id": "cheevit-cheeva",
@@ -8364,7 +8533,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 9:30 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "清迈知名甜品咖啡馆，以融入泰式风味的韩式雪花冰（Bingsu）著称，主打绵密牛奶刨冰、丰盛配料及各式甜点。本条目特指宁曼附近 Sirimangkalajarn 7 巷门店，而非泛指整个连锁品牌。"
   },
   {
     "id": "i-berry",
@@ -8421,7 +8591,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 12:00 AM\nTuesday:\n9:00 AM – 12:00 AM\nWednesday:\n9:00 AM – 12:00 AM\nThursday:\n9:00 AM – 12:00 AM\nFriday:\n9:00 AM – 12:00 AM\nSaturday:\n9:00 AM – 12:00 AM\nSunday:\n9:00 AM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于宁曼路与 Huay Kaew 路交汇处、MAYA 商场对面的小型商业餐饮园区，以涩谷街头主题装潢汇聚小店、咖啡馆与美食。地图标记园区整体，园内商户及临时市集摊位营业时间各有不同。"
   },
   {
     "id": "hungry-heart-cafe",
@@ -8457,7 +8628,9 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "坐落于宁曼附近 Hotel Yayee 顶楼的露天屋顶酒吧，可远眺素贴山轮廓，早期推荐中也常称其为 Hungry Heart Cafe。本条目对应对外开放的屋顶酒吧而非酒店客房，前往前建议先确认开放与入场安排。",
+    "goodToKnowZh": "地图定位在 Hotel Yayee，抵达后请向前台询问前往屋顶酒吧。"
   },
   {
     "id": "kad-manee-market",
@@ -8500,7 +8673,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n4:00 – 11:00 PM\nTuesday:\n4:00 – 11:00 PM\nWednesday:\n4:00 – 11:00 PM\nThursday:\n4:00 – 11:00 PM\nFriday:\n4:00 – 11:00 PM\nSaturday:\n4:00 – 11:00 PM\nSunday:\n4:00 – 11:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城南侧、靠近清迈旧文化中心的本地夜市，美食摊位与共享餐座集中，一趟即可尝遍多样平价小吃，并夹杂些许购物摊位。摊位与营业安排可能随时变动，出发前建议查看近况。"
   },
   {
     "id": "chiang-mai-complex",
@@ -8539,7 +8713,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n2:00 – 10:30 PM\nTuesday:\n2:00 – 10:30 PM\nWednesday:\n2:00 – 10:30 PM\nThursday:\n2:00 – 10:30 PM\nFriday:\n2:00 – 10:30 PM\nSaturday:\n2:00 – 10:30 PM\nSunday:\n2:00 – 10:30 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于 Huay Kaew 路、清迈大学正对面的平价市集与美食广场，以学生客群为主，聚集服饰、配饰与小吃摊。本条目专指该商业综合体，区别于附近的 Kad Na Mor 与 Malin Plaza 夜市。"
   },
   {
     "id": "ploen-ruedee-market",
@@ -8600,7 +8775,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nTuesday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nWednesday:\nClosed\nThursday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nFriday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nSaturday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nSunday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "隐于昌普 Ratchaphruek 路木屋庭院里的泰北菜馆，菜单涵盖特色辣椒蘸酱、汤品与多道适合分享的地方菜，一餐即可领略多重泰北风味。本条目为 Ratchaphruek 路门店，区别于古城内的 Huen Phen。"
   },
   {
     "id": "jam-arom",
@@ -8635,7 +8811,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:30 AM – 4:00 PM\nTuesday:\n9:30 AM – 4:00 PM\nWednesday:\n9:30 AM – 4:00 PM\nThursday:\n9:30 AM – 4:00 PM\nFriday:\n9:30 AM – 4:00 PM\nSaturday:\n9:30 AM – 4:00 PM\nSunday:\n9:30 AM – 4:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于因他农山脉另一侧湄占（Mae Chaem）小镇的木屋面馆，是夜丰颂环线（Mae Hong Son Loop）上备受推荐的驿站餐点，主打朴实爽口的冬阴功风味面食。地图定位在 Chang Khoeng 市政办公处附近。"
   },
   {
     "id": "khao-soi-islam",
@@ -8674,7 +8851,8 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于古城以东、靠近 Ban Haw 清真寺的老字号餐馆，供应经典泰北咖喱面以及各类饭食与泰式清真菜肴。门店坐落于夜市附近 Charoen Prathet 1 巷，区别于 Mae Jo 片区的 Khao Soi Prince。"
   },
   {
     "id": "chaem-muang-house",
@@ -8739,6 +8917,7 @@
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
-    "googleBusinessStatus": "OPERATIONAL"
+    "googleBusinessStatus": "OPERATIONAL",
+    "descriptionZh": "位于湄占 Tha Pha 的古寺，以大殿内保存的精彩壁画闻名，画作将佛经故事、民间传说与湄占山谷的农耕、服饰及日常风貌融为一体。寺内另有一座独立藏经阁珍藏贝叶经卷，极适合偏好本土艺术与遗产的旅人。"
   }
 ]

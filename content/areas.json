@@ -32,6 +32,6 @@
   {
     "name": "Day Trips",
     "areas": ["Mae Jo", "Mae Rim", "Mae Taeng", "Doi Saket", "Mae On", "Saraphi", "Outside the City", "Mae Kampong", "San Kamphaeng", "Chom Thong", "Doi Inthanon", "Hang Dong", "Mae Hia", "Mae Wang", "Mae Chaem", "San Sai"],
-    "slugs": ["river-rock-cafe-hill"]
+    "slugs": []
   }
 ]
