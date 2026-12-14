@@ -12,7 +12,7 @@ assert(typeof site.name === 'string' && site.name.trim(), 'site name required');
 for (const field of ['city', 'description', 'descriptionZh']) {
   assert(site[field] == null || typeof site[field] === 'string', `site.${field} must be text`);
 }
-assert.deepEqual(site.categories, categories, 'site categories must be Eat / Drink / Shop / Do');
+assert.deepEqual(site.categories, categories, 'site categories must be Eat / Drink / Shop / See / Do');
 const published = publicPlaces(places);
 for (const key of ['name', 'areas', 'slugs']) {
   const values=areaGroups.flatMap(group=>group[key]);

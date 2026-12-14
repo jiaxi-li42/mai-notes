@@ -228,7 +228,7 @@
     "address": "22 Nimmanhaemin Road Soi 7, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7979705,
     "lng": 98.9692785,
-    "description": "A Nimman restaurant serving khao soi, the northern Thai curry noodle dish made with soft noodles and a crisp noodle topping. Located on Nimmanhaemin Soi 7, it fits naturally into a walk between the neighbourhood's shops and cafes. This listing identifies the restaurant at number 22 on Soi 7.",
+    "description": "A Nimman restaurant serving khao soi, the northern Thai curry noodle dish made with soft noodles and a crisp noodle topping. Located on Nimmanhaemin Soi 7, it fits naturally into a walk between the neighbourhood's shops and cafes.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khao%20Soi%20Nimman%2C%2022%20Nimmanhaemin%20Road%20Soi%207%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.facebook.com/KAOSOYNIMMANCNX",
     "photos": [],
@@ -265,7 +265,7 @@
     "hours": "Monday:\n10:00 AM – 9:00 PM\nTuesday:\n10:00 AM – 9:00 PM\nWednesday:\n10:00 AM – 9:00 PM\nThursday:\n10:00 AM – 9:00 PM\nFriday:\n10:00 AM – 9:00 PM\nSaturday:\n10:00 AM – 9:00 PM\nSunday:\n10:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼路 7 巷的泰北咖喱面（Khao Soi）专卖店，将软滑蛋面与酥脆炸面丝搭配浓郁咖喱汤底。地处小店与咖啡馆之间，很适合逛街途中顺路打卡。本条目对应 7 巷 22 号门店。"
+    "descriptionZh": "位于宁曼路 7 巷的泰北咖喱面（Khao Soi）专卖店，将软滑蛋面与酥脆炸面丝搭配浓郁咖喱汤底。地处小店与咖啡馆之间，很适合逛街途中顺路打卡。"
   },
   {
     "id": "blackitch-artisan-kitchen",
@@ -294,8 +294,8 @@
         "url": "https://www.openstreetmap.org/node/3287791961"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJU9Y16Ik62jARJnrozimcTLc",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nTuesday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nWednesday:\nClosed\nThursday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nFriday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nSaturday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM\nSunday:\n11:30 AM – 2:00 PM, 5:00 – 10:00 PM",
@@ -392,7 +392,7 @@
     "address": "Sridonchai Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7814595,
     "lng": 99.0031879,
-    "description": "A French-style bakery on Sridonchai Road near Anantara, serving pastries such as eclairs and opera cakes alongside coffee. This is the riverside-area bakery.",
+    "description": "A French-style bakery on Sridonchai Road near Anantara, serving pastries such as eclairs and opera cakes alongside coffee.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=L%27Opera%2C%20Sridonchai%20Road%2C%20Chang%20Khlan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -413,7 +413,7 @@
     "hours": "Monday:\n7:00 AM – 7:00 PM\nTuesday:\n7:00 AM – 7:00 PM\nWednesday:\n7:00 AM – 7:00 PM\nThursday:\n7:00 AM – 7:00 PM\nFriday:\n7:00 AM – 7:00 PM\nSaturday:\n7:00 AM – 7:00 PM\nSunday:\n7:00 AM – 7:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于 Sridonchai 路、靠近安纳塔拉酒店的法式烘焙坊，供应闪电泡芙、歌剧院蛋糕等法式甜点及咖啡。本条目为河畔片区门店。"
+    "descriptionZh": "位于 Sridonchai 路、靠近安纳塔拉酒店的法式烘焙坊，供应闪电泡芙、歌剧院蛋糕等法式甜点及咖啡。"
   },
   {
     "id": "laap-dii-khom-khon-yong",
@@ -424,7 +424,7 @@
     "address": "41 Sirindhorn Soi 1, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.8148378,
     "lng": 98.9828632,
-    "description": "A northern Thai restaurant north of the Old City, specialising in laap and other regional dishes. Cooked pork laap is one of the choices highlighted in the source recommendation. This is the Chang Phueak restaurant, rather than a similarly named place elsewhere.",
+    "description": "A northern Thai restaurant north of the Old City, specialising in laap and other regional dishes. Cooked pork laap is a standout choice.",
     "googleMapsUrl": "https://www.google.com/maps?cid=12669272962827406285",
     "websiteUrl": null,
     "photos": [],
@@ -449,7 +449,7 @@
     "hours": "Monday:\n7:00 AM – 7:00 PM\nTuesday:\n7:00 AM – 7:00 PM\nWednesday:\n7:00 AM – 7:00 PM\nThursday:\n7:00 AM – 7:00 PM\nFriday:\n7:00 AM – 7:00 PM\nSaturday:\n7:00 AM – 7:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城北侧昌普（Chang Phueak）区的泰北菜馆，专攻凉拌肉末（Laap）及地方风味，其中熟猪肉 Laap 尤为受推崇。本条目特指昌普门店，而非其他片区的同名餐馆。"
+    "descriptionZh": "位于古城北侧昌普（Chang Phueak）区的泰北菜馆，专攻凉拌肉末（Laap）及地方风味，其中熟猪肉 Laap 尤为受推崇。"
   },
   {
     "id": "pathom",
@@ -496,7 +496,7 @@
     "address": "QXHR+JPF, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.779051,
     "lng": 98.9918077,
-    "description": "A small food stop in Hai Ya, south of the Old City, named for nam ngiao from Phayao. The dish combines rice noodles with a savoury, tart northern-style broth. This is the specific Nam Ngiao Phayao restaurant marked on the map, a short distance outside the southern moat.",
+    "description": "A small food stop in Hai Ya, south of the Old City, named for nam ngiao from Phayao. The dish combines rice noodles with a savoury, tart northern-style broth.",
     "googleMapsUrl": "https://www.google.com/maps?cid=6743579888019077215",
     "websiteUrl": null,
     "photos": [],
@@ -517,7 +517,7 @@
     "hours": "Monday:\n8:00 AM – 8:00 PM\nTuesday:\n8:00 AM – 8:00 PM\nWednesday:\n8:00 AM – 8:00 PM\nThursday:\n8:00 AM – 8:00 PM\nFriday:\n8:00 AM – 8:00 PM\nSaturday:\n8:00 AM – 8:00 PM\nSunday:\n8:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城南侧 Hai Ya 片区的小餐馆，以帕尧风味番茄肉酱米线（Nam Ngiao）命名，米粉配以鲜香微酸的泰北汤底。本条目特指地图标注的南护城河外门店。"
+    "descriptionZh": "位于古城南侧 Hai Ya 片区的小餐馆，以帕尧风味番茄肉酱米线（Nam Ngiao）命名，米粉配以鲜香微酸的泰北汤底。"
   },
   {
     "id": "khao-soi-prince",
@@ -528,7 +528,7 @@
     "address": "Thung Muen Noi Road, Mae Jo, San Sai, Chiang Mai 50290, Thailand",
     "lat": 18.8924622,
     "lng": 99.0088251,
-    "description": "Khao Soi Prince is a family-run noodle restaurant in the Mae Jo area, north of central Chiang Mai. It is known for handmade egg noodles and a Muslim-style version of khao soi. The restaurant has moved from its former city address, so follow the Mae Jo location when planning the trip.",
+    "description": "Khao Soi Prince is a family-run noodle restaurant in the Mae Jo area, north of central Chiang Mai. It is known for handmade egg noodles and a Muslim-style version of khao soi.",
     "googleMapsUrl": "https://www.google.com/maps?cid=14074208969784672852",
     "websiteUrl": null,
     "photos": [],
@@ -557,7 +557,7 @@
     "hours": "Monday:\n11:00 AM – 5:00 PM\nTuesday:\n11:00 AM – 5:00 PM\nWednesday:\n11:00 AM – 5:00 PM\nThursday:\n11:00 AM – 5:00 PM\nFriday:\n11:00 AM – 5:00 PM\nSaturday:\n11:00 AM – 5:00 PM\nSunday:\n11:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈市中心以北 Mae Jo 片区的家族面馆，以手工蛋面和清真风味泰北咖喱面闻名。店家已从旧城区原址搬迁，规划行程时请按 Mae Jo 新址导航。"
+    "descriptionZh": "位于清迈市中心以北 Mae Jo 片区的家族面馆，以手工蛋面和清真风味泰北咖喱面闻名。"
   },
   {
     "id": "kong-kham",
@@ -680,7 +680,7 @@
     "address": "25/1 Rajvithi Lane 1, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7915849,
     "lng": 98.9915628,
-    "description": "The original small GRAPH cafe sits on a lane in the Old City. Its coffee menu explores both familiar brewing styles and inventive combinations, in a compact space shaped by the brand's interest in art and design. This record refers to the Rajvithi Lane 1 cafe; GRAPH has several other Chiang Mai locations.",
+    "description": "The original small GRAPH cafe sits on a lane in the Old City. Its coffee menu explores both familiar brewing styles and inventive combinations, in a compact space shaped by the brand's interest in art and design.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=GRAPH%20CAFE%2C%2025/1%20Rajvithi%20Lane%201%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.graphcoffeeco.com/th/graph-cafe",
     "photos": [],
@@ -713,7 +713,7 @@
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "GRAPH 最初的古城小巷始祖店，在融合艺术与设计气息的紧凑空间内，提供经典冲煮与创意特调咖啡。本条目特指 Rajvithi 1 巷老店，品牌在清迈另有多家分店。"
+    "descriptionZh": "GRAPH 最初的古城小巷始祖店，在融合艺术与设计气息的紧凑空间内，提供经典冲煮与创意特调咖啡。"
   },
   {
     "id": "brine",
@@ -724,7 +724,7 @@
     "address": "43 Nimmanhaemin Road Soi 5, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.798463,
     "lng": 98.970546,
-    "description": "BRINE is a cocktail bar on Nimmanhaemin Soi 5. It is one of the drinks stops highlighted in the recent Chiang Mai food guide, offering an evening alternative to the neighbourhood’s daytime cafes. Use the Soi 5 address; several unrelated businesses elsewhere use the same short name.",
+    "description": "BRINE is a cocktail bar on Nimmanhaemin Soi 5. It is one of the drinks stops highlighted in the recent Chiang Mai food guide, offering an evening alternative to the neighbourhood’s daytime cafes.",
     "googleMapsUrl": "https://www.google.com/maps?cid=15271810041452572125",
     "websiteUrl": "https://www.instagram.com/brine.cnx/",
     "photos": [],
@@ -745,7 +745,7 @@
     "hours": "Monday:\n6:30 PM – 12:00 AM\nTuesday:\n6:30 PM – 12:00 AM\nWednesday:\n6:30 PM – 12:00 AM\nThursday:\n6:30 PM – 12:00 AM\nFriday:\n6:30 PM – 12:00 AM\nSaturday:\n6:30 PM – 12:00 AM\nSunday:\n6:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼路 5 巷的鸡尾酒吧，入选近期清迈美食指南的推荐饮酒去处，为白日咖啡云集的宁曼区增添夜间小酌选择。请认准 5 巷地址，以免与其他同名商户混淆。"
+    "descriptionZh": "位于宁曼路 5 巷的鸡尾酒吧，入选近期清迈美食指南的推荐饮酒去处，为白日咖啡云集的宁曼区增添夜间小酌选择。"
   },
   {
     "id": "ristr8to",
@@ -756,7 +756,7 @@
     "address": "15/3 Nimmanhaemin Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7991022,
     "lng": 98.9672198,
-    "description": "A coffee shop on Nimmanhaemin Road with an emphasis on house-roasted beans and espresso. Its owner developed his barista career in Australia before bringing that experience to Chiang Mai. This location is the Ristr8to shop on the main road, rather than another cafe in the wider Roast8ry family.",
+    "description": "A coffee shop on Nimmanhaemin Road with an emphasis on house-roasted beans and espresso. Its owner developed his barista career in Australia before bringing that experience to Chiang Mai.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ristr8to%2C%2015/3%20Nimmanhaemin%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/ristr8to/",
     "photos": [],
@@ -797,7 +797,7 @@
     "hours": "Monday:\n7:00 AM – 5:30 PM\nTuesday:\n7:00 AM – 5:30 PM\nWednesday:\n7:00 AM – 5:30 PM\nThursday:\n7:00 AM – 5:30 PM\nFriday:\n7:00 AM – 5:30 PM\nSaturday:\n7:00 AM – 5:30 PM\nSunday:\n7:00 AM – 5:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼路主干道的精品咖啡馆，主打自家烘焙咖啡豆与意式浓缩，主理人曾在澳大利亚深耕咖啡师生涯后回到清迈开店。本条目特指主路门店，区别于同属 Roast8ry 旗下的其他分店。"
+    "descriptionZh": "位于宁曼路主干道的精品咖啡馆，主打自家烘焙咖啡豆与意式浓缩，主理人曾在澳大利亚深耕咖啡师生涯后回到清迈开店。"
   },
   {
     "id": "seven-pounds",
@@ -904,7 +904,7 @@
     "address": "Anantara Chiang Mai Resort, 123–123/1 Charoen Prathet Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.781889,
     "lng": 99.00399999999999,
-    "description": "Bubbles is the rooftop cocktail bar at Anantara Chiang Mai Resort, overlooking the Ping River. Drinks and light bites are served in the elevated riverside setting. This entry uses the resort as the arrival point; check the hotel’s current rooftop access and reservation arrangements before planning a visit.",
+    "description": "Bubbles is the rooftop cocktail bar at Anantara Chiang Mai Resort, overlooking the Ping River. Drinks and light bites are served in the elevated riverside setting.",
     "googleMapsUrl": "https://www.google.com/maps?cid=13961652307617965613",
     "websiteUrl": "https://www.anantara.com/en/chiang-mai/restaurants/bubbles",
     "photos": [],
@@ -934,7 +934,7 @@
     "hours": "Monday:\n5:00 – 10:00 PM\nTuesday:\n5:00 – 10:00 PM\nWednesday:\n5:00 – 10:00 PM\nThursday:\n5:00 – 10:00 PM\nFriday:\n5:00 – 10:00 PM\nSaturday:\n5:00 – 10:00 PM\nSunday:\n5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈安纳塔拉度假酒店（Anantara Chiang Mai Resort）的屋顶鸡尾酒吧，可俯瞰萍河景致，供应调酒与轻食。本条目以酒店为抵达点，前往前建议先确认酒店最新的屋顶准入与预约规定。",
+    "descriptionZh": "位于清迈安纳塔拉度假酒店（Anantara Chiang Mai Resort）的屋顶鸡尾酒吧，可俯瞰萍河景致，供应调酒与轻食。",
     "goodToKnowZh": "地图定位在清迈安纳塔拉度假酒店（Anantara Chiang Mai Resort），抵达后请向前台询问前往 Bubbles 屋顶酒吧。"
   },
   {
@@ -982,7 +982,7 @@
     "address": "175/2 Ratchadamnoen Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7883705,
     "lng": 98.9831919,
-    "description": "Akha Ama Phrasingh is the coffee producer’s Old City cafe on Ratchadamnoen Road. The business works with indigenous coffee-growing communities in northern Thailand and focuses on Thai-grown coffee. This is the Phrasingh branch, distinct from the original cafe north of the moat and the Living Factory outside the city.",
+    "description": "Akha Ama Phrasingh is the coffee producer’s Old City cafe on Ratchadamnoen Road. The business works with indigenous coffee-growing communities in northern Thailand and focuses on Thai-grown coffee.",
     "googleMapsUrl": "https://www.google.com/maps?cid=13620790050376515434",
     "websiteUrl": "https://www.akhaamacoffee.com/",
     "photos": [],
@@ -1007,7 +1007,7 @@
     "hours": "Monday:\n8:00 AM – 6:00 PM\nTuesday:\n8:00 AM – 6:00 PM\nWednesday:\n8:00 AM – 6:00 PM\nThursday:\n8:00 AM – 6:00 PM\nFriday:\n8:00 AM – 6:00 PM\nSaturday:\n8:00 AM – 6:00 PM\nSunday:\n8:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "阿卡阿玛咖啡在古城 Ratchadamnoen 路的帕辛分店。品牌与泰北原住民咖啡种植社区合作，专注泰国本土豆。本条目特指帕辛店，区别于北护城河外的老店及城外的 Living Factory。"
+    "descriptionZh": "阿卡阿玛咖啡在古城 Ratchadamnoen 路的帕辛分店。品牌与泰北原住民咖啡种植社区合作，专注泰国本土豆。"
   },
   {
     "id": "wua-lai-saturday-walking-street",
@@ -1018,7 +1018,7 @@
     "address": "Wua Lai Road, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7809054,
     "lng": 98.9878863,
-    "description": "A Saturday-evening street market just south of Chiang Mai Gate. Stalls along Wua Lai Road sell crafts, clothing, small souvenirs and food, in a neighbourhood with a long association with silverwork. The map point marks the northern end of the walking street; the market spreads along the road.",
+    "description": "A Saturday-evening street market just south of Chiang Mai Gate. Stalls along Wua Lai Road sell crafts, clothing, small souvenirs and food, in a neighbourhood with a long association with silverwork.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wua%20Lai%20Saturday%20Walking%20Street%2C%20Wua%20Lai%20Road%2C%20Hai%20Ya%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/chiang-mai-walking-street-wualai-street/",
     "photos": [],
@@ -1067,7 +1067,7 @@
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\nClosed\nFriday:\nClosed\nSaturday:\n5:00 – 11:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "每周六傍晚在清迈门南侧展开的夜市，沿以银器工艺闻名的瓦莱路（Wua Lai Road）延绵铺开，汇集手工艺品、服饰、纪念品与街头小吃。地图定位在夜市北端起点，摊位沿整条街延伸。"
+    "descriptionZh": "每周六傍晚在清迈门南侧展开的夜市，沿以银器工艺闻名的瓦莱路（Wua Lai Road）延绵铺开，汇集手工艺品、服饰、纪念品与街头小吃。"
   },
   {
     "id": "jing-jai-market",
@@ -1078,7 +1078,7 @@
     "address": "45 Atsadathon Road, Pa Tan, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.8080998,
     "lng": 98.9949021,
-    "description": "Part of the Jing Jai Central complex, this market brings together local food producers, makers and craft stalls. Its weekend market is one part of a larger site that also includes shops, food venues and a gallery. The map point marks the market grounds; individual stalls and events may use different schedules.",
+    "description": "Part of the Jing Jai Central complex, this market brings together local food producers, makers and craft stalls. Its weekend market is one part of a larger site that also includes shops, food venues and a gallery.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jing%20Jai%20Market%2C%2045%20Atsadathon%20Road%2C%20Pa%20Tan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050300%2C%20Thailand",
     "websiteUrl": "https://www.jingjaicentralchiangmai.com/market",
     "photos": [],
@@ -1123,7 +1123,7 @@
     "hours": "Monday:\n9:00 AM – 9:00 PM\nTuesday:\n9:00 AM – 9:00 PM\nWednesday:\n9:00 AM – 9:00 PM\nThursday:\n9:00 AM – 9:00 PM\nFriday:\n9:00 AM – 9:00 PM\nSaturday:\n9:00 AM – 9:00 PM\nSunday:\n9:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "隶属 Jing Jai Central 综合体，汇聚本地农产农户、手作人与文创摊位。周末市集只是整片园区的一部分，园区内还设有常驻商店、餐饮与艺廊。地图标注园区位置，各摊位与活动开放时间可能不同。"
+    "descriptionZh": "隶属 Jing Jai Central 综合体，汇聚本地农产农户、手作人与文创摊位。周末市集只是整片园区的一部分，园区内还设有常驻商店、餐饮与艺廊。"
   },
   {
     "id": "riverside-bar-restaurant",
@@ -1186,7 +1186,7 @@
     "address": "90 Wichayanon Road, Chang Moi, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.7902357,
     "lng": 99.000535,
-    "description": "Also known as Kad Luang, Warorot is a long-established market east of the Old City. Its multistorey halls bring together food, clothing and everyday goods, with surrounding lanes adding more small shops and stalls. The map point marks the main market building, rather than the whole surrounding market district.",
+    "description": "Also known as Kad Luang, Warorot is a long-established market east of the Old City. Its multistorey halls bring together food, clothing and everyday goods, with surrounding lanes adding more small shops and stalls.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Warorot%20Market%2C%2090%20Wichayanon%20Road%2C%20Chang%20Moi%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050300%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/warorot-market/",
     "photos": [],
@@ -1243,7 +1243,7 @@
     "hours": "Monday:\n6:00 AM – 6:00 PM\nTuesday:\n6:00 AM – 6:00 PM\nWednesday:\n6:00 AM – 6:00 PM\nThursday:\n6:00 AM – 6:00 PM\nFriday:\n6:00 AM – 6:00 PM\nSaturday:\n6:00 AM – 6:00 PM\nSunday:\n6:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "又称“大市场（Kad Luang）”，是古城以东历史悠久的传统市场。多层室内市场售卖食品、衣物与日用百货，周边巷弄更聚集了众多小店和摊贩。地图标点为主市场大楼，而非整片周边商圈。"
+    "descriptionZh": "又称“大市场（Kad Luang）”，是古城以东历史悠久的传统市场。多层室内市场售卖食品、衣物与日用百货，周边巷弄更聚集了众多小店和摊贩。"
   },
   {
     "id": "sunday-walking-street",
@@ -1254,7 +1254,7 @@
     "address": "Ratchadamnoen Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7882073,
     "lng": 98.9879876,
-    "description": "On Sunday evenings, stalls spread along Ratchadamnoen Road from Tha Phae Gate into the Old City. The market combines crafts, souvenirs and food, with more activity in adjoining temple grounds and side streets. The map point marks a central section of the market rather than a single entrance or shop.",
+    "description": "On Sunday evenings, stalls spread along Ratchadamnoen Road from Tha Phae Gate into the Old City. The market combines crafts, souvenirs and food, with more activity in adjoining temple grounds and side streets.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunday%20Walking%20Street%2C%20Ratchadamnoen%20Road%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/sunday-market/",
     "photos": [],
@@ -1303,7 +1303,7 @@
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\nClosed\nFriday:\nClosed\nSaturday:\nClosed\nSunday:\n5:00 – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "每周日傍晚从塔佩门沿 Ratchadamnoen 路向古城中心延伸的大型步行夜市，涵盖手工艺品、伴手礼与美食，热闹气息一直蔓延到沿街寺庙庭院与支巷。地图标记夜市中心段而非单一入口。"
+    "descriptionZh": "每周日傍晚从塔佩门沿 Ratchadamnoen 路向古城中心延伸的大型步行夜市，涵盖手工艺品、伴手礼与美食，热闹气息一直蔓延到沿街寺庙庭院与支巷。"
   },
   {
     "id": "chiang-mai-night-bazaar",
@@ -1314,7 +1314,7 @@
     "address": "Chang Khlan Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.784441,
     "lng": 99.0003797,
-    "description": "A long-running evening shopping area along Chang Khlan Road, with stalls selling clothing, craft items and souvenirs. Restaurants, bars and other markets occupy the surrounding streets. The map point identifies the main bazaar site; the wider Night Bazaar area extends beyond it and includes separately named venues.",
+    "description": "A long-running evening shopping area along Chang Khlan Road, with stalls selling clothing, craft items and souvenirs. Restaurants, bars and other markets occupy the surrounding streets.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chiang%20Mai%20Night%20Bazaar%2C%20Chang%20Khlan%20Road%2C%20Chang%20Khlan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/chiang-mai-night-bazaar/",
     "photos": [],
@@ -1351,7 +1351,7 @@
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "沿 Chang Khlan 路延续多年的夜间商圈，摊位售卖服饰、工艺品与纪念品，周边遍布餐厅、酒吧及其他夜市。地图标点为主市场位置，广义夜市片区范围更广且包含多个独立命名市场。"
+    "descriptionZh": "沿 Chang Khlan 路延续多年的夜间商圈，摊位售卖服饰、工艺品与纪念品，周边遍布餐厅、酒吧及其他夜市。"
   },
   {
     "id": "kad-na-mor-market",
@@ -1398,7 +1398,7 @@
     "address": "Chang Phueak Road, Si Phum, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7958284,
     "lng": 98.9859379,
-    "description": "A cluster of evening food stalls outside the northern moat near Chang Phueak Gate. It brings together different cooks and dishes in one stop, with simple seating around the stalls. Individual vendors may operate on different schedules.",
+    "description": "A cluster of evening food stalls outside the northern moat near Chang Phueak Gate. It brings together different cooks and dishes in one stop, with simple seating around the stalls.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chang%20Phuak%20Gate%20Night%20Market%2C%20Chang%20Phueak%20Road%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -1431,13 +1431,13 @@
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "聚集在北护城河昌普门外的夜间美食摊群，一处即可尝遍各家厨师的拿手菜，摊位旁配有简易桌椅。各摊贩的出摊时间不尽相同。"
+    "descriptionZh": "聚集在北护城河昌普门外的夜间美食摊群，一处即可尝遍各家厨师的拿手菜，摊位旁配有简易桌椅。"
   },
   {
     "id": "wat-phra-that-doi-suthep",
     "slug": "wat-phra-that-doi-suthep",
     "name": "Wat Phra That Doi Suthep",
-    "category": "Do",
+    "category": "See",
     "area": "Doi Suthep",
     "address": "Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.805089,
@@ -1508,7 +1508,7 @@
     "id": "kruba-srivichai-monument",
     "slug": "kruba-srivichai-monument",
     "name": "Kruba Srivichai Monument",
-    "category": "Do",
+    "category": "See",
     "area": "Suthep",
     "address": "Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.8128489,
@@ -1571,8 +1571,8 @@
         "url": "https://www.openstreetmap.org/node/1595547758"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJTUwhjTg62jARC17ZjKZAjd4",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM\nTuesday:\n8:30 AM – 4:30 PM\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
@@ -1606,7 +1606,7 @@
     "id": "wat-pha-lat",
     "slug": "wat-pha-lat",
     "name": "Wat Pha Lat",
-    "category": "Do",
+    "category": "See",
     "area": "Doi Suthep",
     "address": "101 Sriwichai Alley, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7993968,
@@ -1654,7 +1654,7 @@
     "id": "wat-chedi-luang",
     "slug": "wat-chedi-luang",
     "name": "Wat Chedi Luang",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "103 Phra Pokklao Road, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.787021,
@@ -1714,7 +1714,7 @@
     "id": "wat-phra-singh",
     "slug": "wat-phra-singh",
     "name": "Wat Phra Singh",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "2 Sam Lan Road, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.788377,
@@ -1782,7 +1782,7 @@
     "id": "wat-phan-tao",
     "slug": "wat-phan-tao",
     "name": "Wat Phan Tao",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "105 Phra Pokklao Road, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.787647,
@@ -1852,7 +1852,7 @@
     "id": "wat-lok-moli",
     "slug": "wat-lok-moli",
     "name": "Wat Lok Moli",
-    "category": "Do",
+    "category": "See",
     "area": "Si Phum",
     "address": "229 Manee Nopparat Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.795987,
@@ -1902,7 +1902,7 @@
     "id": "wat-chiang-man",
     "slug": "wat-chiang-man",
     "name": "Wat Chiang Man",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "171 Ratchapakhinai Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.793905,
@@ -1985,8 +1985,8 @@
         "url": "https://commons.wikimedia.org/wiki/Category:Bua_Thong_Waterfalls"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJBeRlbgAb2jARwEi2XMFajt8",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
@@ -2020,12 +2020,12 @@
     "id": "mae-ngat-somboon-chon-reservoir",
     "slug": "mae-ngat-somboon-chon-reservoir",
     "name": "Mae Ngat Somboon Chon Reservoir",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Taeng",
     "address": "Mae Ngat Somboon Chon Dam, Mae Taeng, Chiang Mai, Thailand",
     "lat": 19.1672455,
     "lng": 99.0312435,
-    "description": "Mae Ngat Somboon Chon is a reservoir associated with Sri Lanna National Park, surrounded by hills north of Chiang Mai. The government tourism directory describes lake excursions and floating accommodation among its visitor activities. Arrange any boat or raft visit with a named operator; this entry represents the reservoir and dam rather than an individual floating business.",
+    "description": "Mae Ngat Somboon Chon is a reservoir associated with Sri Lanna National Park, surrounded by hills north of Chiang Mai. The government tourism directory describes lake excursions and floating accommodation among its visitor activities. Arrange any boat or raft visit with a named operator.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mae%20Ngat%20Somboon%20Chon%20Reservoir%2C%20Mae%20Ngat%20Somboon%20Chon%20Dam%2C%20Mae%20Taeng%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://www.thailandtourismdirectory.go.th/en/attraction/142",
     "photos": [],
@@ -2048,13 +2048,13 @@
     "googlePlaceId": "ChIJPbK41TIQ2jARBAogm3Ibo-I",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "隶属诗丽兰纳国家公园的群山环抱水库，位于清迈以北。官方旅游目录列出游湖与水上木屋体验。乘船或入住浮屋需联系具体营运商预约，本条目代表水库大坝本体而非某一家水上商户。"
+    "descriptionZh": "隶属诗丽兰纳国家公园的群山环抱水库，位于清迈以北。官方旅游目录列出游湖与水上木屋体验。乘船或入住浮屋需联系具体营运商预约。"
   },
   {
     "id": "queen-sirikit-botanic-gardens",
     "slug": "queen-sirikit-botanic-gardens",
     "name": "Queen Sirikit Botanic Gardens",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Rim",
     "address": "100 Moo 9, Mae Ram, Mae Rim, Mae Rim–Samoeng Road, Chiang Mai 50180, Thailand",
     "lat": 18.891108,
@@ -2137,8 +2137,8 @@
         "url": "https://commons.wikimedia.org/wiki/Category:Mae_Sa_Waterfall"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJLYlF2b8-2jARCMPogslETow",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 4:30 PM\nTuesday:\n8:30 AM – 4:30 PM\nWednesday:\n8:30 AM – 4:30 PM\nThursday:\n8:30 AM – 4:30 PM\nFriday:\n8:30 AM – 4:30 PM\nSaturday:\n8:30 AM – 4:30 PM\nSunday:\n8:30 AM – 4:30 PM",
@@ -2150,7 +2150,7 @@
     "id": "three-kings-monument",
     "slug": "three-kings-monument",
     "name": "Three Kings Monument",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.790272,
@@ -2186,7 +2186,7 @@
     "id": "lanna-folklife-museum",
     "slug": "lanna-folklife-museum",
     "name": "Lanna Folklife Museum",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Prapokklao Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.790229,
@@ -2256,7 +2256,7 @@
     "id": "chiang-mai-city-arts-cultural-centre",
     "slug": "chiang-mai-city-arts-cultural-centre",
     "name": "Chiang Mai City Arts & Cultural Centre",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Prapokklao Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7902387,
@@ -2345,7 +2345,7 @@
     "address": "Ban Pong Kum, Pa Miang, Doi Saket, Chiang Mai, Thailand",
     "lat": 18.9103352,
     "lng": 99.245817,
-    "description": "These natural hot springs sit in the lowland countryside of Doi Saket, surrounded by rice fields and hills. Airports of Thailand describes separate public and visitor bathing areas, with facilities including private baths and mineral pools. Treat it as a visit to a developed spring complex and confirm the available bathing services before travelling.",
+    "description": "These natural hot springs sit in the lowland countryside of Doi Saket, surrounded by rice fields and hills. Airports of Thailand describes separate public and visitor bathing areas, with facilities including private baths and mineral pools.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Doi%20Saket%20Hot%20Springs%2C%20Ban%20Pong%20Kum%2C%20Pa%20Miang%2C%20Doi%20Saket%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://chiangmai.airportthai.co.th/explore/attration/detail/694",
     "photos": [],
@@ -2370,13 +2370,13 @@
     "hours": "Monday:\n8:00 AM – 8:00 PM\nTuesday:\n8:00 AM – 8:00 PM\nWednesday:\n8:00 AM – 8:00 PM\nThursday:\n8:00 AM – 8:00 PM\nFriday:\n8:00 AM – 8:00 PM\nSaturday:\n8:00 AM – 8:00 PM\nSunday:\n8:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于 Doi Saket 乡村田野与山丘环抱中的天然温泉。泰国机场局介绍其分设公共浴区与游客泡汤区，提供私汤与矿泉池。建议将其视为成熟温泉园区前往，出发前先确认当日开放的泡汤项目。"
+    "descriptionZh": "位于 Doi Saket 乡村田野与山丘环抱中的天然温泉。泰国机场局介绍其分设公共浴区与游客泡汤区，提供私汤与矿泉池。"
   },
   {
     "id": "teen-tok-royal-project-development-center",
     "slug": "teen-tok-royal-project-development-center",
     "name": "Teen Tok Royal Project Development Center",
-    "category": "Do",
+    "category": "See",
     "area": "Mae On",
     "address": "Moo 8, Huay Kaew, Mae On, Chiang Mai 50130, Thailand",
     "lat": 18.8663903,
@@ -2515,7 +2515,7 @@
     "address": "Chang Moi Road, Chang Moi, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7897788,
     "lng": 98.9961697,
-    "description": "The Chiang Mai branch of a coffee roaster with a distinctive curved facade on Chang Moi Road. Its architecture takes inspiration from the graph of a coffee roast, a design documented by the Specialty Coffee Association. Inside, coffee and brewing form the focus; this entry identifies the Chiang Mai cafe rather than the Bangkok branch.",
+    "description": "The Chiang Mai branch of a coffee roaster with a distinctive curved facade on Chang Moi Road. Its architecture takes inspiration from the graph of a coffee roast, a design documented by the Specialty Coffee Association. Inside, coffee and brewing form the focus.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ministry%20of%20Roasters%20Chiang%20Mai%2C%20Chang%20Moi%20Road%2C%20Chang%20Moi%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://www.ministryofroasters.coffee/",
     "photos": [],
@@ -2544,7 +2544,7 @@
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于昌莫（Chang Moi）路的烘焙咖啡品牌清迈分店，弧形建筑立面灵感源自咖啡烘焙曲线，曾被精品咖啡协会（SCA）记录收录。店内专注咖啡与冲煮，本条目为清迈店而非曼谷门店。"
+    "descriptionZh": "位于昌莫（Chang Moi）路的烘焙咖啡品牌清迈分店，弧形建筑立面灵感源自咖啡烘焙曲线，曾被精品咖啡协会（SCA）记录收录。店内专注咖啡与冲煮。"
   },
   {
     "id": "roast8ry-lab",
@@ -2555,7 +2555,7 @@
     "address": "14 Nimmanhaemin Road Soi 3, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7988945,
     "lng": 98.9686558,
-    "description": "A specialist coffee stop in Nimman, associated with the Roast8ry team and its latte-art background. The Lab is a separate location from Ristr8to, so follow the Soi 3 address rather than the main-road cafe. Espresso drinks and coffee preparation are the focus of the visit.",
+    "description": "A specialist coffee stop in Nimman, associated with the Roast8ry team and its latte-art background. Espresso drinks and coffee preparation are the focus of the visit.",
     "googleMapsUrl": "https://www.google.com/maps?cid=238573367649219454",
     "websiteUrl": "https://roast8rycoffee.com/",
     "photos": [],
@@ -2580,7 +2580,7 @@
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "宁曼区的精品咖啡据点，由擅长拉花的 Roast8ry 团队打造，专注于意式浓缩与咖啡萃取体验。本馆位于宁曼路 3 巷，与主路上的 Ristr8to 属不同门店，导航时请认准 3 巷地址。"
+    "descriptionZh": "宁曼区的精品咖啡据点，由擅长拉花的 Roast8ry 团队打造，专注于意式浓缩与咖啡萃取体验。"
   },
   {
     "id": "chiang-mai-originalive",
@@ -2609,8 +2609,8 @@
         "url": "https://www.google.com/maps?cid=17414663606193811051&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Temporarily unavailable",
     "googlePlaceId": "ChIJSyufXZo72jARa-4ackhQrfE",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_TEMPORARILY",
@@ -2711,7 +2711,7 @@
     "address": "33/13 Charoen Prathet Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7847636,
     "lng": 99.003033,
-    "description": "THE A TER combines live music with a restaurant and bar on Charoen Prathet Road. The venue is a separate stop from the nearby Bar.San. and other riverside businesses. Check its own programme for the performance you want to see, since the format and booking arrangements depend on the event.",
+    "description": "THE A TER combines live music with a restaurant and bar on Charoen Prathet Road. Check its own programme for the performance you want to see, since the format and booking arrangements depend on the event.",
     "googleMapsUrl": "https://www.google.com/maps?cid=4890994774890792999",
     "websiteUrl": "https://theatercm.carrd.co/",
     "photos": [],
@@ -2740,7 +2740,7 @@
     "hours": "Monday:\n5:30 PM – 12:00 AM\nTuesday:\n5:30 PM – 12:00 AM\nWednesday:\n5:30 PM – 12:00 AM\nThursday:\n5:30 PM – 12:00 AM\nFriday:\n5:30 PM – 12:00 AM\nSaturday:\n5:30 PM – 12:00 AM\nSunday:\n5:30 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于 Charoen Prathet 路、融合现场音乐与餐酒的空间，独立于附近的 Bar.San. 等河畔酒吧。不同夜晚的演出形式与订座规则各异，建议提前查看官方排期挑选心仪场次。"
+    "descriptionZh": "位于 Charoen Prathet 路、融合现场音乐与餐酒的空间。不同夜晚的演出形式与订座规则各异，建议提前查看官方排期挑选心仪场次。"
   },
   {
     "id": "sudsanan",
@@ -2751,7 +2751,7 @@
     "address": "32 Huay Kaew Road Soi 2, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.8025095,
     "lng": 98.962475,
-    "description": "Sudsanan is a restaurant and music venue associated with Chiang Mai’s folk-music scene. Food and drinks accompany performances, with the programme changing over time. The current map points to Huay Kaew Soi 2, so use this location rather than older listings around the Santitham side streets.",
+    "description": "Sudsanan is a restaurant and music venue associated with Chiang Mai’s folk-music scene. Food and drinks accompany performances, with the programme changing over time.",
     "googleMapsUrl": "https://www.google.com/maps?cid=15856322676416667493",
     "websiteUrl": null,
     "photos": [],
@@ -2780,7 +2780,7 @@
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "与清迈民谣音乐圈渊源深厚的音乐餐吧，提供餐酒并伴随不定期变动的现场演出。目前门店已迁至 Huay Kaew 2 巷，请按现址导航，勿参考旧攻略里的桑迪坦地址。"
+    "descriptionZh": "与清迈民谣音乐圈渊源深厚的音乐餐吧，提供餐酒并伴随不定期变动的现场演出。"
   },
   {
     "id": "warm-up-cafe",
@@ -2809,8 +2809,8 @@
         "url": "https://www.wongnai.com/restaurants/807EV-warm-up-cafe"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJMVzfImM62jARFvgBR2MjagI",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 3:00 AM\nTuesday:\n7:00 PM – 3:00 AM\nWednesday:\n7:00 PM – 3:00 AM\nThursday:\n7:00 PM – 3:00 AM\nFriday:\n7:00 PM – 3:00 AM\nSaturday:\n7:00 PM – 3:00 AM\nSunday:\n7:00 PM – 3:00 AM",
@@ -2841,8 +2841,8 @@
         "url": "https://www.google.com/maps?cid=7589411746934452939&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJW5BuSpg72jARy3I0_sUBU2k",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:00 AM\nTuesday:\n7:00 PM – 12:00 AM\nWednesday:\n7:00 PM – 12:00 AM\nThursday:\n7:00 PM – 12:00 AM\nFriday:\n7:00 PM – 12:00 AM\nSaturday:\n7:00 PM – 12:00 AM\nSunday:\n7:00 PM – 12:00 AM",
@@ -2898,7 +2898,7 @@
     "id": "elephant-poopoopaper-park",
     "slug": "elephant-poopoopaper-park",
     "name": "Elephant POOPOOPAPER Park",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Rim",
     "address": "87 Moo 10, Mae Raem, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.9254422,
@@ -2934,12 +2934,12 @@
     "id": "siam-insect-zoo",
     "slug": "siam-insect-zoo",
     "name": "Siam Insect Zoo",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Rim",
     "address": "23/4 Moo 1, Mae Ram, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.9180718,
     "lng": 98.9084138,
-    "description": "A Mae Rim museum and living-insect attraction that combines preserved insect collections with learning activities about the smaller creatures of the natural world. Its program includes workshops connected to collecting and preserving specimens, alongside displays of insects raised at the site. Check which activities are available for your visit rather than relying on an older workshop announcement.",
+    "description": "A Mae Rim museum and living-insect attraction that combines preserved insect collections with learning activities about the smaller creatures of the natural world. Its program includes workshops connected to collecting and preserving specimens, alongside displays of insects raised at the site.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Siam%20Insect%20Zoo%2C%2023/4%20Moo%201%2C%20Mae%20Ram%2C%20Mae%20Rim%2C%20Chiang%20Mai%2050180%2C%20Thailand",
     "websiteUrl": "https://www.siaminsectzoo.com/",
     "photos": [],
@@ -2976,7 +2976,7 @@
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于湄林的昆虫博物馆与活体展园，融合标本收藏与微型自然世界科普，园区饲养多种昆虫并设有标本采集制作等研学活动。具体开放的体验项目建议行前确认，勿轻信过往旧通知。"
+    "descriptionZh": "位于湄林的昆虫博物馆与活体展园，融合标本收藏与微型自然世界科普，园区饲养多种昆虫并设有标本采集制作等研学活动。"
   },
   {
     "id": "pongyang-jungle-coaster-zipline",
@@ -3017,7 +3017,7 @@
     "address": "172/7 Moo 8, Saraphi, Chiang Mai 50140, Thailand",
     "lat": 18.677474,
     "lng": 99.054517,
-    "description": "Grandma’s Home Cooking School combines Thai cooking lessons with a visit to its farm setting in Saraphi. The operator offers full day and shorter courses, including a northern Thai programme with a market visit and ingredient gathering. Classes use individual cooking stations, with session details and transport arrangements to be confirmed when booking.",
+    "description": "Grandma’s Home Cooking School combines Thai cooking lessons with a visit to its farm setting in Saraphi. Full-day and half-day courses run on fixed session schedules, including a northern Thai programme with a market visit and ingredient gathering. Classes use individual cooking stations and require advance booking; confirm session details and transport when reserving.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Grandma%E2%80%99s%20Home%20Cooking%20School%2C%20172/7%20Moo%208%2C%20Saraphi%2C%20Chiang%20Mai%2050140%2C%20Thailand",
     "websiteUrl": "https://www.grandmascookingschool.com/",
     "photos": [],
@@ -3038,7 +3038,7 @@
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 10:00 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\n8:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "将泰菜烹饪课程与沙拉披（Saraphi）田园农场相结合的厨艺学校，开设全天及半天课程，包含逛菜场与采摘食材的泰北专题课。学员享有独立灶台，预约时请确认课表与接送安排。"
+    "descriptionZh": "将泰菜烹饪课程与沙拉披（Saraphi）田园农场相结合的厨艺学校，按固定场次开设全天及半天课程，包含逛菜场与采摘食材的泰北专题课。学员享有独立灶台，须提前预约，订位时请确认课表与接送安排。"
   },
   {
     "id": "thai-akha-cooking-school",
@@ -3049,7 +3049,7 @@
     "address": "14/10 Rat Chiang Saen 2 Ko Alley, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7761554,
     "lng": 98.9923562,
-    "description": "Thai Akha Kitchen teaches both Thai and Akha cooking in an open air kitchen, introducing the food and traditions of its Akha founders. Participants have their own cooking stations, and the operator offers morning and evening classes with different schedules. Choose the session that suits your plans and tell the school about dietary requirements when booking.",
+    "description": "Thai Akha Kitchen teaches both Thai and Akha cooking in an open-air kitchen, introducing the food and traditions of its Akha founders. Participants have their own cooking stations across fixed morning and evening sessions. Advance booking is required; choose a session and share any dietary requirements when reserving.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Thai%20Akha%20Kitchen%2C%2014/10%20Rat%20Chiang%20Saen%202%20Ko%20Alley%2C%20Hai%20Ya%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": "https://www.thaiakhakitchen.com/",
     "photos": [],
@@ -3070,7 +3070,7 @@
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 10:00 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\n8:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "在开放式厨房教授泰式与阿卡族料理的厨艺学校，由阿卡族创始人分享本族饮食文化。每人配有独立操作台，分设早晚班次，预订时可根据行程挑选时段并提前告知饮食忌口。"
+    "descriptionZh": "在开放式厨房教授泰式与阿卡族料理的厨艺学校，由阿卡族创始人分享本族饮食文化。每人配有独立操作台，按固定早晚场次开课，须提前预约，预订时可挑选时段并提前告知饮食忌口。"
   },
   {
     "id": "may-kaidee",
@@ -3081,7 +3081,7 @@
     "address": "13 Charoen Muang Road, Soi 2, Mueang Chiang Mai, Chiang Mai 50000, Thailand",
     "lat": 18.7888576,
     "lng": 99.006491,
-    "description": "Learn plant based Thai cooking at May Kaidee’s Chiang Mai school, with classes built around vegan versions of Thai dishes. The programme includes shorter sessions and longer courses covering different kitchen skills. The cooking school sits east of the river on Charoen Muang Road Soi 2; it has a different address from the brand’s Chiang Mai restaurant.",
+    "description": "Learn plant-based Thai cooking at May Kaidee’s Chiang Mai school on Charoen Muang Road Soi 2, east of the river, with classes built around vegan versions of Thai dishes. The programme runs in fixed short sessions and longer courses covering different kitchen skills, and requires advance booking.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=May%20Kaidee%20Chiang%20Mai%20Cooking%20School%2C%2013%20Charoen%20Muang%20Road%2C%20Soi%202%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050000%2C%20Thailand",
     "websiteUrl": "https://www.maykaidee.com/cooking-school",
     "photos": [],
@@ -3106,7 +3106,7 @@
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "主打纯素泰菜的 May Kaidee 清迈厨艺学校，提供短课与进阶课程，教授多种素食版经典泰菜技艺。厨艺学校位于萍河东岸 Charoen Muang 2 巷，与该品牌的餐厅地址不同。"
+    "descriptionZh": "主打纯素泰菜的 May Kaidee 清迈厨艺学校，位于萍河东岸 Charoen Muang 2 巷，按固定场次开设短课与进阶课程，教授多种素食版经典泰菜技艺。课程须提前预约。"
   },
   {
     "id": "jungle-flight-chiang-mai",
@@ -3161,8 +3161,8 @@
         "url": "https://maps.app.goo.gl/QuK3d6ZLkJTt1RtX6"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJjRBJ-MCN2TARCgNYR5LdGlE",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 5:30 PM\nTuesday:\n8:30 AM – 5:30 PM\nWednesday:\n8:30 AM – 5:30 PM\nThursday:\n8:30 AM – 5:30 PM\nFriday:\n8:30 AM – 5:30 PM\nSaturday:\n8:30 AM – 5:30 PM\nSunday:\n8:30 AM – 5:30 PM",
@@ -3309,7 +3309,7 @@
     "address": "63/9 Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.788962,
     "lng": 98.95475119999999,
-    "description": "A northern Thai restaurant behind Chiang Mai University, near the Wat Umong side of Suthep. The extensive regional menu makes it a place to order several dishes for the table. This is the main Han Thueng Chiang Mai location, rather than an unrelated restaurant with a similar northern Thai name.",
+    "description": "A northern Thai restaurant behind Chiang Mai University, near the Wat Umong side of Suthep. The extensive regional menu makes it a place to order several dishes for the table.",
     "googleMapsUrl": "https://www.google.com/maps?cid=4537952833204113893",
     "websiteUrl": "http://hanthuengchiangmai.com/",
     "photos": [],
@@ -3334,7 +3334,7 @@
     "hours": "Monday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nTuesday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nWednesday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nThursday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nFriday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nSaturday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM\nSunday:\n10:00 AM – 4:00 PM, 5:00 – 9:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈大学后方素贴片区、靠近悟孟寺一侧的泰北菜馆，地方菜选择十分丰富，适合三五好友点上一桌分享。本条目为总店位置，区别于其他名称相近的泰北餐馆。"
+    "descriptionZh": "位于清迈大学后方素贴片区、靠近悟孟寺一侧的泰北菜馆，地方菜选择十分丰富，适合三五好友点上一桌分享。"
   },
   {
     "id": "huan-soontaree",
@@ -3381,7 +3381,7 @@
     "address": "V982+22F, Huai Kaeo, Mae On, Chiang Mai 50130, Thailand",
     "lat": 18.8650587,
     "lng": 99.3500619,
-    "description": "Mae Nim is a food stop in Mae Kampong village, known for sai oua, northern Thai sausage flavoured with herbs. Other regional dishes are also available. The map marks the named sausage shop in the village, rather than a city market or another vendor selling the same style of sausage.",
+    "description": "Mae Nim is a food stop in Mae Kampong village, known for sai oua, northern Thai sausage flavoured with herbs. Other regional dishes are also available.",
     "googleMapsUrl": "https://www.google.com/maps?cid=14286172418363175027",
     "websiteUrl": null,
     "photos": [],
@@ -3406,13 +3406,13 @@
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于湄康蓬村（Mae Kampong）的地方小店，以香草风味浓郁的泰北烤肠（Sai Oua）闻名，同时供应其他泰北小吃。地图标注村内这家招牌香肠店本身，而非市区市场摊位。"
+    "descriptionZh": "位于湄康蓬村（Mae Kampong）的地方小店，以香草风味浓郁的泰北烤肠（Sai Oua）闻名，同时供应其他泰北小吃。"
   },
   {
     "id": "wat-suan-dok",
     "slug": "wat-suan-dok",
     "name": "Wat Suan Dok",
-    "category": "Do",
+    "category": "See",
     "area": "Suthep",
     "address": "139 Suthep Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.786975,
@@ -3456,7 +3456,7 @@
     "id": "wat-chet-yot",
     "slug": "wat-chet-yot",
     "name": "Wat Chet Yot",
-    "category": "Do",
+    "category": "See",
     "area": "Chang Phueak",
     "address": "Chiang Mai–Lampang Super Highway, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.80906,
@@ -3496,7 +3496,7 @@
     "id": "chiang-mai-national-museum",
     "slug": "chiang-mai-national-museum",
     "name": "Chiang Mai National Museum",
-    "category": "Do",
+    "category": "See",
     "area": "Chang Phueak",
     "address": "Chiang Mai–Lampang Super Highway, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.811134,
@@ -3554,7 +3554,7 @@
     "id": "highland-people-discovery-museum",
     "slug": "highland-people-discovery-museum",
     "name": "Highland People Discovery Museum",
-    "category": "Do",
+    "category": "See",
     "area": "Chang Phueak",
     "address": "Rama IX Lanna Park, Chotana Road, Chang Phueak, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.8214417,
@@ -3669,8 +3669,8 @@
         "url": "https://www.openstreetmap.org/way/324214629"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJxbtGdJg62jARlc0cgtmxP54",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 PM – 12:30 AM\nTuesday:\n5:00 PM – 12:30 AM\nWednesday:\n5:00 PM – 12:30 AM\nThursday:\n5:00 PM – 12:30 AM\nFriday:\n5:00 PM – 12:30 AM\nSaturday:\n5:00 PM – 12:30 AM\nSunday:\n5:00 PM – 12:30 AM",
@@ -3687,7 +3687,7 @@
     "address": "88 Chaiyapoom Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.7921237,
     "lng": 98.993927,
-    "description": "THUUB Bar sits on Chaiyapoom Road along the eastern side of the Old City. It is one of the smaller music and drinks venues in the source guide, suitable for an evening built around the local bar scene. Check the bar’s own updates for the current performance programme.",
+    "description": "THUUB Bar sits on Chaiyapoom Road along the eastern side of the Old City. It is a small music and drinks venue suited to an evening built around the local bar scene. Check the bar’s own updates for the current performance programme.",
     "googleMapsUrl": "https://www.google.com/maps?cid=18089216189526898304",
     "websiteUrl": "https://www.instagram.com/thuubbar/",
     "photos": [],
@@ -3708,7 +3708,7 @@
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城东侧 Chaiyapoom 路的小型音乐酒吧，入选参考指南推荐，适合作为探索本地夜生活的小巧据点。建议行前留意酒吧动态以查看当晚演出。"
+    "descriptionZh": "位于古城东侧 Chaiyapoom 路的小型音乐酒吧，适合作为探索本地夜生活的小巧据点。建议行前留意酒吧动态以查看当晚演出。"
   },
   {
     "id": "ram-bar",
@@ -3741,8 +3741,8 @@
         "url": "https://ram-bar.gay-in-chiangmai.com/"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJsdX_9Lk62jARdFBJqFEiAMk",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 1:00 AM\nTuesday:\n7:00 PM – 1:00 AM\nWednesday:\n7:00 PM – 1:00 AM\nThursday:\n7:00 PM – 1:00 AM\nFriday:\n7:00 PM – 1:00 AM\nSaturday:\n7:00 PM – 1:00 AM\nSunday:\n7:00 PM – 1:00 AM",
@@ -3781,8 +3781,8 @@
         "url": "https://thaisisterhood.com/resources/place/6ixcret-show-chiangmai"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJt7qRqdI72jARWXh9pko3jWg",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n7:00 PM – 12:30 AM\nTuesday:\n7:00 PM – 12:30 AM\nWednesday:\n7:00 PM – 12:30 AM\nThursday:\n7:00 PM – 12:30 AM\nFriday:\n7:00 PM – 12:30 AM\nSaturday:\n7:00 PM – 12:30 AM\nSunday:\n7:00 PM – 12:30 AM",
@@ -3849,8 +3849,8 @@
         "url": "https://www.google.com/maps?cid=14355766713024347&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJ7UIyUQox2jARW39oZ34AMwA",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\nClosed\nTuesday:\nClosed\nWednesday:\nClosed\nThursday:\n8:00 – 11:00 PM\nFriday:\n10:00 PM – 3:00 AM\nSaturday:\n10:00 PM – 3:00 AM\nSunday:\nClosed",
@@ -3885,8 +3885,8 @@
         "url": "https://www.google.com/maps?cid=5555368997588221054&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJVeesqn072jARfrx2cauiGE0",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_PERMANENTLY",
@@ -3933,7 +3933,7 @@
     "address": "13 Charoen Rat Road, Wat Ket, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7903045,
     "lng": 99.0037489,
-    "description": "A restaurant and bar on the east bank of the Ping River, at the Charoen Rat Road location. Food, drinks and the riverside setting make it an evening destination in this part of town. This entry identifies the original riverside venue, separate from similarly branded locations elsewhere.",
+    "description": "A restaurant and bar on the east bank of the Ping River, at the Charoen Rat Road location. Food, drinks and the riverside setting make it an evening destination in this part of town.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Good%20View%2C%2013%20Charoen%20Rat%20Road%2C%20Wat%20Ket%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -3962,7 +3962,7 @@
     "hours": "Monday:\n5:00 PM – 1:00 AM\nTuesday:\n5:00 PM – 1:00 AM\nWednesday:\n5:00 PM – 1:00 AM\nThursday:\n5:00 PM – 1:00 AM\nFriday:\n5:00 PM – 1:00 AM\nSaturday:\n5:00 PM – 1:00 AM\nSunday:\n5:00 PM – 1:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "萍河东岸 Charoen Rat 路的知名河畔餐吧，融合餐饮、酒水与临河夜景，是河畔片区极具人气的夜生活去处。本条目为河畔原址老店，区别于别处的同名分店。"
+    "descriptionZh": "萍河东岸 Charoen Rat 路的知名河畔餐吧，融合餐饮、酒水与临河夜景，是河畔片区极具人气的夜生活去处。"
   },
   {
     "id": "mai-heun-60",
@@ -3973,7 +3973,7 @@
     "address": "204/1 San Pong, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.9391643,
     "lng": 98.9431324,
-    "description": "Mai Heun 60 is a restaurant and drinks stop in San Pong, Mae Rim. It lies north of central Chiang Mai, making it a destination to combine with time in the Mae Rim area. The map marks the specific named business, rather than the wider San Pong district.",
+    "description": "Mai Heun 60 is a lush garden cafe and casual restaurant in San Pong, Mae Rim, serving coffee, bakery items and northern Thai dishes. Located north of central Chiang Mai, it fits naturally into a day trip through the Mae Rim area.",
     "googleMapsUrl": "https://www.google.com/maps?cid=3314950024479288855",
     "websiteUrl": "https://www.thaiqrmenu.com/?id=JKl10N9grvHgIaEVa2QB",
     "photos": [],
@@ -3994,7 +3994,7 @@
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈以北湄林 San Pong 片区的餐饮小酌据点，适合与湄林一日游顺路安排。地图标注该商户确切位置，而非整个 San Pong 片区。"
+    "descriptionZh": "位于清迈以北湄林 San Pong 片区的森林花园咖啡馆兼简餐据点，供应咖啡、烘焙甜点与泰北简餐，适合与湄林一日游顺路安排。"
   },
   {
     "id": "river-rock-cafe-hill",
@@ -4005,7 +4005,7 @@
     "address": "83/1 Moo 9, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.8998652,
     "lng": 98.8703686,
-    "description": "A cafe in the hills of Mae Rim, northwest of central Chiang Mai. The setting places it among the countryside stops beyond the urban cafe districts. Allow for the journey outside the city and check the venue before setting out.",
+    "description": "A cafe in the hills of Mae Rim, northwest of central Chiang Mai. The setting places it among the countryside stops beyond the urban cafe districts. Allow for the journey outside the city.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=River%20Rock%20Cafe%20Hill%2C%2083/1%20Moo%209%2C%20Mae%20Rim%2C%20Chiang%20Mai%2050180%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -4026,7 +4026,7 @@
     "hours": "Monday:\n9:00 AM – 8:00 PM\nTuesday:\n9:00 AM – 8:00 PM\nWednesday:\n9:00 AM – 8:00 PM\nThursday:\n9:00 AM – 8:00 PM\nFriday:\n9:00 AM – 8:00 PM\nSaturday:\n9:00 AM – 8:00 PM\nSunday:\n9:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "隐于清迈西北湄林山间的咖啡馆，属于远离市区咖啡街区的乡野风景据点。前往需预留出城车程，出发前建议先确认营业状态。"
+    "descriptionZh": "隐于清迈西北湄林山间的咖啡馆，属于远离市区咖啡街区的乡野风景据点。前往需预留出城车程。"
   },
   {
     "id": "ginger-farm-kitchen",
@@ -4037,7 +4037,7 @@
     "address": "One Nimman, 1 Nimmanhaemin Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7999225,
     "lng": 98.9675273,
-    "description": "The One Nimman branch of a farm-to-table restaurant focused on northern Thai cooking. Vegetables, herbs and other ingredients come from its own farm and local producers, shaping a menu of regional dishes. This listing refers to the restaurant inside One Nimman, rather than the separate Ginger Farm attraction outside the city.",
+    "description": "The One Nimman branch of a farm-to-table restaurant focused on northern Thai cooking. Vegetables, herbs and other ingredients come from its own farm and local producers, shaping a menu of regional dishes.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginger%20Farm%20Kitchen%2C%20One%20Nimman%2C%201%20Nimmanhaemin%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.gingerfarmkitchen.com/welcome",
     "photos": [],
@@ -4078,7 +4078,7 @@
     "hours": "Monday:\n11:00 AM – 11:00 PM\nTuesday:\n11:00 AM – 11:00 PM\nWednesday:\n11:00 AM – 11:00 PM\nThursday:\n11:00 AM – 11:00 PM\nFriday:\n11:00 AM – 11:00 PM\nSaturday:\n11:00 AM – 11:00 PM\nSunday:\n11:00 AM – 11:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "主打“从农场到餐桌”理念的泰北餐厅 One Nimman 分店，大量采用自有农场与本地农户栽种的时蔬香草入菜。本条目为 One Nimman 商场内餐厅，区别于郊外的 Ginger Farm 农场乐园。"
+    "descriptionZh": "主打“从农场到餐桌”理念的泰北餐厅 One Nimman 分店，大量采用自有农场与本地农户栽种的时蔬香草入菜。"
   },
   {
     "id": "free-bird-cafe",
@@ -4089,7 +4089,7 @@
     "address": "14 Sirimangkalajarn Soi 9, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7941209,
     "lng": 98.972149,
-    "description": "A plant-based cafe and community space in the Nimman area. Its business-managed profile describes Shan and Burmese dishes, breakfasts, drinks and a charity shop. Profits support Thai Freedom House's education work with refugees from Myanmar. This listing uses the Sirimangkalajarn Soi 9 address, rather than its former location near the moat.",
+    "description": "A plant-based cafe and community space in the Nimman area. It serves Shan and Burmese dishes, breakfasts and drinks alongside a charity shop. Profits support Thai Freedom House's education work with refugees from Myanmar.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Free%20Bird%20Cafe%2C%2014%20Sirimangkalajarn%20Soi%209%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -4118,7 +4118,7 @@
     "hours": "Monday:\nClosed\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 8:00 PM\nThursday:\n9:00 AM – 8:00 PM\nFriday:\n9:00 AM – 8:00 PM\nSaturday:\n9:00 AM – 8:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼区的纯素咖啡馆兼社区空间，供应掸邦与缅甸风味菜肴、早餐与饮品，并设有义卖商店，收益用于支持 Thai Freedom House 面向缅甸难民的教育项目。本条目为 Sirimangkalajarn 9 巷现址，非护城河畔旧址。"
+    "descriptionZh": "位于宁曼区的纯素咖啡馆兼社区空间，供应掸邦与缅甸风味菜肴、早餐与饮品，并设有义卖商店，收益用于支持 Thai Freedom House 面向缅甸难民的教育项目。"
   },
   {
     "id": "inclay-studio",
@@ -4129,7 +4129,7 @@
     "address": "Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.78484,
     "lng": 98.970685,
-    "description": "Ceramist Jirawong Wongtrangan's working studio combines a showroom with hands-on pottery courses. The workshop program includes hand building for beginners, with materials, glazing and firing handled through the studio. Finished pieces depend on the kiln schedule rather than being ready immediately, so discuss collection or delivery arrangements before booking a short trip activity.",
+    "description": "Ceramist Jirawong Wongtrangan's working studio combines a showroom with hands-on pottery courses. Workshops run on scheduled sessions and require advance booking, including beginner hand-building with materials, glazing and firing handled by the studio. Finished pieces depend on the kiln schedule rather than being ready immediately, so discuss collection or delivery arrangements before booking on a short trip.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=InClay%20Studio%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://www.inclaystudio.com/",
     "photos": [],
@@ -4158,7 +4158,7 @@
     "hours": "Monday:\n10:00 AM – 5:00 PM\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\n10:00 AM – 5:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "陶艺家 Jirawong Wongtrangan 的创作工坊，集作品展厅与陶艺体验课于一体。初学者可参加手捏制陶课程，含材料、上釉与烧制；因成品需配合窑期而非当场可取，短途旅行报名前建议先沟通取件或邮寄方式。"
+    "descriptionZh": "陶艺家 Jirawong Wongtrangan 的创作工坊，集作品展厅与陶艺体验课于一体。体验课按固定排期开课且须提前预约，初学者可参加含材料、上釉与烧制的手捏制陶课程；因成品需配合窑期无法当场取走，短途旅行报名前建议先沟通取件或邮寄方式。"
   },
   {
     "id": "heart-n-soul",
@@ -4169,7 +4169,7 @@
     "address": "34/1 Suthep Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7842828,
     "lng": 98.9683988,
-    "description": "Heart N Soul is a home spa near Wat Suan Dok offering massage, herbal steam and facial treatments. Its own site emphasises private bookings, making this an appointment based stop between other activities in the Suan Dok area. Contact the spa directly to choose a session and confirm availability before arriving.",
+    "description": "Heart N Soul is a home spa near Wat Suan Dok offering massage, herbal steam and facial treatments. It operates by private appointment only; contact the spa in advance to choose a session and confirm availability before arriving.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Heart%20N%20Soul%20Massage%2C%2034/1%20Suthep%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://herbalsteamchiangmaicom.wordpress.com/",
     "photos": [],
@@ -4190,7 +4190,7 @@
     "hours": "Monday:\nClosed\nTuesday:\n10:00 AM – 8:00 PM\nWednesday:\n10:00 AM – 8:00 PM\nThursday:\n10:00 AM – 8:00 PM\nFriday:\n10:00 AM – 8:00 PM\nSaturday:\n10:00 AM – 8:00 PM\nSunday:\n10:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于松德寺附近的一家居家式水疗馆，提供按摩、草药蒸气浴及面部护理。官网主打私密预约制，适合安排在松德片区行程之间，到访前需直接联系水疗馆选定项目并确认时段。"
+    "descriptionZh": "位于松德寺附近的一家居家式水疗馆，提供按摩、草药蒸气浴及面部护理。馆内采用全预约私密接待制，到访前须提前联系选定项目并确认时段。"
   },
   {
     "id": "sense-onsen",
@@ -4201,7 +4201,7 @@
     "address": "8/1 Suan Dok Road 1, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7863488,
     "lng": 98.9696587,
-    "description": "Sense Onsen Suandok offers private Japanese style baths, herbal steam and massage near Wat Suan Dok. The operator lists Thai massage, aromatherapy and several wellness packages at this branch. Book ahead using the spa’s current reservation instructions; this entry refers to the Suandok onsen rather than the company’s other Chiang Mai massage locations.",
+    "description": "Sense Onsen Suandok offers private Japanese-style baths, herbal steam and massage near Wat Suan Dok, with Thai massage, aromatherapy and wellness packages available. Advance booking is required.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sense%20Onsen%20Suandok%20Wellness%20%26%20Spa%2C%208/1%20Suan%20Dok%20Road%201%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.sensemassagespa.com/sense-onsen-suandok-wellness-spa",
     "photos": [],
@@ -4226,7 +4226,7 @@
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 10:00 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于松德寺附近的日式私汤水疗馆，提供私密汤池、草药蒸气、泰式按摩、芳疗及多款疗愈套餐。请按官方最新预约方式提前订位；本条目特指松德温泉馆，区别于该品牌在清迈的其他按摩门店。"
+    "descriptionZh": "位于松德寺附近的日式私汤水疗馆，提供私密汤池、草药蒸气、泰式按摩、芳疗及多款疗愈套餐。入馆体验须提前预约。"
   },
   {
     "id": "santitham-plaza",
@@ -4798,12 +4798,12 @@
     "id": "huay-teung-tao-reservoir",
     "slug": "huay-teung-tao-reservoir",
     "name": "Huay Teung Tao Reservoir",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Rim",
     "address": "283 Moo 3, Don Kaeo, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.866586,
     "lng": 98.940458,
-    "description": "A reservoir in Mae Rim with mountain scenery, lakeside restaurants and a broad recreation area. The surrounding grounds combine water views with farmland and outdoor attractions, making it an option for a slower outing beyond the city. Individual activities are run within the larger site, so check their availability and prices when planning a visit.",
+    "description": "A reservoir in Mae Rim with mountain scenery, lakeside restaurants and a broad recreation area. The surrounding grounds combine water views with farmland and outdoor attractions, making it an option for a slower outing beyond the city.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Huay%20Teung%20Tao%20Reservoir%2C%20283%20Moo%203%2C%20Don%20Kaeo%2C%20Mae%20Rim%2C%20Chiang%20Mai%2050180%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/huai-tueng-thao/",
     "photos": [],
@@ -4832,13 +4832,13 @@
     "hours": "Monday:\n6:30 AM – 5:30 PM\nTuesday:\n6:30 AM – 5:30 PM\nWednesday:\n6:30 AM – 5:30 PM\nThursday:\n6:30 AM – 5:30 PM\nFriday:\n6:30 AM – 5:30 PM\nSaturday:\n6:30 AM – 5:30 PM\nSunday:\n6:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于湄林的山水湖泊景区，集湖景餐厅、田园风光与宽阔户外休闲区于一体，适合放慢节奏进行城郊短途游。园区内各项娱乐体验分别运营，出发前可留意开放情况与收费。"
+    "descriptionZh": "位于湄林的山水湖泊景区，集湖景餐厅、田园风光与宽阔户外休闲区于一体，适合放慢节奏进行城郊短途游。"
   },
   {
     "id": "maiiam-contemporary-art-museum",
     "slug": "maiiam-contemporary-art-museum",
     "name": "MAIIAM Contemporary Art Museum",
-    "category": "Do",
+    "category": "See",
     "area": "San Kamphaeng",
     "address": "122 Moo 7, Ton Pao, San Kamphaeng, Chiang Mai 50130, Thailand",
     "lat": 18.7572293,
@@ -4953,8 +4953,8 @@
         "url": "https://goo.gl/maps/Vdh2vTTMpmUExAUTA"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJ_2FUVZWr2zARW5cz-sRD41Q",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n5:00 AM – 6:00 PM\nTuesday:\n5:00 AM – 6:00 PM\nWednesday:\n5:00 AM – 6:00 PM\nThursday:\n5:00 AM – 6:00 PM\nFriday:\n5:00 AM – 6:00 PM\nSaturday:\n5:00 AM – 6:00 PM\nSunday:\n5:00 AM – 6:00 PM",
@@ -4966,7 +4966,7 @@
     "id": "twin-royal-pagodas-at-doi-inthanon",
     "slug": "twin-royal-pagodas-at-doi-inthanon",
     "name": "Twin Royal Pagodas at Doi Inthanon",
-    "category": "Do",
+    "category": "See",
     "area": "Doi Inthanon",
     "address": "Route 1009, near kilometre 41.5, Doi Inthanon, Chom Thong, Chiang Mai, Thailand",
     "lat": 18.5520324,
@@ -5095,7 +5095,7 @@
     "address": "Umbrella Making Centre, 111/2 Moo 3, Bo Sang–Doi Saket Road, Ton Pao, San Kamphaeng, Chiang Mai 50130, Thailand",
     "lat": 18.764255,
     "lng": 99.082217,
-    "description": "Bo Sang is known for handmade paper umbrellas, with shops and workshops spread around the village. The Umbrella Making Centre brings several stages of the craft together, from preparing the frames to decorating the finished parasols. This guide uses the centre as a starting point for exploring Bo Sang, rather than presenting the whole village as a single shop.",
+    "description": "Bo Sang is known for handmade paper umbrellas, with shops and workshops spread around the village. The Umbrella Making Centre brings several stages of the craft together, from preparing the frames to decorating the finished parasols.",
     "googleMapsUrl": "https://www.google.com/maps?cid=17497700143851609763",
     "websiteUrl": "https://handmade-umbrella.com/",
     "photos": [],
@@ -5133,7 +5133,7 @@
     "hours": "Monday:\n9:00 AM – 4:00 PM\nTuesday:\n9:00 AM – 4:30 PM\nWednesday:\n9:00 AM – 4:00 PM\nThursday:\n9:00 AM – 4:00 PM\nFriday:\n9:00 AM – 4:00 PM\nSaturday:\n9:00 AM – 4:00 PM\nSunday:\n9:00 AM – 4:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "以手工纸伞闻名的博桑伞村（Bo Sang），村内遍布制伞作坊与商铺。伞艺制作中心集中展示了从削竹骨架到彩绘伞面的完整工序。本指南以制作中心为探访起点，而非将整个村落视作单一商店。",
+    "descriptionZh": "以手工纸伞闻名的博桑伞村（Bo Sang），村内遍布制伞作坊与商铺。伞艺制作中心集中展示了从削竹骨架到彩绘伞面的完整工序。",
     "goodToKnowZh": "地图定位在村内的制伞工艺中心（Umbrella Making Centre），前往前建议确认最新开放时间与工坊安排。"
   },
   {
@@ -5171,7 +5171,7 @@
     "address": "Baan Tawai Handicraft Centre, Khun Khong, Hang Dong, Chiang Mai 50230, Thailand",
     "lat": 18.684418,
     "lng": 98.951551,
-    "description": "Baan Tawai is a craft village south of Chiang Mai, where workshops and showrooms sell woodcarvings, furniture and decorative objects. Other crafts include lacquerware, textiles and pottery. This guide uses the handicraft centre as a starting point for exploring the wider village, rather than treating every shop as one business. Individual workshops keep their own schedules.",
+    "description": "Baan Tawai is a craft village south of Chiang Mai, where workshops and showrooms sell woodcarvings, furniture and decorative objects. Other crafts include lacquerware, textiles and pottery.",
     "googleMapsUrl": "https://www.google.com/maps?cid=15992476142990938361",
     "websiteUrl": "https://www.thailandtourismdirectory.go.th/en/attraction/2377",
     "photos": [],
@@ -5205,7 +5205,7 @@
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈南郊杭东的手工艺村（班塔外木雕村），作坊与展厅云集，主营木雕、家具、家饰以及漆器、织物和陶器。本指南以手工艺中心作为探村起点，各独立作坊营业时间不尽相同。",
+    "descriptionZh": "位于清迈南郊杭东的手工艺村（班塔外木雕村），作坊与展厅云集，主营木雕、家具、家饰以及漆器、织物和陶器。",
     "goodToKnowZh": "地图定位在村内的手工艺中心，不同作坊开放时间不一，建议按需确认。"
   },
   {
@@ -5253,7 +5253,7 @@
     "address": "Chang Phueak Gate food market, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7958195,
     "lng": 98.98551549999999,
-    "description": "The pork-leg rice stall at Chang Phueak Gate is widely known for its owner’s cowboy hat. The dish pairs slow-braised pork with rice and accompaniments. This guide uses the named Chang Phueak Pork Leg Rice stall at the north-gate food market, rather than marking the whole market as one restaurant.",
+    "description": "The pork-leg rice stall at Chang Phueak Gate is widely known for its owner’s cowboy hat. The dish pairs slow-braised pork with rice and accompaniments.",
     "googleMapsUrl": "https://www.google.com/maps?cid=15225640847527951629",
     "websiteUrl": null,
     "photos": [],
@@ -5278,7 +5278,7 @@
     "hours": "Monday:\n6:00 PM – 12:00 AM\nTuesday:\n6:00 PM – 12:00 AM\nWednesday:\n6:00 PM – 12:00 AM\nThursday:\n6:00 PM – 12:00 AM\nFriday:\n6:00 PM – 12:00 AM\nSaturday:\n6:00 PM – 12:00 AM\nSunday:\n6:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "昌普门夜市里因摊主常戴牛仔帽而声名远播的凤飞飞猪脚饭，慢炖入味的卤猪脚搭配米饭与配菜。本指南精准标记北门夜市中的该猪脚饭摊位，而非笼统标注整个夜市。"
+    "descriptionZh": "昌普门夜市里因摊主常戴牛仔帽而声名远播的凤飞飞猪脚饭，慢炖入味的卤猪脚搭配米饭与配菜。"
   },
   {
     "id": "chiang-mai-gate-market",
@@ -5289,7 +5289,7 @@
     "address": "Phra Pok Klao Road, Phra Sing, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7818268,
     "lng": 98.9881876,
-    "description": "A food market beside Chiang Mai Gate on the southern side of the moat. The surrounding evening stalls offer a range of prepared dishes, from noodles to curries and grilled food. The marker identifies the market building, with stalls extending around it.",
+    "description": "A food market beside Chiang Mai Gate on the southern side of the moat. The surrounding evening stalls offer a range of prepared dishes, from noodles to curries and grilled food.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chiang%20Mai%20Gate%20Market%2C%20Phra%20Pok%20Klao%20Road%2C%20Phra%20Sing%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5318,7 +5318,7 @@
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "坐落于南护城河清迈门旁的美食市场，傍晚周边小吃摊云集，从粉面、咖喱到烧烤应有尽有。地图标点为市场建筑本体，摊位向四周延伸。"
+    "descriptionZh": "坐落于南护城河清迈门旁的美食市场，傍晚周边小吃摊云集，从粉面、咖喱到烧烤应有尽有。"
   },
   {
     "id": "lang-mor-night-market",
@@ -5329,7 +5329,7 @@
     "address": "Ban Mai Lang Mor Soi 7, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.792797,
     "lng": 98.95500179999999,
-    "description": "Lang Mor is a food market behind Chiang Mai University, on the Suthep side of the city. It brings together a range of inexpensive eating options rather than one restaurant menu. The marker identifies the named market near Ban Mai Lang Mor Soi 7; individual stalls may change or keep their own schedules.",
+    "description": "Lang Mor is a food market behind Chiang Mai University, on the Suthep side of the city. It brings together a range of inexpensive eating options.",
     "googleMapsUrl": "https://www.google.com/maps?cid=3168567845072726820",
     "websiteUrl": null,
     "photos": [],
@@ -5350,18 +5350,18 @@
     "hours": "Monday:\n5:00 – 9:00 PM\nTuesday:\n5:00 – 9:00 PM\nWednesday:\n5:00 – 9:00 PM\nThursday:\n5:00 – 9:00 PM\nFriday:\n5:00 – 9:00 PM\nSaturday:\n5:00 – 9:00 PM\nSunday:\n5:00 – 9:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈大学后门素贴片区的美食夜市，汇聚众多平价风味摊位而非单一餐厅。地图定位在 Ban Mai Lang Mor 7 巷附近的市场区域，各摊位可能随日变动或执行不同营业时间。"
+    "descriptionZh": "位于清迈大学后门素贴片区的美食夜市，汇聚众多平价风味摊位。"
   },
   {
     "id": "kalare-night-bazaar",
     "slug": "kalare-night-bazaar",
     "name": "Kalare Night Bazaar",
-    "category": "Eat",
+    "category": "Shop",
     "area": "Night Bazaar",
     "address": "Chang Khlan Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.785376,
     "lng": 99.0009912,
-    "description": "A separately named market site within the Chang Khlan Night Bazaar district. Food stalls and shopping spaces make it a place to pause for a meal during an evening in the area. The map marker identifies the Kalare grounds, rather than the entire Night Bazaar neighbourhood.",
+    "description": "A separately named market site within the Chang Khlan Night Bazaar district. Food stalls and shopping spaces make it a place to pause for a meal during an evening in the area.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kalare%20Night%20Bazaar%2C%20Chang%20Khlan%20Road%2C%20Chang%20Khlan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5390,7 +5390,7 @@
     "hours": "Monday:\n4:00 – 11:30 PM\nTuesday:\n4:00 – 11:30 PM\nWednesday:\n4:00 – 11:30 PM\nThursday:\n4:00 – 11:30 PM\nFriday:\n4:00 – 11:30 PM\nSaturday:\n4:00 – 11:30 PM\nSunday:\n4:00 – 11:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "Chang Khlan 夜市商圈内独立命名的卡拉雷夜市（Kalare），集合美食广场与购物摊位，适合夜逛间隙坐下用餐。地图标记卡拉雷园区本体，区别于整个长康路夜市片区。"
+    "descriptionZh": "Chang Khlan 夜市商圈内独立命名的卡拉雷夜市（Kalare），集合美食广场与购物摊位，适合夜逛间隙坐下用餐。"
   },
   {
     "id": "muang-mai-market",
@@ -5401,7 +5401,7 @@
     "address": "Mueang Samut Road, Chang Moi, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7971013,
     "lng": 98.9982489,
-    "description": "A produce market northeast of the Old City, near the Ping River. Its stalls and surrounding trading streets form part of the city's food-supply network. The marker identifies Muang Mai itself, keeping it distinct from the neighbouring Mueang Samut market.",
+    "description": "A produce market northeast of the Old City, near the Ping River. Its stalls and surrounding trading streets form part of the city's food-supply network.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Muang%20Mai%20Market%2C%20Mueang%20Samut%20Road%2C%20Chang%20Moi%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5426,13 +5426,13 @@
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城东北、靠近萍河的生鲜蔬果批发市场，摊位与周边商街共同构成清迈的食材供应枢纽。地图定位清晰指向 Muang Mai 市场本身，区别于相邻的 Mueang Samut 市场。"
+    "descriptionZh": "位于古城东北、靠近萍河的生鲜蔬果批发市场，摊位与周边商街共同构成清迈的食材供应枢纽。"
   },
   {
     "id": "wat-samphao",
     "slug": "wat-samphao",
     "name": "Wat Samphao",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.788163,
@@ -5468,7 +5468,7 @@
     "id": "suan-buak-hat-park",
     "slug": "suan-buak-hat-park",
     "name": "Suan Buak Hat Park",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Phra Sing, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.782242,
@@ -5513,7 +5513,7 @@
     "address": "98 Chaiyaphum Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.7929862,
     "lng": 98.9939044,
-    "description": "A guesthouse with a bar and live-music programme near the northeastern moat. This guide lists the public-facing music and drinks venue. Folk and other live acts feature in Lonely Planet's recent recommendation; check the current programme for the night you plan to visit.",
+    "description": "A guesthouse with a bar and live-music programme near the northeastern moat. Folk and other live acts feature in Lonely Planet's recent recommendation; check the current programme for the night you plan to visit.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Paapu%20House%2C%2098%20Chaiyaphum%20Road%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050300%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5538,7 +5538,7 @@
     "hours": "Monday:\n8:00 AM – 10:00 PM\nTuesday:\n8:00 AM – 10:00 PM\nWednesday:\n8:00 AM – 10:00 PM\nThursday:\n8:00 AM – 11:30 PM\nFriday:\n8:00 AM – 10:00 PM\nSaturday:\n8:00 AM – 10:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于东北护城河畔的旅舍兼现场音乐酒吧，本指南收录其对外开放的音乐酒水空间。《孤独星球》特别推荐这里的民谣与现场演出，出发前可查看当晚节目单。"
+    "descriptionZh": "位于东北护城河畔的旅舍兼现场音乐酒吧。《孤独星球》特别推荐这里的民谣与现场演出，出发前可查看当晚节目单。"
   },
   {
     "id": "wat-sri-suphan",
@@ -5571,8 +5571,8 @@
         "url": "https://commons.wikimedia.org/wiki/File:Wat_Sri_Suphan.jpg"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJ81yeUHYw2jARY_cUFjY3Yxk",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:30 AM – 7:00 PM\nTuesday:\n8:30 AM – 7:00 PM\nWednesday:\n8:30 AM – 7:00 PM\nThursday:\n8:30 AM – 7:00 PM\nFriday:\n8:30 AM – 7:00 PM\nSaturday:\n8:30 AM – 11:00 PM\nSunday:\n8:30 AM – 7:00 PM",
@@ -5584,12 +5584,12 @@
     "id": "wat-buppharam",
     "slug": "wat-buppharam",
     "name": "Wat Buppharam",
-    "category": "Do",
+    "category": "See",
     "area": "Chang Khlan",
     "address": "Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.787957,
     "lng": 98.998197,
-    "description": "A temple east of the Old City with a bell-shaped chedi reflecting Burmese and Mon artistic traditions. The pagoda's layered base, miniature stupas and ornamental details give it a different appearance from the monumental brick chedis inside the moat. This Chang Khlan temple is distinct from Wat Suan Dok, which also has the historical name Buppharam.",
+    "description": "A temple east of the Old City with a bell-shaped chedi reflecting Burmese and Mon artistic traditions. The pagoda's layered base, miniature stupas and ornamental details give it a different appearance from the monumental brick chedis inside the moat.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Buppharam%2C%20Chang%20Khlan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": "https://www.thailandtourismdirectory.go.th/en/attraction/99409",
     "photos": [],
@@ -5614,18 +5614,18 @@
     "hours": "Monday:\n6:00 AM – 8:30 PM\nTuesday:\n6:00 AM – 8:30 PM\nWednesday:\n6:00 AM – 8:30 PM\nThursday:\n6:00 AM – 8:30 PM\nFriday:\n6:00 AM – 8:30 PM\nSaturday:\n6:00 AM – 8:30 PM\nSunday:\n6:00 AM – 8:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "古城以东的布帕兰寺，钟形佛塔带有鲜明的缅甸与孟族艺术风格，层叠基座、小佛塔与繁复装饰迥异于古城内的砖砌大塔。本寺位于长康片区，区别于历史上同样称作布帕兰的松德寺。"
+    "descriptionZh": "古城以东的布帕兰寺，钟形佛塔带有鲜明的缅甸与孟族艺术风格，层叠基座、小佛塔与繁复装饰迥异于古城内的砖砌大塔。"
   },
   {
     "id": "wat-umong-maha-therachan",
     "slug": "wat-umong-maha-therachan",
     "name": "Wat Umong Mahathera Chan",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "129 Ratchapakhinai Road, Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7894381,
     "lng": 98.9898994,
-    "description": "This Old City temple is associated with the monk Mahathera Chan and the early history of Chiang Mai. The Fine Arts Department describes its place within the city walls and its connection to Lanna rulers. It is distinct from Wat Umong Suan Phutthatham, the better known forest temple at the foot of Doi Suthep.",
+    "description": "This Old City temple is associated with the monk Mahathera Chan and the early history of Chiang Mai. The Fine Arts Department describes its place within the city walls and its connection to Lanna rulers.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Umong%20Mahathera%20Chan%2C%20129%20Ratchapakhinai%20Road%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://finearts.go.th/chiangmailibrary/view/63220-%E0%B8%AD%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1%E0%B8%A3%E0%B8%B9%E0%B9%89---%E0%B8%A7%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%98%E0%B8%A3%E0%B8%A3%E0%B8%A1%E0%B8%AD%E0%B8%B1%E0%B8%99%E0%B8%A5%E0%B9%89%E0%B8%B3%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%A7%E0%B8%A5%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%99%E0%B8%B2%E0%B9%84%E0%B8%97%E0%B8%A2-%E0%B9%80%E0%B8%A3%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%87-%E0%B8%95%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%99%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%B8%E0%B9%82%E0%B8%A1%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%96%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C-%E0%B8%81%E0%B8%B1%E0%B8%9A%E0%B9%80%E0%B8%97%E0%B8%A8%E0%B8%99%E0%B8%B2%E0%B9%82%E0%B8%AD%E0%B8%A7%E0%B8%B2%E0%B8%97%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B9%80%E0%B8%96%E0%B8%A3%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B9%8C",
     "photos": [],
@@ -5646,7 +5646,7 @@
     "hours": "Monday:\n5:30 AM – 8:00 PM\nTuesday:\n5:30 AM – 8:00 PM\nWednesday:\n5:30 AM – 8:00 PM\nThursday:\n5:30 AM – 8:00 PM\nFriday:\n5:30 AM – 8:00 PM\nSaturday:\n5:30 AM – 8:00 PM\nSunday:\n5:30 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城墙内的古寺，与高僧 Mahathera Chan 及清迈早期兰纳王室历史渊源甚深。请注意它与素贴山脚下以隧道闻名的森林古寺悟孟寺（Wat Umong Suan Phutthatham）并非同一座寺庙。"
+    "descriptionZh": "位于古城墙内的古寺，与高僧 Mahathera Chan 及清迈早期兰纳王室历史渊源甚深。"
   },
   {
     "id": "wiang-kum-kam",
@@ -5678,7 +5678,7 @@
     "id": "wat-phra-that-doi-kham",
     "slug": "wat-phra-that-doi-kham",
     "name": "Wat Phra That Doi Kham",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Hia",
     "address": "108 Moo 3, Mae Hia, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7594962,
@@ -5710,12 +5710,12 @@
     "id": "wat-umong-suan-phutthatham",
     "slug": "wat-umong-suan-phutthatham",
     "name": "Wat Umong Suan Phutthatham",
-    "category": "Do",
+    "category": "See",
     "area": "Suthep",
     "address": "135 Moo 10, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7833134,
     "lng": 98.9511902,
-    "description": "A forest temple in Suthep, west of the Old City, distinguished by its brick tunnels and meditation tradition. Buddhist images occupy the passageways, while the wider wooded grounds contain teachings associated with the temple's monastic history. This is the Suan Phutthatham temple complex, separate from the similarly named Wat Umong Maha Therachan within the Old City.",
+    "description": "A forest temple in Suthep, west of the Old City, distinguished by its brick tunnels and meditation tradition. Buddhist images occupy the passageways, while the wider wooded grounds contain teachings associated with the temple's monastic history.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Umong%20Suan%20Phutthatham%2C%20135%20Moo%2010%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.thailandtravel.or.jp/wat-umong/",
     "photos": [],
@@ -5740,7 +5740,7 @@
     "hours": "Monday:\n4:00 AM – 8:00 PM\nTuesday:\n4:00 AM – 8:00 PM\nWednesday:\n4:00 AM – 8:00 PM\nThursday:\n4:00 AM – 8:00 PM\nFriday:\n4:00 AM – 8:00 PM\nSaturday:\n4:00 AM – 8:00 PM\nSunday:\n4:00 AM – 8:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城以西素贴山林间的悟孟寺，以幽深砖砌隧道和禅修传统著称。隧道内供奉佛像，葱郁林地中散落着富含佛理的箴言木牌。本条目为山脚森林寺庙群，区别于古城内的同名古寺。"
+    "descriptionZh": "位于古城以西素贴山林间的悟孟寺，以幽深砖砌隧道和禅修传统著称。隧道内供奉佛像，葱郁林地中散落着富含佛理的箴言木牌。"
   },
   {
     "id": "wat-phra-that-doi-suthep-vipassana-meditation-center",
@@ -5765,8 +5765,8 @@
         "url": "https://www.google.com/maps?cid=14823238771811204319&output=embed"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJE4eW4vQ52jAR37yaRiC5ts0",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 4:00 PM\nTuesday:\n8:00 AM – 4:00 PM\nWednesday:\n8:00 AM – 4:00 PM\nThursday:\n8:00 AM – 4:00 PM\nFriday:\n8:00 AM – 4:00 PM\nSaturday:\n8:00 AM – 4:00 PM\nSunday:\n8:00 AM – 4:00 PM",
@@ -5783,7 +5783,7 @@
     "address": "Praisani Road, Chang Moi, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7907019,
     "lng": 99.0015333,
-    "description": "The flower-trading section of the market area near Warorot and the Ping River. Cut flowers and arrangements give this stretch its own character within the larger shopping district. The map point identifies the flower-market grounds, separate from the adjacent covered Ton Lam Yai market building.",
+    "description": "The flower-trading section of the market area near Warorot and the Ping River. Cut flowers and arrangements give this stretch its own character within the larger shopping district.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ton%20Lam%20Yai%20Flower%20Market%2C%20Praisani%20Road%2C%20Chang%20Moi%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5804,7 +5804,7 @@
     "hours": "Monday:\n7:30 AM – 5:30 PM\nTuesday:\n7:30 AM – 5:30 PM\nWednesday:\n7:30 AM – 5:30 PM\nThursday:\n7:30 AM – 5:30 PM\nFriday:\n7:30 AM – 5:30 PM\nSaturday:\n7:30 AM – 5:30 PM\nSunday:\n7:30 AM – 5:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "毗邻瓦洛洛市场与萍河的鲜花交易区，鲜切花与花环装点出迥异于周边百货商圈的缤纷景致。地图标点指向花市区域本身，区别于一旁的 Ton Lam Yai 室内市场大楼。"
+    "descriptionZh": "毗邻瓦洛洛市场与萍河的鲜花交易区，鲜切花与花环装点出迥异于周边百货商圈的缤纷景致。"
   },
   {
     "id": "chiang-mai-vegetarian-society",
@@ -5829,8 +5829,8 @@
         "url": "https://www.openstreetmap.org/node/4182515040"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Temporarily unavailable",
     "googlePlaceId": "ChIJDYkvcnkw2jARaQV4SGuAkcI",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_TEMPORARILY",
@@ -5863,8 +5863,8 @@
         "url": "https://www.openstreetmap.org/way/1322052747"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJj21Ja6g62jARFSuw0w8gLNs",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n8:00 AM – 5:00 PM\nTuesday:\n8:00 AM – 5:00 PM\nWednesday:\n8:00 AM – 5:00 PM\nThursday:\n8:00 AM – 5:00 PM\nFriday:\n8:00 AM – 5:00 PM\nSaturday:\n8:00 AM – 5:00 PM\nSunday:\n8:00 AM – 5:00 PM",
@@ -5903,7 +5903,7 @@
     "address": "5 Kampaengdin Road Soi 3, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7764929,
     "lng": 98.9939387,
-    "description": "A small restaurant south of the Old City, highlighted by Lonely Planet for its tasting-menu dining. The business-managed profile asks guests to call ahead because capacity is limited. Its Kampaengdin Soi 3 address is separate from the larger restaurants along the Night Bazaar streets.",
+    "description": "A small restaurant south of the Old City, highlighted by Lonely Planet for its tasting-menu dining. Guests are asked to call ahead because capacity is limited. Its Kampaengdin Soi 3 address is separate from the larger restaurants along the Night Bazaar streets.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=B%20Samcook%20Home16%2C%205%20Kampaengdin%20Road%20Soi%203%2C%20Hai%20Ya%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5939,7 +5939,7 @@
     "address": "29/1 Ratchaphruek Road, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.79982,
     "lng": 98.975219,
-    "description": "A small khao soi restaurant on Ratchaphruek Road, northwest of the Old City. Its curry noodle soup comes with a choice of meat toppings. The current MICHELIN listing confirms the address and phone used to cross-check this location. Check the restaurant directly for its opening schedule.",
+    "description": "A small khao soi restaurant on Ratchaphruek Road, northwest of the Old City, featured in the MICHELIN Guide. Its curry noodle soup comes with a choice of meat toppings.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Khao%20Soi%20Mae%20Sai%2C%2029/1%20Ratchaphruek%20Road%2C%20Chang%20Phueak%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050300%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -5964,7 +5964,7 @@
     "hours": "Monday:\n8:00 AM – 4:00 PM\nTuesday:\n8:00 AM – 4:00 PM\nWednesday:\n8:00 AM – 4:00 PM\nThursday:\n8:00 AM – 4:00 PM\nFriday:\n8:00 AM – 4:00 PM\nSaturday:\n8:00 AM – 4:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城西北桑迪坦 Ratchaphruek 路的泰北咖喱面小馆，浓郁咖喱汤面搭配多种肉类浇头，入选米其林指南推荐。建议前往前直接核实店家当日营业时间。"
+    "descriptionZh": "位于古城西北桑迪坦 Ratchaphruek 路的泰北咖喱面小馆，浓郁咖喱汤面搭配多种肉类浇头，入选米其林指南推荐。"
   },
   {
     "id": "annie-s-restaurant",
@@ -6011,7 +6011,7 @@
     "address": "17 Ratchamanka Road, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7851098,
     "lng": 98.992284,
-    "description": "A Thai restaurant on Ratchamanka Road in the southeastern Old City. Its business-managed profile describes food prepared on site, and Lonely Planet includes it in its Chiang Mai recommendations. The location is a short walk from the eastern moat and the southern part of the Old City.",
+    "description": "A Thai restaurant on Ratchamanka Road in the southeastern Old City. Food is prepared on site, and Lonely Planet includes it in its Chiang Mai recommendations. The location is a short walk from the eastern moat and the southern part of the Old City.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kat%27s%20Kitchen%2C%2017%20Ratchamanka%20Road%2C%20Phra%20Sing%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -6078,7 +6078,7 @@
     "id": "wat-jet-lin",
     "slug": "wat-jet-lin",
     "name": "Wat Jet Lin",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.783759,
@@ -6123,7 +6123,7 @@
     "address": "InterContinental Chiang Mai The Mae Ping, 153 Sridonchai Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7829788,
     "lng": 98.99800619999999,
-    "description": "HONG’s Sky Bar is the rooftop drinks venue at InterContinental Chiang Mai The Mae Ping. Its elevated setting looks across the city, offering a different atmosphere from the smaller bars around the moat. Check the hotel’s current rooftop programme and reservation information before planning a sunset or late-evening visit.",
+    "description": "HONG’s Sky Bar is the rooftop drinks venue at InterContinental Chiang Mai The Mae Ping. Its elevated setting looks across the city, offering a different atmosphere from the smaller bars around the moat.",
     "googleMapsUrl": "https://www.google.com/maps?cid=4640969057998820578",
     "websiteUrl": "https://chiangmai.intercontinental.com/en/dining/hongs/sky-bar-chiang-mai",
     "photos": [],
@@ -6148,7 +6148,7 @@
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈美平洲际酒店（InterContinental Chiang Mai The Mae Ping）的高空酒吧，可俯瞰全城天际线，氛围与护城河畔街边小酒馆大相径庭。规划日落或夜间小酌前请先查看酒店屋顶活动与订位信息。"
+    "descriptionZh": "位于清迈美平洲际酒店（InterContinental Chiang Mai The Mae Ping）的高空酒吧，可俯瞰全城天际线，氛围与护城河畔街边小酒馆大相径庭。"
   },
   {
     "id": "crossroad-rock-bar",
@@ -6245,8 +6245,8 @@
         "url": "https://www.google.com/maps?cid=9030124693474371959&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJa5PaSRk72jARd-kFqJByUX0",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_PERMANENTLY",
@@ -6279,8 +6279,8 @@
         "url": "https://www.google.com/maps?cid=2328161527409764338&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJIccat2Q72jAR8mf99JJKTyA",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_PERMANENTLY",
@@ -6295,7 +6295,7 @@
     "address": "34–36 Phrapokklao Road, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7820134,
     "lng": 98.9889475,
-    "description": "Deaf Shop is a small listening bar and record shop in the Old City. Vinyl selections and DJ sessions shape the experience, with drinks alongside the music. Its programme moves between listening and dancing, so check the current announcements for the kind of evening you want rather than assuming every night follows the same format.",
+    "description": "Deaf Shop is a small listening bar and record shop in the Old City. Vinyl selections and DJ sessions shape the experience, with drinks alongside the music. Its programme moves between listening and dancing, so check the current announcements for the kind of evening you want.",
     "googleMapsUrl": "https://www.google.com/maps?cid=8861329585652004612",
     "websiteUrl": "https://www.instagram.com/deaf.shop/",
     "photos": [],
@@ -6331,7 +6331,7 @@
     "address": "45 Phrapokklao Road, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7829273,
     "lng": 98.988821,
-    "description": "Hardcocktail Bar is a small drinks venue on Phrapokklao Road in the southern part of the Old City. It is one of the bars named in the source guide’s after-dark recommendations. The location makes it an easy stop to combine with an evening around Chiang Mai Gate and the surrounding lanes.",
+    "description": "Hardcocktail Bar is a small drinks venue on Phrapokklao Road in the southern part of the Old City. The location makes it an easy stop to combine with an evening around Chiang Mai Gate and the surrounding lanes.",
     "googleMapsUrl": "https://www.google.com/maps?cid=6209436728928622936",
     "websiteUrl": "https://www.facebook.com/Hardcocktail-Bar-508985975838056/",
     "photos": [],
@@ -6352,7 +6352,7 @@
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城南部 Phrapokklao 路的小型鸡尾酒吧，见于指南夜间推荐，逛完清迈门与周边小巷后顺路小酌十分惬意。"
+    "descriptionZh": "位于古城南部 Phrapokklao 路的小型鸡尾酒吧，逛完清迈门与周边小巷后顺路小酌十分惬意。"
   },
   {
     "id": "changchill",
@@ -6381,8 +6381,8 @@
         "url": "https://www.openstreetmap.org/node/9612742617"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJDYO6bfhT2jAR1UIHu8TuKug",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 5:00 PM\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 5:00 PM\nThursday:\n9:00 AM – 5:00 PM\nFriday:\n9:00 AM – 5:00 PM\nSaturday:\n9:00 AM – 5:00 PM\nSunday:\n9:00 AM – 5:00 PM",
@@ -6417,8 +6417,8 @@
         "url": "https://www.openstreetmap.org/node/11484486178"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJIa5BL_772jAR7S3_6X1vDSs",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "OPERATIONAL",
@@ -6565,7 +6565,7 @@
     "address": "168 Pa Daet, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7556173,
     "lng": 98.9948048,
-    "description": "Paak Dang is a riverside restaurant serving Thai food in Pa Daet, south of central Chiang Mai. Its current location is separate from the former riverside address that still appears in some older listings. Use the restaurant’s own map link when planning your journey, particularly if arriving by taxi or ride-hailing service.",
+    "description": "Paak Dang is a riverside restaurant serving Thai food in Pa Daet, south of central Chiang Mai.",
     "googleMapsUrl": "https://www.google.com/maps?cid=17109909199126253392",
     "websiteUrl": "https://www.paakdang.com/contact/",
     "photos": [],
@@ -6590,7 +6590,7 @@
     "hours": "Monday:\n5:00 PM – 12:00 AM\nTuesday:\n5:00 PM – 12:00 AM\nWednesday:\n5:00 PM – 12:00 AM\nThursday:\n5:00 PM – 12:00 AM\nFriday:\n5:00 PM – 12:00 AM\nSaturday:\n5:00 PM – 12:00 AM\nSunday:\n5:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈市中心以南 Pa Daet 片区的萍河畔泰菜餐厅。店家现址已不同于旧攻略中残留的老地址，打车或网约车前往时请务必使用餐厅最新地图定位。"
+    "descriptionZh": "位于清迈市中心以南 Pa Daet 片区的萍河畔泰菜餐厅。"
   },
   {
     "id": "studio-naenna",
@@ -6601,7 +6601,7 @@
     "address": "22 Soi 1 Nimmanhaemin Road, Suthep, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7996235,
     "lng": 98.9679592,
-    "description": "Studio Naenna works with textiles, clothing and accessories made through traditional craft techniques. Adorn is the brand's town shop on Nimmanhaemin Soi 1, carrying its products in a convenient Nimman setting. It is separate from the main gallery and Patricia Cheesman collection in Chang Khian.",
+    "description": "Studio Naenna works with textiles, clothing and accessories made through traditional craft techniques. Adorn is the brand's town shop on Nimmanhaemin Soi 1, carrying its products in a convenient Nimman setting.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Adorn%20with%20Studio%20Naenna%2C%2022%20Soi%201%20Nimmanhaemin%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://studio-naenna.com/contact/",
     "photos": [],
@@ -6626,7 +6626,7 @@
     "hours": "Monday:\n10:00 AM – 6:00 PM\nTuesday:\n10:00 AM – 6:00 PM\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\n10:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "Studio Naenna 专注以传统织造工艺打造织物、服饰与配饰。Adorn 为品牌设在宁曼路 1 巷的市区门市，选购便利，区别于位于 Chang Khian 的主画廊与 Patricia Cheesman 珍藏馆。"
+    "descriptionZh": "Studio Naenna 专注以传统织造工艺打造织物、服饰与配饰。Adorn 为品牌设在宁曼路 1 巷的市区门市，选购便利。"
   },
   {
     "id": "sop-moei-arts",
@@ -6637,7 +6637,7 @@
     "address": "150/10 Charoen Rat Road, Wat Ket, Mueang Chiang Mai, Chiang Mai 50000, Thailand",
     "lat": 18.7929919,
     "lng": 99.0019409,
-    "description": "The Chiang Mai showroom of a craft organisation working with Karen weaving communities. Its range includes handwoven textiles, baskets and objects for the home, connecting contemporary designs with the makers' skills. This is the Charoen Rat Road shop on the east side of the Ping River; Sop Moei Arts also has a Bangkok shop.",
+    "description": "The Chiang Mai showroom of a craft organisation working with Karen weaving communities. Its range includes handwoven textiles, baskets and objects for the home, connecting contemporary designs with the makers' skills.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sop%20Moei%20Arts%2C%20150/10%20Charoen%20Rat%20Road%2C%20Wat%20Ket%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050000%2C%20Thailand",
     "websiteUrl": "https://sopmoeiarts.com/en-us/pages/contact",
     "photos": [],
@@ -6659,14 +6659,14 @@
         "url": "https://sopmoeiarts.com/"
       }
     ],
-    "lastChecked": "2026-11-04",
+    "lastChecked": "2026-12-14",
     "status": "Published",
     "googlePlaceId": "ChIJl7lpCLA62jARbjERfdKNE9k",
     "googleFetchedAt": "2026-11-07",
-    "hours": "Monday:\n10:00 AM – 5:00 PM\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\nClosed\nSunday:\nClosed",
-    "hoursSource": "Google Maps",
+    "hours": "Monday:\n10:00 AM – 5:00 PM\nTuesday:\n10:00 AM – 5:00 PM\nWednesday:\n10:00 AM – 5:00 PM\nThursday:\n10:00 AM – 5:00 PM\nFriday:\n10:00 AM – 5:00 PM\nSaturday:\n10:00 AM – 5:00 PM\nSunday:\n10:00 AM – 5:00 PM",
+    "hoursSource": "Official website",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "与克伦族织布社群合作的工艺机构清迈展厅，将当代设计与传统编织结合，呈现手工织物、藤编篮与家居器物。本条目为萍河东岸 Charoen Rat 路门店，品牌在曼谷另设分店。"
+    "descriptionZh": "与克伦族织布社群合作的工艺机构清迈展厅，将当代设计与传统编织结合，呈现手工织物、藤编篮与家居器物。"
   },
   {
     "id": "the-normal-shop",
@@ -6699,7 +6699,7 @@
     "address": "Inside Free Bird Cafe, 14 Sirimangkalajarn Road Soi 9, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7941267,
     "lng": 98.9722247,
-    "description": "My Best Life CNX is a zero-waste shop inside Free Bird Cafe. It offers an alternative shopping stop for visitors looking for reusable and lower-waste everyday products. The shop and cafe share an address but serve different purposes, so this entry represents the shop rather than a second cafe listing.",
+    "description": "My Best Life CNX is a zero-waste shop inside Free Bird Cafe. It offers an alternative shopping stop for visitors looking for reusable and lower-waste everyday products.",
     "googleMapsUrl": "https://www.google.com/maps?cid=13885764941654238476",
     "websiteUrl": null,
     "photos": [],
@@ -6724,7 +6724,7 @@
     "hours": "Monday:\nClosed\nTuesday:\n9:00 AM – 5:00 PM\nWednesday:\n9:00 AM – 10:00 PM\nThursday:\n9:00 AM – 10:00 PM\nFriday:\n9:00 AM – 10:00 PM\nSaturday:\n9:00 AM – 10:00 PM\nSunday:\n9:00 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "设于 Free Bird Cafe 内的零废弃环保商店，售卖可重复使用的低塑日用品。虽然与咖啡馆共用地址，但各自独立服务，本条目专指环保商店。"
+    "descriptionZh": "设于 Free Bird Cafe 内的零废弃环保商店，售卖可重复使用的低塑日用品。"
   },
   {
     "id": "doi-tung",
@@ -6774,7 +6774,7 @@
     "id": "wat-phan-whaen",
     "slug": "wat-phan-whaen",
     "name": "Wat Phan Whaen",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Phra Sing, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.782955,
@@ -6810,7 +6810,7 @@
     "id": "wat-inthakhin-saduemuang",
     "slug": "wat-inthakhin-saduemuang",
     "name": "Wat Inthakhin Saduemuang",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Si Phum, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.789757,
@@ -6913,7 +6913,7 @@
     "address": "12/8 Wua Lai Road Soi 3, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7761202,
     "lng": 98.9860089,
-    "description": "A creative space in Wua Lai, Weave brings local craft, design and cultural projects into a former ice factory. Its programme has included workshops, exhibitions, markets and performances in collaboration with artisans. Check the venue’s own announcements for upcoming activities before travelling; the space hosts changing events rather than a single permanent visitor experience.",
+    "description": "A creative space in Wua Lai, Weave brings local craft, design and cultural projects into a former ice factory. Its programme has included workshops, exhibitions, markets and performances in collaboration with artisans. Check the venue’s own announcements for upcoming activities before travelling, as the space hosts changing events.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Weave%20Artisan%20Society%2C%2012/8%20Wua%20Lai%20Road%20Soi%203%2C%20Hai%20Ya%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050100%2C%20Thailand",
     "websiteUrl": "https://www.facebook.com/weavesociety/",
     "photos": [],
@@ -6938,7 +6938,7 @@
     "hours": "Monday:\n9:00 AM – 5:30 PM\nTuesday:\n9:00 AM – 5:30 PM\nWednesday:\n9:00 AM – 5:30 PM\nThursday:\n9:00 AM – 5:30 PM\nFriday:\n9:00 AM – 5:30 PM\nSaturday:\n9:00 AM – 5:30 PM\nSunday:\n9:00 AM – 5:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于瓦莱片区、由旧制冰厂改建而成的创意空间，携手本地手艺人策划工作坊、展览、市集与演出。空间以流动活动为主而非固定常设景点，前往前请先查看最新活动公告。"
+    "descriptionZh": "位于瓦莱片区、由旧制冰厂改建而成的创意空间，携手本地手艺人策划工作坊、展览、市集与演出。空间以流动活动为主，前往前请先查看最新活动公告。"
   },
   {
     "id": "wild-rose-yoga",
@@ -7011,7 +7011,7 @@
     "address": "54/9 Singharat Road, Si Phum, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7935451,
     "lng": 98.9820664,
-    "description": "The Chiang Mai Ayurvedic Center lists Ayurvedic body treatments including abhyanga and shirodhara, alongside longer packages. Its published location is on Singharat Road in the Old City, care of Pongphat Clinic. Contact the centre to discuss which sessions it currently offers and how to arrange an appointment.",
+    "description": "Located on Singharat Road in the Old City inside Pongphat Clinic, The Chiang Mai Ayurvedic Center offers Ayurvedic body treatments including abhyanga and shirodhara, alongside longer packages. Advance appointment is required; contact the centre beforehand to confirm available sessions and book.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Chiang%20Mai%20Ayurvedic%20Center%2C%2054/9%20Singharat%20Road%2C%20Si%20Phum%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://www.detox-chiangmai.com/",
     "photos": [],
@@ -7036,7 +7036,7 @@
     "hours": "Monday:\n10:00 AM – 6:00 PM\nTuesday:\n10:00 AM – 6:00 PM\nWednesday:\n10:00 AM – 6:00 PM\nThursday:\n10:00 AM – 6:00 PM\nFriday:\n10:00 AM – 6:00 PM\nSaturday:\n10:00 AM – 6:00 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城 Singharat 路（Pongphat Clinic 内）的阿育吠陀疗愈中心，提供草药油按（Abhyanga）、滴油疗法（Shirodhara）及多日调理套餐。前往前请先联系中心咨询当日可约疗程并预约。"
+    "descriptionZh": "位于古城 Singharat 路（Pongphat Clinic 内）的阿育吠陀疗愈中心，提供草药油按（Abhyanga）、滴油疗法（Shirodhara）及多日调理套餐。疗程须提前预约，前往前请联系中心确认可约项目并预订时段。"
   },
   {
     "id": "chiang-mai-holistic",
@@ -7047,7 +7047,7 @@
     "address": "17/8 Canal Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7991893,
     "lng": 98.9610772,
-    "description": "A wellness center near the western side of Nimman with a program of yoga, movement, sound sessions and workshops. Its own schedule distinguishes group activities from private appointments and longer training programs. Use the center's current calendar to choose a session that fits your interests and confirm any booking requirements before visiting.",
+    "description": "A wellness center near the western side of Nimman with a scheduled program of yoga, movement, sound sessions and workshops, spanning group classes, private appointments and longer trainings. Sessions follow a fixed timetable and require advance booking via the center's calendar.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chiang%20Mai%20Holistic%2C%2017/8%20Canal%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.chiangmaiholistic.com/",
     "photos": [],
@@ -7076,7 +7076,7 @@
     "hours": "Monday:\n9:00 AM – 7:30 PM\nTuesday:\n10:00 AM – 8:00 PM\nWednesday:\n9:00 AM – 7:30 PM\nThursday:\n10:00 AM – 8:00 PM\nFriday:\n9:00 AM – 3:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n12:00 – 8:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼西侧的身心疗愈空间，开设瑜伽、肢体律动、音疗与专题工作坊，课表区分团体课、私教与进阶培训。建议查阅最新日程挑选心仪课程并确认预约要求。"
+    "descriptionZh": "位于宁曼西侧的身心疗愈空间，按固定课表开设瑜伽、肢体律动、音疗与专题工作坊，涵盖团体课、私教与进阶培训。参与课程或私教须提前查阅日程并预约。"
   },
   {
     "id": "chiang-mai-cabaret",
@@ -7131,7 +7131,7 @@
     "address": "1 Nimmanhaemin Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.8001262,
     "lng": 98.9680725,
-    "description": "A shopping and dining complex at the northern end of Nimmanhaemin Road. Its mix of shops, restaurants, cafes and shared public spaces makes it a useful base for exploring the Nimman neighbourhood. This guide treats the complex as one place, while separately listed venues inside it retain their own entries.",
+    "description": "A shopping and dining complex at the northern end of Nimmanhaemin Road. Its mix of shops, restaurants, cafes and shared public spaces makes it a useful base for exploring the Nimman neighbourhood.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=One%20Nimman%2C%201%20Nimmanhaemin%20Road%2C%20Suthep%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://www.onenimman.com/en/shop/",
     "photos": [],
@@ -7160,7 +7160,7 @@
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 10:00 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼路北端的商业餐饮综合体，汇集文创商店、餐厅、咖啡馆与开放广场，是漫步宁曼片区的理想据点。本指南将园区整体列为一条，园内单独收录的特色商户仍保留各自条目。"
+    "descriptionZh": "位于宁曼路北端的商业餐饮综合体，汇集文创商店、餐厅、咖啡馆与开放广场，是漫步宁曼片区的理想据点。"
   },
   {
     "id": "parallel-universe-of-the-lunar-2-on-the-hidden-moon",
@@ -7277,7 +7277,7 @@
     "address": "7/2 Nimmanhaemin Road Soi 9, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7976753,
     "lng": 98.9679288,
-    "description": "This Baristro cafe occupies the Barisotel property on Nimmanhaemin Soi 9. Coffee, other drinks and cafe food are the focus of the visit, with a different setting from the brand’s other Chiang Mai branches. Follow the Barisotel branch name and address when navigating, since a generic Baristro search can lead elsewhere.",
+    "description": "This Baristro cafe occupies the Barisotel property on Nimmanhaemin Soi 9. Coffee, other drinks and cafe food are the focus of the visit, with a different setting from the brand’s other Chiang Mai branches.",
     "googleMapsUrl": "https://www.google.com/maps?cid=2223274935570284463",
     "websiteUrl": "https://www.facebook.com/thebaristro/",
     "photos": [],
@@ -7302,7 +7302,7 @@
     "hours": "Monday:\n8:00 AM – 6:00 PM\nTuesday:\n8:00 AM – 6:00 PM\nWednesday:\n8:00 AM – 6:00 PM\nThursday:\n8:00 AM – 6:00 PM\nFriday:\n8:00 AM – 6:00 PM\nSaturday:\n8:00 AM – 6:00 PM\nSunday:\n8:00 AM – 6:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "清迈人气咖啡品牌 Baristro 设在宁曼路 9 巷 Barisotel 内的门店，主打咖啡、特调饮品与轻食，空间风格自成一派。品牌在清迈分店众多，导航时请认准 Barisotel 分店全称与地址。"
+    "descriptionZh": "清迈人气咖啡品牌 Baristro 设在宁曼路 9 巷 Barisotel 内的门店，主打咖啡、特调饮品与轻食，空间风格自成一派。"
   },
   {
     "id": "ss1254372-cafe",
@@ -7365,7 +7365,7 @@
     "address": "Chang Khlan Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7825633,
     "lng": 99.0015136,
-    "description": "A named market within the wider Night Bazaar area, with food stalls and shopping spaces. The Tourism Authority of Thailand places it near the main bazaar. This record identifies its own market grounds, separate from the surrounding Chang Khlan Road shopping district.",
+    "description": "A named market within the wider Night Bazaar area, with food stalls and shopping spaces. The Tourism Authority of Thailand places it near the main bazaar.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Anusarn%20Night%20Bazaar%2C%20Chang%20Khlan%20Road%2C%20Chang%20Khlan%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": null,
     "photos": [],
@@ -7394,7 +7394,7 @@
     "hours": "Monday:\n5:00 – 11:00 PM\nTuesday:\n5:00 – 11:00 PM\nWednesday:\n5:00 – 11:00 PM\nThursday:\n5:00 – 11:00 PM\nFriday:\n5:00 – 11:00 PM\nSaturday:\n5:00 – 11:00 PM\nSunday:\n5:00 – 11:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "长康夜市商圈内独立命名的阿努善夜市（Anusarn），集结美食摊位与购物空间，毗邻主夜市。本条目明确标识其自身园区，区别于外围长康路夜市主街。"
+    "descriptionZh": "长康夜市商圈内独立命名的阿努善夜市（Anusarn），集结美食摊位与购物空间，毗邻主夜市。"
   },
   {
     "id": "rustic-market-at-jing-jai",
@@ -7540,7 +7540,7 @@
     "id": "wat-chai-mongkhon",
     "slug": "wat-chai-mongkhon",
     "name": "Wat Chai Mongkhon",
-    "category": "Do",
+    "category": "See",
     "area": "Ping Riverside",
     "address": "133 Charoen Prathet Road, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.780802,
@@ -7638,7 +7638,7 @@
     "id": "tha-phae-gate",
     "slug": "tha-phae-gate",
     "name": "Tha Phae Gate",
-    "category": "Do",
+    "category": "See",
     "area": "Old City",
     "address": "Thapae Road, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7876922,
@@ -7678,12 +7678,12 @@
     "id": "nawarat-bridge",
     "slug": "nawarat-bridge",
     "name": "Nawarat Bridge",
-    "category": "Do",
+    "category": "See",
     "area": "Ping Riverside",
     "address": "Ping River, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.7876352,
     "lng": 99.0043951,
-    "description": "Nawarat Bridge crosses the Ping River in Mueang Chiang Mai. The Royal Irrigation Department identifies the bridge as the landmark for its P.1 river monitoring station, linking the crossing to the city’s relationship with the river. The guide’s marker identifies the bridge itself, rather than a riverside venue or event entrance.",
+    "description": "Nawarat Bridge crosses the Ping River in Mueang Chiang Mai. The Royal Irrigation Department identifies the bridge as the landmark for its P.1 river monitoring station, linking the crossing to the city’s relationship with the river.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nawarat%20Bridge%2C%20Ping%20River%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://water.rid.go.th/hyd/download/DA2022.pdf",
     "photos": [],
@@ -7706,7 +7706,7 @@
     "googlePlaceId": "ChIJj6WjDuEl2jARIW3ZBkOCVfs",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "横跨清迈市区萍河的纳瓦拉大桥，泰国皇家灌溉厅将此桥设为 P.1 河流水文监测站标志点，见证着城市与母亲河的日常连结。本条目标注大桥本身，而非周边河畔商户。"
+    "descriptionZh": "横跨清迈市区萍河的纳瓦拉大桥，泰国皇家灌溉厅将此桥设为 P.1 河流水文监测站标志点，见证着城市与母亲河的日常连结。"
   },
   {
     "id": "the-service-1921",
@@ -7796,12 +7796,12 @@
     "id": "elephant-parade-land",
     "slug": "elephant-parade-land",
     "name": "Elephant Parade Land",
-    "category": "Do",
+    "category": "See",
     "area": "San Phi Suea",
     "address": "180/9 Moo 7, San Phi Suea, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.8336452,
     "lng": 98.9969818,
-    "description": "Elephant Parade's museum and production studio combines elephant-themed art with a view of how its sculptures are made. Visitors can explore museum displays, see painted statues in the garden and join a workshop to decorate a small elephant figure. This San Phi Suea venue is the Land attraction, separate from the brand's retail shops around Chiang Mai.",
+    "description": "Elephant Parade's museum and production studio combines elephant-themed art with a view of how its sculptures are made. Visitors can explore museum displays, see painted statues in the garden and join a workshop to decorate a small elephant figure.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Elephant%20Parade%20Land%2C%20180/9%20Moo%207%2C%20San%20Phi%20Suea%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050300%2C%20Thailand",
     "websiteUrl": "https://www.elephantparade.com/en/elephant-parade-land",
     "photos": [],
@@ -7819,14 +7819,14 @@
         "url": "https://www.elephantparade.com/en/contact-us"
       }
     ],
-    "lastChecked": "2026-11-04",
+    "lastChecked": "2026-12-14",
     "status": "Published",
     "googlePlaceId": "ChIJK2WDHCQ72jARccaySK3WK7A",
     "googleFetchedAt": "2026-11-07",
-    "hours": "Monday:\n8:30 AM – 5:30 PM\nTuesday:\n8:30 AM – 5:30 PM\nWednesday:\n8:30 AM – 5:30 PM\nThursday:\n8:30 AM – 5:30 PM\nFriday:\n8:30 AM – 5:30 PM\nSaturday:\n8:30 AM – 5:30 PM\nSunday:\n8:30 AM – 5:30 PM",
-    "hoursSource": "Google Maps",
+    "hours": "Monday:\n8:30 AM – 5:30 PM\nTuesday:\n8:30 AM – 5:30 PM\nWednesday:\n8:30 AM – 5:30 PM\nThursday:\n8:30 AM – 5:30 PM\nFriday:\n8:30 AM – 5:30 PM\nSaturday:\nClosed\nSunday:\nClosed",
+    "hoursSource": "Official website",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于 San Phi Suea 的大象巡游艺术博物馆兼创作工坊，展示手绘彩象雕塑的制作过程，游客可参观展馆、漫步彩象雕塑花园并体验亲手彩绘迷你象。本条目为园区本体，区别于市区的零售门市。"
+    "descriptionZh": "位于 San Phi Suea 的大象巡游艺术博物馆兼创作工坊，展示手绘彩象雕塑的制作过程，游客可参观展馆、漫步彩象雕塑花园并体验亲手彩绘迷你象。"
   },
   {
     "id": "x-centre",
@@ -7851,8 +7851,8 @@
         "url": "https://www.google.com/maps?cid=520895782037191440&output=embed"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJZ2fm1YE-2jAREHtTNfSXOgc",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
@@ -7869,7 +7869,7 @@
     "address": "143 Moo 3, Don Kaeo, Saraphi, Chiang Mai 50140, Thailand",
     "lat": 18.7023816,
     "lng": 99.0036255,
-    "description": "A cooking school based at an organic farm in Saraphi, with classes held in an open-air kitchen surrounded by gardens. The school's program combines a market visit with preparing Thai dishes, curry paste and mango sticky rice. This record marks the farm where classes take place, rather than the separate meeting point in the city.",
+    "description": "A cooking school based at an organic farm in Saraphi, with classes held in an open-air kitchen surrounded by gardens. The school's program combines a market visit with preparing Thai dishes, curry paste and mango sticky rice. Classes run in fixed sessions and require advance booking.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Zabb%20E%20Lee%20Thai%20Cooking%20School%2C%20143%20Moo%203%2C%20Don%20Kaeo%2C%20Saraphi%2C%20Chiang%20Mai%2050140%2C%20Thailand",
     "websiteUrl": "https://zabb-elee-cooking.com/",
     "photos": [],
@@ -7896,7 +7896,7 @@
     "googlePlaceId": "ChIJacVClkEx2jARu8lSkm1lWr0",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "坐落于沙拉披（Saraphi）有机农场内的泰菜厨艺学校，在花园环绕的开放式厨房上课，行程结合逛本地市场与亲手制作泰菜、咖喱酱和芒果糯米饭。本条目标记实际授课农场，非市区集合点。"
+    "descriptionZh": "坐落于沙拉披（Saraphi）有机农场内的泰菜厨艺学校，在花园环绕的开放式厨房上课，行程结合逛本地市场与亲手制作泰菜、咖喱酱和芒果糯米饭。课程按固定场次开课，须提前预约。"
   },
   {
     "id": "baan-thai-cookery-school",
@@ -7907,7 +7907,7 @@
     "address": "9 Phra Pok Klao Road Soi 9, Phra Sing, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.787361,
     "lng": 98.989508,
-    "description": "Baan Thai runs Thai cooking classes in central Chiang Mai, with separate morning and evening courses. The school welcomes beginners as well as more experienced cooks and provides instruction in preparing Thai food. Its current address is Phra Pok Klao Road Soi 9; confirm your class and meeting arrangements with the school before travelling.",
+    "description": "Baan Thai runs Thai cooking classes in central Chiang Mai in fixed morning and evening sessions. The school welcomes beginners as well as more experienced cooks and provides hands-on instruction in preparing Thai food. Advance booking is required; confirm your session and meeting arrangements with the school before travelling.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Baan%20Thai%20Cookery%20School%2C%209%20Phra%20Pok%20Klao%20Road%20Soi%209%2C%20Phra%20Sing%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2050200%2C%20Thailand",
     "websiteUrl": "https://baanthaicookery.com/",
     "photos": [],
@@ -7928,7 +7928,7 @@
     "hours": "Monday:\n9:00 AM – 8:30 PM\nTuesday:\n9:00 AM – 8:30 PM\nWednesday:\n9:00 AM – 8:30 PM\nThursday:\n9:00 AM – 8:30 PM\nFriday:\n9:00 AM – 8:30 PM\nSaturday:\n9:00 AM – 8:30 PM\nSunday:\nClosed",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈市中心的泰菜烹饪学校，分设早班与晚班课程，无论厨房新手还是烹饪爱好者皆适合参加。现址在 Phra Pok Klao 路 9 巷，出行前请与学校确认所选班次及集合方式。"
+    "descriptionZh": "位于清迈市中心的泰菜烹饪学校，按固定早班与晚班场次开课，无论厨房新手还是烹饪爱好者皆适合参加。课程须提前预约，出行前请与学校确认所选班次及集合方式。"
   },
   {
     "id": "four-seasons-children-s-cooking-class",
@@ -7953,8 +7953,8 @@
         "url": "https://www.google.com/maps/search/?api=1&query=18.916193%2C98.931627"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJ______8-2jARGr6Q_tw3OgQ",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 9:00 PM\nTuesday:\n9:00 AM – 9:00 PM\nWednesday:\n9:00 AM – 9:00 PM\nThursday:\n9:00 AM – 9:00 PM\nFriday:\n9:00 AM – 9:00 PM\nSaturday:\n9:00 AM – 9:00 PM\nSunday:\n9:00 AM – 9:00 PM",
@@ -7993,8 +7993,8 @@
         "url": "https://www.openstreetmap.org/way/177772328"
       }
     ],
-    "lastChecked": "2026-11-04",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Archived",
     "googlePlaceId": "ChIJ8ctJP4M22jARPV0etTHeozI",
     "googleFetchedAt": "2026-11-07",
     "hours": "Monday:\n9:00 AM – 6:00 PM\nTuesday:\n9:00 AM – 6:00 PM\nWednesday:\n9:00 AM – 6:00 PM\nThursday:\n9:00 AM – 6:00 PM\nFriday:\n9:00 AM – 6:00 PM\nSaturday:\n9:00 AM – 6:00 PM\nSunday:\n9:00 AM – 6:00 PM",
@@ -8055,7 +8055,7 @@
     "address": "124/7 Moo 13, Pa Daet, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.759773,
     "lng": 98.9876476,
-    "description": "AFTER School Chiang Mai is a cafe in Pa Daet, south of the centre. It offers a drinks and cafe-food stop outside the busier Old City and Nimman areas. This entry follows the specific Chiang Mai business at 124/7 Moo 13, rather than an after-school programme or another similarly named cafe.",
+    "description": "AFTER School Chiang Mai is a cafe in Pa Daet, south of the centre. It offers a drinks and cafe-food stop outside the busier Old City and Nimman areas.",
     "googleMapsUrl": "https://www.google.com/maps?cid=2084253383686124086",
     "websiteUrl": "https://www.facebook.com/AFTER-School-Chiangmai-105821115379229",
     "photos": [],
@@ -8080,13 +8080,13 @@
     "hours": "Monday:\n11:00 AM – 7:00 PM\nTuesday:\n11:00 AM – 7:00 PM\nWednesday:\n11:00 AM – 7:00 PM\nThursday:\n11:00 AM – 7:00 PM\nFriday:\n11:00 AM – 7:00 PM\nSaturday:\n10:00 AM – 7:00 PM\nSunday:\n10:00 AM – 7:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于清迈市中心以南 Pa Daet 的咖啡馆，为远离喧嚣古城与宁曼片区的旅人提供安静的咖啡与轻食去处。本条目精准指向 124/7 Moo 13 门店，区别于其他同名咖啡馆或课后机构。"
+    "descriptionZh": "位于清迈市中心以南 Pa Daet 的咖啡馆，为远离喧嚣古城与宁曼片区的旅人提供安静的咖啡与轻食去处。"
   },
   {
     "id": "princess-sirindhorn-astropark",
     "slug": "princess-sirindhorn-astropark",
     "name": "Princess Sirindhorn AstroPark",
-    "category": "Do",
+    "category": "See",
     "area": "Mae Rim",
     "address": "260 Moo 4, Don Kaew, Mae Rim, Chiang Mai 50180, Thailand",
     "lat": 18.8529249,
@@ -8122,12 +8122,12 @@
     "id": "wat-fa-ham",
     "slug": "wat-fa-ham",
     "name": "Wat Fa Ham",
-    "category": "Do",
+    "category": "See",
     "area": "Fa Ham",
     "address": "Charoen Rat Road, Mueang Chiang Mai, Chiang Mai, Thailand",
     "lat": 18.8044375,
     "lng": 99.0053125,
-    "description": "Wat Fa Ham is a Buddhist temple on Charoen Rat Road in the Fa Ham area, north of Chiang Mai’s central riverside district. It offers another temple stop beyond the Old City’s walls. Approach it as a place of worship and follow any instructions posted on the grounds.",
+    "description": "Wat Fa Ham is a Buddhist temple on Charoen Rat Road in the Fa Ham area, north of Chiang Mai’s central riverside district. It offers another temple stop beyond the Old City’s walls.",
     "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Wat%20Fa%20Ham%2C%20Charoen%20Rat%20Road%2C%20Mueang%20Chiang%20Mai%2C%20Chiang%20Mai%2C%20Thailand",
     "websiteUrl": "https://ictmis.probation.go.th/dopedoc/index5-type-v1-1.php?pid=50&pname=%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B9%83%E0%B8%AB%E0%B8%A1%E0%B9%88",
     "photos": [],
@@ -8152,7 +8152,7 @@
     "hours": "Monday:\nOpen 24 hours\nTuesday:\nOpen 24 hours\nWednesday:\nOpen 24 hours\nThursday:\nOpen 24 hours\nFriday:\nOpen 24 hours\nSaturday:\nOpen 24 hours\nSunday:\nOpen 24 hours",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于市中心河畔以北 Fa Ham 片区 Charoen Rat 路的佛教寺庙，是走出古城墙外的另一处清净庙宇。参观时请尊重宗教场所礼仪，遵循寺内张贴的指引。"
+    "descriptionZh": "位于市中心河畔以北 Fa Ham 片区 Charoen Rat 路的佛教寺庙，是走出古城墙外的另一处清净庙宇。"
   },
   {
     "id": "alt-chiang-mai",
@@ -8309,8 +8309,8 @@
         "url": "https://www.google.com/maps?cid=7323216199445536449&output=embed"
       }
     ],
-    "lastChecked": "2026-11-05",
-    "status": "Published",
+    "lastChecked": "2026-12-14",
+    "status": "Temporarily unavailable",
     "googlePlaceId": "ChIJt75ruYk62jARwV5WVVVKoWU",
     "googleFetchedAt": "2026-11-07",
     "googleBusinessStatus": "CLOSED_TEMPORARILY",
@@ -8364,7 +8364,7 @@
     "id": "gallery-seescape",
     "slug": "gallery-seescape",
     "name": "Gallery Seescape",
-    "category": "Do",
+    "category": "See",
     "area": "Nimman",
     "address": "22/1 Nimmanhaemin Soi 17, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.794875,
@@ -8421,7 +8421,7 @@
     "address": "19/1 Sirimangkalajarn Road Soi 9, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.794239,
     "lng": 98.9725649,
-    "description": "Anchan Noodle is known for rice noodles coloured blue with butterfly-pea flowers. Pork noodle dishes and other Thai food are served at this Sirimangkalajarn Soi 9 restaurant. It is a different business from Anchan Vegetarian, so use the noodle shop’s full name and address when navigating.",
+    "description": "Anchan Noodle is known for rice noodles coloured blue with butterfly-pea flowers. Pork noodle dishes and other Thai food are served at this Sirimangkalajarn Soi 9 restaurant.",
     "googleMapsUrl": "https://www.google.com/maps?cid=11942871402079251498",
     "websiteUrl": "https://www.facebook.com/anchannoodle/",
     "photos": [],
@@ -8450,7 +8450,7 @@
     "hours": "Monday:\n8:00 AM – 7:30 PM\nTuesday:\n8:00 AM – 7:30 PM\nWednesday:\n8:00 AM – 7:30 PM\nThursday:\n8:00 AM – 7:30 PM\nFriday:\n8:00 AM – 7:30 PM\nSaturday:\n8:00 AM – 7:30 PM\nSunday:\n8:00 AM – 7:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼周边 Sirimangkalajarn 9 巷的特色面馆，以蝶豆花天然染蓝的蓝色米粉闻名，供应多款猪肉粉面及泰式简餐。与 Anchan Vegetarian 素食馆并非同一家，导航时请认准全称与地址。"
+    "descriptionZh": "位于宁曼周边 Sirimangkalajarn 9 巷的特色面馆，以蝶豆花天然染蓝的蓝色米粉闻名，供应多款猪肉粉面及泰式简餐。"
   },
   {
     "id": "kinlum-kindee",
@@ -8461,7 +8461,7 @@
     "address": "172 Moo 3, Mueang Len, San Sai, Chiang Mai 50210, Thailand",
     "lat": 18.8608181,
     "lng": 99.0656207,
-    "description": "Kinlum Kindee serves northern Thai food in a garden setting in San Sai. Vegetables, fruit and herbs grown nearby are used in the cooking, with a menu rooted in regional dishes. The current location is outside central Chiang Mai; it should not be placed at the old Nimman address mentioned in historical articles.",
+    "description": "Kinlum Kindee serves northern Thai food in a garden setting in San Sai. Vegetables, fruit and herbs grown nearby are used in the cooking, with a menu rooted in regional dishes.",
     "googleMapsUrl": "https://www.google.com/maps?cid=11603844191023650046",
     "websiteUrl": "https://www.facebook.com/Kinlumkindee",
     "photos": [],
@@ -8494,18 +8494,18 @@
     "hours": "Monday:\n10:00 AM – 7:00 PM\nTuesday:\n10:00 AM – 7:00 PM\nWednesday:\n10:00 AM – 7:00 PM\nThursday:\n10:00 AM – 7:00 PM\nFriday:\n10:00 AM – 9:00 PM\nSaturday:\n10:00 AM – 9:00 PM\nSunday:\n10:00 AM – 9:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于山赛（San Sai）花园庭院中的泰北菜馆，以附近出产的新鲜蔬果与香草烹制地道地方佳肴。现址位于市中心之外，切勿按历史报道里的宁曼旧址前往。"
+    "descriptionZh": "位于山赛（San Sai）花园庭院中的泰北菜馆，以附近出产的新鲜蔬果与香草烹制地道地方佳肴。"
   },
   {
     "id": "cheevit-cheeva",
     "slug": "cheevit-cheeva",
     "name": "Cheevit Cheeva",
-    "category": "Drink",
+    "category": "Eat",
     "area": "Nimman",
     "address": "6 Sirimangkalajarn Road Soi 7, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.7951549,
     "lng": 98.9711332,
-    "description": "Cheevit Cheeva is a Chiang Mai dessert cafe known for its Thai interpretations of Korean-style bingsu. Milk-based shaved ice, sweet toppings and other desserts form the core of the menu. This entry marks the Sirimangkalajarn Soi 7 branch near Nimman, rather than treating the whole chain as one location.",
+    "description": "Cheevit Cheeva is a Chiang Mai dessert cafe known for its Thai interpretations of Korean-style bingsu. Milk-based shaved ice, sweet toppings and other desserts form the core of the menu.",
     "googleMapsUrl": "https://www.google.com/maps?cid=11098302353767707966",
     "websiteUrl": "https://cheevitcheevacafe.com/",
     "photos": [],
@@ -8534,7 +8534,7 @@
     "hours": "Monday:\n11:00 AM – 10:00 PM\nTuesday:\n11:00 AM – 10:00 PM\nWednesday:\n11:00 AM – 9:30 PM\nThursday:\n11:00 AM – 10:00 PM\nFriday:\n11:00 AM – 10:00 PM\nSaturday:\n11:00 AM – 10:00 PM\nSunday:\n11:00 AM – 10:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "清迈知名甜品咖啡馆，以融入泰式风味的韩式雪花冰（Bingsu）著称，主打绵密牛奶刨冰、丰盛配料及各式甜点。本条目特指宁曼附近 Sirimangkalajarn 7 巷门店，而非泛指整个连锁品牌。"
+    "descriptionZh": "清迈知名甜品咖啡馆，以融入泰式风味的韩式雪花冰（Bingsu）著称，主打绵密牛奶刨冰、丰盛配料及各式甜点。"
   },
   {
     "id": "i-berry",
@@ -8567,7 +8567,7 @@
     "address": "165 Huay Kaew Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.8012266,
     "lng": 98.96755379999999,
-    "description": "Think Park is a small shopping and dining complex at the Nimman–Huay Kaew intersection, opposite MAYA. Its current Shibuya-themed setting brings together shops, cafes and places to eat. The marker identifies the complex itself; individual tenants and temporary market stalls may change or follow different schedules.",
+    "description": "Think Park is a small shopping and dining complex at the Nimman–Huay Kaew intersection, opposite MAYA. Its current Shibuya-themed setting brings together shops, cafes and places to eat.",
     "googleMapsUrl": "https://www.google.com/maps?cid=17936776703629558769",
     "websiteUrl": "https://www.facebook.com/profile.php?id=100063628947039",
     "photos": [],
@@ -8592,7 +8592,7 @@
     "hours": "Monday:\n9:00 AM – 12:00 AM\nTuesday:\n9:00 AM – 12:00 AM\nWednesday:\n9:00 AM – 12:00 AM\nThursday:\n9:00 AM – 12:00 AM\nFriday:\n9:00 AM – 12:00 AM\nSaturday:\n9:00 AM – 12:00 AM\nSunday:\n9:00 AM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于宁曼路与 Huay Kaew 路交汇处、MAYA 商场对面的小型商业餐饮园区，以涩谷街头主题装潢汇聚小店、咖啡馆与美食。地图标记园区整体，园内商户及临时市集摊位营业时间各有不同。"
+    "descriptionZh": "位于宁曼路与 Huay Kaew 路交汇处、MAYA 商场对面的小型商业餐饮园区，以涩谷街头主题装潢汇聚小店、咖啡馆与美食。"
   },
   {
     "id": "hungry-heart-cafe",
@@ -8603,7 +8603,7 @@
     "address": "Hotel Yayee, 17/5 Sai Nam Phueng Road, Suthep, Mueang Chiang Mai, Chiang Mai 50200, Thailand",
     "lat": 18.794417,
     "lng": 98.9684568,
-    "description": "Yayee Rooftop Bar sits above Hotel Yayee, near Nimman, with an open-air outlook towards Doi Suthep. The historical recommendation also calls it Hungry Heart Cafe. This entry represents the public rooftop drinks venue, separate from the hotel accommodation; check the rooftop’s current access and service arrangements before visiting.",
+    "description": "Yayee Rooftop Bar sits above Hotel Yayee, near Nimman, with an open-air outlook towards Doi Suthep. The historical recommendation also calls it Hungry Heart Cafe.",
     "googleMapsUrl": "https://www.google.com/maps?cid=11335244122065539526",
     "websiteUrl": "https://yayee.co.th/",
     "photos": [],
@@ -8629,19 +8629,19 @@
     "hours": "Monday:\n4:00 PM – 12:00 AM\nTuesday:\n4:00 PM – 12:00 AM\nWednesday:\n4:00 PM – 12:00 AM\nThursday:\n4:00 PM – 12:00 AM\nFriday:\n4:00 PM – 12:00 AM\nSaturday:\n4:00 PM – 12:00 AM\nSunday:\n4:00 PM – 12:00 AM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "坐落于宁曼附近 Hotel Yayee 顶楼的露天屋顶酒吧，可远眺素贴山轮廓，早期推荐中也常称其为 Hungry Heart Cafe。本条目对应对外开放的屋顶酒吧而非酒店客房，前往前建议先确认开放与入场安排。",
+    "descriptionZh": "坐落于宁曼附近 Hotel Yayee 顶楼的露天屋顶酒吧，可远眺素贴山轮廓，早期推荐中也常称其为 Hungry Heart Cafe。",
     "goodToKnowZh": "地图定位在 Hotel Yayee，抵达后请向前台询问前往屋顶酒吧。"
   },
   {
     "id": "kad-manee-market",
     "slug": "kad-manee-market",
     "name": "Kad Manee Market",
-    "category": "Shop",
+    "category": "Eat",
     "area": "Hai Ya",
     "address": "185/18 Thipanet Road, Hai Ya, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7707824,
     "lng": 98.9794158,
-    "description": "Kad Manee is a night market south of the Old City, near the Old Chiang Mai Cultural Center. Food stalls and shared seating make it a place to try several dishes in one visit, with some shopping alongside. Individual stalls and market arrangements can change, so check current updates before going.",
+    "description": "Kad Manee is a night market south of the Old City, near the Old Chiang Mai Cultural Center. Food stalls and shared seating make it a place to try several dishes in one visit, with some shopping alongside.",
     "googleMapsUrl": "https://www.google.com/maps?cid=5226367259529548621",
     "websiteUrl": "https://www.facebook.com/Kadmanee.chiangmai/",
     "photos": [],
@@ -8674,7 +8674,7 @@
     "hours": "Monday:\n4:00 – 11:00 PM\nTuesday:\n4:00 – 11:00 PM\nWednesday:\n4:00 – 11:00 PM\nThursday:\n4:00 – 11:00 PM\nFriday:\n4:00 – 11:00 PM\nSaturday:\n4:00 – 11:00 PM\nSunday:\n4:00 – 11:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城南侧、靠近清迈旧文化中心的本地夜市，美食摊位与共享餐座集中，一趟即可尝遍多样平价小吃，并夹杂些许购物摊位。摊位与营业安排可能随时变动，出发前建议查看近况。"
+    "descriptionZh": "位于古城南侧、靠近清迈旧文化中心的本地夜市，美食摊位与共享餐座集中，一趟即可尝遍多样平价小吃，并夹杂些许购物摊位。"
   },
   {
     "id": "chiang-mai-complex",
@@ -8685,7 +8685,7 @@
     "address": "100/20 Huay Kaew Road, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.807844,
     "lng": 98.95624289999999,
-    "description": "The Chiangmai Complex is a market and food-court area opposite Chiang Mai University on Huay Kaew Road. Its shops and stalls cater largely to students, with clothing, accessories and places to eat. This is the specifically named complex, separate from the nearby Kad Na Mor and Malin Plaza market areas.",
+    "description": "The Chiangmai Complex is a market and food-court area opposite Chiang Mai University on Huay Kaew Road. Its shops and stalls cater largely to students, with clothing, accessories and places to eat.",
     "googleMapsUrl": "https://www.google.com/maps?cid=7893239551843153134",
     "websiteUrl": null,
     "photos": [],
@@ -8714,7 +8714,7 @@
     "hours": "Monday:\n2:00 – 10:30 PM\nTuesday:\n2:00 – 10:30 PM\nWednesday:\n2:00 – 10:30 PM\nThursday:\n2:00 – 10:30 PM\nFriday:\n2:00 – 10:30 PM\nSaturday:\n2:00 – 10:30 PM\nSunday:\n2:00 – 10:30 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于 Huay Kaew 路、清迈大学正对面的平价市集与美食广场，以学生客群为主，聚集服饰、配饰与小吃摊。本条目专指该商业综合体，区别于附近的 Kad Na Mor 与 Malin Plaza 夜市。"
+    "descriptionZh": "位于 Huay Kaew 路、清迈大学正对面的平价市集与美食广场，以学生客群为主，聚集服饰、配饰与小吃摊。"
   },
   {
     "id": "ploen-ruedee-market",
@@ -8746,7 +8746,7 @@
     "address": "24 Ratchaphruek Road, Chang Phueak, Mueang Chiang Mai, Chiang Mai 50300, Thailand",
     "lat": 18.7998592,
     "lng": 98.9756064,
-    "description": "Huen Muan Jai serves northern Thai food in a wooden house and garden in Chang Phueak. The regional menu includes chilli dips, soups and dishes for sharing, making it a place to try several northern flavours in one meal. This is the Ratchaphruek Road restaurant, separate from Huen Phen in the Old City.",
+    "description": "Huen Muan Jai serves northern Thai food in a wooden house and garden in Chang Phueak. The regional menu includes chilli dips, soups and dishes for sharing, making it a place to try several northern flavours in one meal.",
     "googleMapsUrl": "https://www.google.com/maps?cid=7758940791308277553",
     "websiteUrl": "https://huenmuanjai2554.com/",
     "photos": [],
@@ -8776,7 +8776,7 @@
     "hours": "Monday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nTuesday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nWednesday:\nClosed\nThursday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nFriday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nSaturday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM\nSunday:\n11:00 AM – 3:00 PM, 5:00 – 9:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "隐于昌普 Ratchaphruek 路木屋庭院里的泰北菜馆，菜单涵盖特色辣椒蘸酱、汤品与多道适合分享的地方菜，一餐即可领略多重泰北风味。本条目为 Ratchaphruek 路门店，区别于古城内的 Huen Phen。"
+    "descriptionZh": "隐于昌普 Ratchaphruek 路木屋庭院里的泰北菜馆，菜单涵盖特色辣椒蘸酱、汤品与多道适合分享的地方菜，一餐即可领略多重泰北风味。"
   },
   {
     "id": "jam-arom",
@@ -8786,7 +8786,7 @@
     "address": "Near Mae Chaem Subdistrict Municipal Office, Chang Khoeng, Mae Chaem, Chiang Mai, Thailand",
     "lat": 18.4959497,
     "lng": 98.372339,
-    "description": "Jam Arom is a noodle shop in Mae Chaem town, recommended as a food stop on the Mae Hong Son Loop. Its wooden setting and tom yum-style noodles offer a simple meal in the valley beyond Doi Inthanon. The marker identifies the named restaurant near the municipal office in Chang Khoeng.",
+    "description": "Jam Arom is a noodle shop in Mae Chaem town, recommended as a food stop on the Mae Hong Son Loop. Its wooden setting and tom yum-style noodles offer a simple meal in the valley beyond Doi Inthanon.",
     "googleMapsUrl": "https://www.google.com/maps?cid=4817390373518411302",
     "websiteUrl": "https://www.facebook.com/ChameArRome/",
     "photos": [],
@@ -8812,7 +8812,7 @@
     "hours": "Monday:\n9:30 AM – 4:00 PM\nTuesday:\n9:30 AM – 4:00 PM\nWednesday:\n9:30 AM – 4:00 PM\nThursday:\n9:30 AM – 4:00 PM\nFriday:\n9:30 AM – 4:00 PM\nSaturday:\n9:30 AM – 4:00 PM\nSunday:\n9:30 AM – 4:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于因他农山脉另一侧湄占（Mae Chaem）小镇的木屋面馆，是夜丰颂环线（Mae Hong Son Loop）上备受推荐的驿站餐点，主打朴实爽口的冬阴功风味面食。地图定位在 Chang Khoeng 市政办公处附近。"
+    "descriptionZh": "位于因他农山脉另一侧湄占（Mae Chaem）小镇的木屋面馆，是夜丰颂环线（Mae Hong Son Loop）上备受推荐的驿站餐点，主打朴实爽口的冬阴功风味面食。"
   },
   {
     "id": "khao-soi-islam",
@@ -8822,7 +8822,7 @@
     "address": "24 Charoen Prathet Road Soi 1, Chang Khlan, Mueang Chiang Mai, Chiang Mai 50100, Thailand",
     "lat": 18.7865486,
     "lng": 99.0020327,
-    "description": "Khao Soi Islam is a long-running restaurant near Ban Haw Mosque, east of the Old City. Khao soi is served alongside rice dishes and other Thai-Muslim cooking. The location is on Charoen Prathet Soi 1 near the Night Bazaar, separate from Khao Soi Prince in the Mae Jo area.",
+    "description": "Khao Soi Islam is a long-running restaurant near Ban Haw Mosque, east of the Old City. Khao soi is served alongside rice dishes and other Thai-Muslim cooking. The location is on Charoen Prathet Soi 1 near the Night Bazaar.",
     "googleMapsUrl": "https://www.google.com/maps?cid=7645269624961201266",
     "websiteUrl": null,
     "photos": [],
@@ -8852,7 +8852,7 @@
     "hours": "Monday:\n7:30 AM – 5:00 PM\nTuesday:\n7:30 AM – 5:00 PM\nWednesday:\n7:30 AM – 5:00 PM\nThursday:\n7:30 AM – 5:00 PM\nFriday:\n7:30 AM – 5:00 PM\nSaturday:\n7:30 AM – 5:00 PM\nSunday:\n7:30 AM – 5:00 PM",
     "hoursSource": "Google Maps",
     "googleBusinessStatus": "OPERATIONAL",
-    "descriptionZh": "位于古城以东、靠近 Ban Haw 清真寺的老字号餐馆，供应经典泰北咖喱面以及各类饭食与泰式清真菜肴。门店坐落于夜市附近 Charoen Prathet 1 巷，区别于 Mae Jo 片区的 Khao Soi Prince。"
+    "descriptionZh": "位于古城以东、靠近 Ban Haw 清真寺的老字号餐馆，供应经典泰北咖喱面以及各类饭食与泰式清真菜肴。门店坐落于夜市附近 Charoen Prathet 1 巷。"
   },
   {
     "id": "chaem-muang-house",
@@ -8887,7 +8887,7 @@
     "photos": [],
     "lastChecked": "2026-11-05",
     "slug": "wat-pa-daet-mae-chaem",
-    "category": "Do",
+    "category": "See",
     "status": "Published",
     "websiteUrl": "https://culturalmapthailand.info/CD-5682",
     "googleMapsUrl": "https://www.google.com/maps?cid=14485186599528349569",

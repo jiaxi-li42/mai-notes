@@ -2,7 +2,7 @@ import { areaLabels } from './i18n.ts';
 import type { Category, Place } from './types.ts';
 import areaGroups from '../content/areas.json' with {type:'json'};
 
-export const categories: Category[] = ['Eat','Drink','Shop','Do'];
+export const categories: Category[] = ['Eat','Drink','Shop','See','Do'];
 export {areaGroups};
 export const areas = areaGroups.map(group => group.name);
 const slugToArea = new Map<string, string>();

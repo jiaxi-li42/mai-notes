@@ -1,12 +1,13 @@
 {
   "name": "Mai Notes",
   "city": "Chiang Mai",
-  "description": "Our shared collection starts with recommendations from Lonely Planet. Each published place includes checked locations and useful links. Addresses, opening hours and availability can change—check official links before heading out.",
-  "descriptionZh": "本指南从《孤独星球》清迈专题的推荐出发，所有收录地点均附有核对过的位置与实用链接；地址、营业时间与开放状态随时可能变动，出发前请以官方链接为准。",
+  "description": "Based on Lonely Planet’s Chiang Mai recommendations, this guide curates places worth visiting across the city—from street food, cafes and markets to temples and hands-on experiences. Last updated December 14, 2026.",
+  "descriptionZh": "本指南基于《孤独星球》清迈专题的推荐，梳理并收录了一些清迈值得一去的地点，涵盖街头吃喝、咖啡馆、市集、古寺与参与体验。最近更新于 2026 年 12 月 14 日。",
   "categories": [
     "Eat",
     "Drink",
     "Shop",
+    "See",
     "Do"
   ]
 }

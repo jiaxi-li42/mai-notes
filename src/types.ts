@@ -1,4 +1,4 @@
-export type Category = 'Eat' | 'Drink' | 'Shop' | 'Do';
+export type Category = 'Eat' | 'Drink' | 'Shop' | 'See' | 'Do';
 export interface Photo { src: string; alt: string }
 export interface Place {
   slug: string; name: string; category: Category; area: string;

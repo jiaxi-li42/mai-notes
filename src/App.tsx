@@ -70,7 +70,6 @@ function AboutCopy() {
   const {locale, dict} = useIntl();
   return <section className="about-copy">
     <p>{locale === 'zh' ? site.descriptionZh : site.description}</p>
-    <p>{dict.aboutDisclaimer}</p>
     <p className="about-links"><a href="/legal.html#terms" target="_blank" rel="noreferrer">{dict.termsOfUse}</a> · <a href="/legal.html#privacy" target="_blank" rel="noreferrer">{dict.privacyPolicy}</a></p>
   </section>;
 }

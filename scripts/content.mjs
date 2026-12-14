@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 
-export const categories = ['Eat', 'Drink', 'Shop', 'Do'];
+export const categories = ['Eat', 'Drink', 'Shop', 'See', 'Do'];
 const statuses = ['Published', 'Draft', 'Temporarily unavailable', 'Archived'];
 const text = (value, field) => assert(typeof value === 'string' && value.trim(), `${field} is required`);
 export function webUrl(value, field) {
@@ -26,7 +26,7 @@ export function validatePlaces(places) {
     }
     if (place.goodToKnow) text(place.goodToKnowZh, `${place.slug}.goodToKnowZh`);
     if (place.googlePlaceId != null) assert(typeof place.googlePlaceId === 'string' && /^[A-Za-z0-9_-]+$/.test(place.googlePlaceId), `${place.slug}: invalid Google Place ID`);
-    assert(place.hoursSource == null || place.hoursSource === 'Google Maps', `${place.slug}: invalid hours source`);
+    assert(place.hoursSource == null || ['Google Maps', 'Official website'].includes(place.hoursSource), `${place.slug}: invalid hours source`);
     assert(place.googleBusinessStatus == null || ['OPERATIONAL','CLOSED_TEMPORARILY','CLOSED_PERMANENTLY'].includes(place.googleBusinessStatus), `${place.slug}: invalid Google business status`);
     assert(categories.includes(place.category), `${place.slug}: invalid category`);
     assert(Number.isFinite(place.lat) && Math.abs(place.lat) <= 90, `${place.slug}: invalid latitude`);
