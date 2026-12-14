@@ -89,6 +89,7 @@ export const dictionaries = {
     weekdays: ['周一', '周二', '周三', '周四', '周五', '周六', '周日'],
     hoursClosed: '休息',
     hours24: '24 小时营业',
+    hoursBySchedule: '按课表开课（见官网）',
   },
   en: {
     metaDescription: 'A collection of places in Chiang Mai, shared with friends.',
@@ -138,6 +139,7 @@ export const dictionaries = {
     weekdays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
     hoursClosed: 'Closed',
     hours24: 'Open 24 hours',
+    hoursBySchedule: 'By class schedule (see website)',
   },
 };
 

@@ -12,6 +12,7 @@ function localizeTime(time: string, locale: Locale) {
 }
 
 export function formatHours(value: string, locale: Locale = 'en') {
+  if (/^by class schedule\b/i.test(value.trim())) return dictionaries[locale].hoursBySchedule;
   const lines = value.split(/\r?\n/).map(line => line.trim()).filter(Boolean);
   const entries = new Map<number, string>();
   for (let index = 0; index < lines.length; index++) {
